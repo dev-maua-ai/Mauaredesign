@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #f5f1e9;
+  color: #181814;
+  font:
+    17px/1.5 Archivo,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+}
+a {
+  color: inherit;
+}
+a:hover {
+  color: #cc0000;
+}
+.dark a:hover {
+  color: #ff5a4e;
+}
+a.btn:hover {
+  color: #f5f1e9;
+  background: #a30000;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ff5a4e;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@view-transition {
+  navigation: auto;
+}
+.top {
+  view-transition-name: bar;
+}
+::view-transition {
+  background: #12120f;
+}
+::view-transition-old(root) {
+  animation: pgout 0.3s cubic-bezier(0.4, 0, 1, 1) both;
+}
+::view-transition-new(root) {
+  animation: pgin 0.6s 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+::view-transition-group(bar) {
+  animation-duration: 0.55s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes pgout {
+  to {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+@keyframes pgin {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+html.out {
+  background: #12120f;
+}
+.out body {
+  opacity: 0;
+  transition: opacity 0.26s;
+}
+.fade body {
+  animation: fadein 0.5s both;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+.boot #top > * {
+  visibility: hidden;
+}

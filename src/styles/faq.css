@@ -1,0 +1,232 @@
+#faq {
+  background: #ece6d8;
+  color: #181814;
+  --u: min(1svh, 9px);
+  padding: calc(var(--u) * 5.4) clamp(20px, 4vw, 56px) calc(var(--u) * 6);
+}
+#faq > div {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.fqh {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(12px, 2.4vw, 32px);
+}
+.fqh svg {
+  flex: none;
+  width: clamp(40px, min(6.4vw, 10svh), 84px);
+}
+.fqh svg:first-child {
+  margin-top: -1.4em;
+}
+.fqh svg:last-child {
+  transform: scaleY(-1) rotate(8deg);
+  margin-top: 0.4em;
+}
+#faq h2 {
+  margin: 0;
+  font:
+    400 clamp(30px, min(5.4vw, 9.4svh), 78px)/1.04 Anton,
+    Impact,
+    sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+  text-wrap: balance;
+}
+.fq {
+  margin-top: calc(var(--u) * 4);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(14px, 1.6vw, 22px);
+  align-items: start;
+}
+.fq > div {
+  display: grid;
+  gap: calc(var(--u) * 1.5);
+}
+.fq details {
+  background: #181814;
+  color: #f5f1e9;
+  interpolate-size: allow-keywords;
+}
+.fq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: calc(var(--u) * 1.7) clamp(16px, 1.7vw, 24px);
+  font:
+    400 clamp(17px, min(1.75vw, 3svh), 24px)/1.18 Anton,
+    Impact,
+    sans-serif;
+  text-transform: uppercase;
+  transition: color 0.25s;
+}
+.fq summary::-webkit-details-marker {
+  display: none;
+}
+.fq summary:hover {
+  color: #ff6a5e;
+}
+.fq summary:focus-visible {
+  outline: 3px solid #cc0000;
+  outline-offset: 3px;
+}
+.fq i {
+  flex: none;
+  position: relative;
+  width: 30px;
+  height: 30px;
+  box-sizing: border-box;
+  border: 2px solid #e40706;
+  border-radius: 50%;
+  transition:
+    background 0.3s,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fq i::before,
+.fq i::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 12px;
+  width: 12px;
+  height: 2.5px;
+  background: #f5f1e9;
+  transition: transform 0.4s;
+}
+.fq i::after {
+  transform: rotate(90deg);
+}
+.fq [open] i {
+  background: #cc0000;
+  transform: rotate(180deg);
+}
+.fq [open] i::after {
+  transform: none;
+}
+.fq details::details-content {
+  height: 0;
+  overflow: clip;
+  transition:
+    height 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    content-visibility 0.45s allow-discrete;
+}
+.fq details[open]::details-content {
+  height: auto;
+}
+.fq p {
+  margin: 0;
+  padding: 0 clamp(16px, 1.7vw, 24px) calc(var(--u) * 2.2);
+  font-size: clamp(15px, min(1.3vw, 2.4svh), 18px);
+  line-height: 1.46;
+  color: #ded7c9;
+  text-wrap: pretty;
+}
+@media (max-width: 699px) {
+  #faq {
+    padding-top: calc(var(--u) * 4);
+    padding-bottom: calc(var(--u) * 4);
+  }
+  .fq {
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(var(--u) * 0.9);
+    margin-top: calc(var(--u) * 2.4);
+  }
+  .fq > div {
+    gap: calc(var(--u) * 0.9);
+  }
+  .fq summary {
+    min-height: 40px;
+    padding-top: calc(var(--u) * 0.9);
+    padding-bottom: calc(var(--u) * 0.9);
+    font-size: clamp(15px, min(4.5vw, 2.4svh), 19px);
+  }
+  .fq i {
+    width: 26px;
+    height: 26px;
+  }
+  .fq i::before,
+  .fq i::after {
+    left: 6px;
+    top: 10px;
+    width: 10px;
+    height: 2px;
+  }
+  #faq h2 {
+    font-size: clamp(28px, min(9vw, 5.4svh), 46px);
+  }
+}
+@media (max-width: 699px) and (max-height: 720px) {
+  #faq {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+  .fqh svg {
+    display: none;
+  }
+  #faq h2 {
+    font-size: clamp(23px, 7.6vw, 30px);
+    text-wrap: nowrap;
+  }
+  .fq {
+    margin-top: 10px;
+    gap: 5px;
+  }
+  .fq > div {
+    gap: 5px;
+  }
+  .fq summary {
+    min-height: 38px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    font-size: clamp(14px, 4vw, 16px);
+    line-height: 1.12;
+  }
+  .fq p {
+    font-size: 14px;
+    line-height: 1.38;
+    padding-bottom: 9px;
+  }
+}
+@media (max-height: 480px) {
+  #faq {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .fqh svg {
+    display: none;
+  }
+  #faq h2 {
+    font-size: 24px;
+  }
+  .fq {
+    margin-top: 8px;
+  }
+  .fq > div {
+    gap: 5px;
+  }
+  .fq summary {
+    min-height: 38px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    font-size: 15px;
+  }
+  .fq p {
+    font-size: 14px;
+    line-height: 1.36;
+    padding-bottom: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fq details::details-content,
+  .fq i,
+  .fq i::after {
+    transition: none;
+  }
+}

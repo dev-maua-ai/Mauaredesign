@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Contact Maua</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=Archivo+Narrow:wght@600;700&display=swap">
+    <!--navigation-->
+    <link rel="stylesheet" href="/src/styles/pages/contact.css">
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module">
+      import { mount } from '/src/main.jsx';
+      import Page from '/src/pages/contact/index.jsx';
+      import t from '/src/locales/en/contact.jsx';
+      mount({ Page, t, lang: 'en', page: 'contact' });
+    </script>
+  </body>
+</html>

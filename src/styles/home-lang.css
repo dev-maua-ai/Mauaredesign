@@ -1,0 +1,7 @@
+/* Second line of the headline is longer in these languages */
+:lang(id) .duo h1 span + span {
+  font-size: 0.54em !important;
+}
+:lang(nl) .duo h1 span + span {
+  font-size: 0.56em !important;
+}

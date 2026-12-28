@@ -1,0 +1,127 @@
+#talk {
+  background: #181814;
+}
+#talk ~ footer {
+  border-top: 1px solid #3b3831;
+}
+.tk3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 31vw, 500px) minmax(0, 1fr);
+  background: linear-gradient(90deg, #cc0000 50%, #181814 50%);
+  color: #fffdf9;
+  padding: 0 max(clamp(20px, 4vw, 56px), calc(50% - 620px));
+  overflow: hidden;
+}
+.tk3 > div {
+  align-self: center;
+  padding: clamp(44px, 5vw, 76px) 0;
+}
+#talk h2 {
+  margin: 0;
+  font:
+    400 clamp(40px, 4.9vw, 72px)/1.04 Anton,
+    Impact,
+    sans-serif;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.tk3 > img {
+  display: block;
+  align-self: end;
+  width: 112%;
+  max-width: none;
+  height: auto;
+  margin: clamp(34px, 4vw, 60px) 0 0 -17%;
+}
+.tk3 p {
+  margin: 0;
+  font-size: clamp(19px, 1.75vw, 25px);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+.tk3 .w3 {
+  margin-top: 18px;
+  font-size: 17px;
+  line-height: 1.4;
+  color: #d6cfc0;
+}
+.w3 strong {
+  display: block;
+  color: #fffdf9;
+}
+.tk3 .b3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 26px;
+  margin-top: 26px;
+}
+.b3 a:first-child {
+  background: #cc0000;
+  color: #fffdf9;
+  font:
+    700 18px/1.2 'Archivo Narrow',
+    Archivo,
+    sans-serif;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-align: center;
+  padding: 18px 24px;
+  transition: background 0.25s;
+}
+.b3 a:first-child:hover {
+  background: #a30000;
+  color: #fffdf9;
+}
+.b3 a + a {
+  padding: 12px 0;
+  font-size: 17px;
+  text-underline-offset: 5px;
+}
+/* Below 1000px everything stacks in reading order: question, Charlie, answer */
+@media (max-width: 999px) {
+  .tk3 {
+    grid-template-columns: minmax(0, 1fr);
+    background: #181814;
+    padding: 0;
+  }
+  .tk3 > div {
+    padding: clamp(36px, 7vw, 60px) clamp(20px, 6vw, 56px);
+  }
+  .tk3 > div:first-child {
+    align-self: auto;
+    background: #cc0000;
+    padding-bottom: 0;
+  }
+  #talk h2 {
+    font-size: clamp(44px, 12.4vw, 92px);
+    text-align: center;
+  }
+  .tk3 > img {
+    justify-self: stretch;
+    width: 100%;
+    height: clamp(300px, 82vw, 520px);
+    object-fit: contain;
+    object-position: 50% 100%;
+    margin: 0;
+    padding-top: clamp(18px, 4vw, 30px);
+    background: #cc0000;
+  }
+  .tk3 > div:last-child {
+    text-align: center;
+    padding-top: clamp(28px, 5vw, 40px);
+  }
+  .tk3 p {
+    font-size: clamp(19px, 3vw, 24px);
+    max-width: 25em;
+    margin-inline: auto;
+  }
+  .tk3 .b3 {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .b3 a:first-child {
+    width: min(100%, 380px);
+  }
+}

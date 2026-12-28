@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Maua Training and consultancy</title>
+    <meta name="claude:search" content="Training page for Maua. A drawn meeting room shows five colleagues at laptops: four use AI for small things such as a cat picture or a short chat, and one in the middle lets it finish real work. Below: training for boards, for teams and for whole organisations, how a programme runs, consultancy with written advice, and a short pointer to Maua 72 for students.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=Archivo+Narrow:wght@600;700&display=swap">
+    <!--navigation-->
+    <link rel="stylesheet" href="/src/styles/pages/training.css">
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module">
+      import { mount } from '/src/main.jsx';
+      import Page from '/src/pages/training/index.jsx';
+      import t from '/src/locales/en/training.jsx';
+      mount({ Page, t, lang: 'en', page: 'training' });
+    </script>
+  </body>
+</html>
