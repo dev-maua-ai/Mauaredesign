@@ -11,7 +11,7 @@ export default function PublicSector() {
   return (
     <section id="public" aria-labelledby="pubh">
       <div id="build">
-        <h2 id="pubh">{t.thePublicSectorAlreadyWorks}</h2>
+        <h2 id="pubh">{t.healthcareAndThePublicSector}</h2>
         <p className="wi">{t.weBuildAiNativeApps}</p>
         <div className="wk">
           <div className="wl" role="tablist" aria-orientation="vertical" aria-label={t.clients}>
@@ -20,7 +20,7 @@ export default function PublicSector() {
               <span className="k">{t.healthcareExpertise}</span>
               <span className="cb">
                 <b>{t.cceAdvisesWhenCareFor}</b>
-                <span>{t.anAppInTheApp}</span>
+                <span>{t.smartPersonalisedAndEasyAccess}</span>
                 <span className="cn">CCE</span>
               </span>
             </button>
@@ -28,7 +28,7 @@ export default function PublicSector() {
               <span className="k">{t.publicSector}</span>
               <span className="cb">
                 <b>{t.aPublicProgrammeRanIts}</b>
-                <span>{t.workflowAutomationOnTheirOwn}</span>
+                <span>{t.workflowAutomationOnAServer}</span>
                 <span className="cn">OZJ</span>
               </span>
             </button>
@@ -44,7 +44,78 @@ export default function PublicSector() {
           <div>
             <div className="wv">
               <div className="wp on" role="tabpanel" id="wp0" aria-label={t.exampleOfAScreenThat}>
+                <div className="wcp">
+                  <p className="bf1">
+                    <b>{t.before}</b>
+                    <span>{t.theKnowledgeIsThereFinding}</span>
+                  </p>
+                  <p className="af">
+                    <b>{t.now}</b>
+                    <span>{t.askTheQuestionAndGet}</span>
+                  </p>
+                </div>
+                <div className="pth" aria-hidden="true">
+                  <span>{t.question}</span>
+                  <div>
+                    <svg viewBox="0 0 300 52" preserveAspectRatio="none">
+                      <path
+                        className="bg"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                      <path
+                        className="sl2"
+                        pathLength="100"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                    </svg>
+                    <i className="fs2" />
+                  </div>
+                  <span>
+                    {t.advice}
+                    <em>
+                      <svg viewBox="0 0 24 24">
+                        <path d="M5 12.500l4.700 4.700L19 7.500" />
+                      </svg>
+                    </em>
+                  </span>
+                </div>
                 <div className="cv" aria-hidden="true">
+                  <div className="old">
+                    <div
+                      className="bn ma"
+                      style={{ left: '14px', top: '52px', width: '330px', '--r': '-3deg' }}
+                    >
+                      {t.questionFromACareTeam}
+                    </div>
+                    <div
+                      className="bn sf"
+                      style={{ left: '70px', top: '206px', width: '400px', height: '166px', '--r': '0deg' }}
+                    >
+                      <i style={{ height: '118px', '--c': '#00754b' }} />
+                      <i style={{ height: '132px', '--c': '#fdebdd' }} />
+                      <i style={{ height: '110px', '--c': '#fac094' }} />
+                      <i style={{ height: '126px', '--c': '#a591c0' }} />
+                      <i style={{ height: '138px', '--c': '#00754b' }} />
+                      <i style={{ height: '112px', '--c': '#ffffff' }} />
+                      <i style={{ height: '130px', '--c': '#fac094' }} />
+                      <i style={{ height: '120px', '--c': '#fdebdd' }} />
+                      <i style={{ height: '136px', '--c': '#a591c0' }} />
+                      <i style={{ height: '114px', '--c': '#00754b' }} />
+                      <i style={{ height: '128px', '--c': '#ffffff' }} />
+                    </div>
+                    <div
+                      className="bn st"
+                      style={{ left: '352px', top: '96px', width: '156px', height: '140px', '--r': '6deg' }}
+                    >
+                      {t.whoKnowsThis}
+                    </div>
+                    <div
+                      className="bn ma"
+                      style={{ left: '40px', top: '414px', width: '310px', '--r': '2deg' }}
+                    >
+                      {t.replyWeWillLookIt}
+                    </div>
+                  </div>
                   <div className="fp">
                     <div className="fs">
                       <span className="fi" />
@@ -79,7 +150,7 @@ export default function PublicSector() {
                         <div className="fhi">{t.howCanIHelp}</div>
                         <div className="it">
                           <div>
-                            <div className="b">{t.careIsStuckWhatNow}</div>
+                            <div className="b">{t.heRefusesCareWhatNow}</div>
                           </div>
                         </div>
                         <div className="it">
@@ -138,8 +209,8 @@ export default function PublicSector() {
                         <div className="it">
                           <div>
                             <div className="res">
-                              <strong>{t.startWithToday}</strong>
-                              <span>{t.lookAtWhatChangedFirst}</span>
+                              <strong>{t.findOutWhatChanged}</strong>
+                              <span>{t.askTheNightShiftWhen}</span>
                             </div>
                           </div>
                         </div>
@@ -171,7 +242,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -196,7 +266,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -221,7 +290,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -241,7 +309,70 @@ export default function PublicSector() {
                 </div>
               </div>
               <div className="wp" role="tabpanel" id="wp1" data-k="lap" aria-label={t.exampleOfALaptopScreen}>
+                <div className="wcp">
+                  <p className="bf1">
+                    <b>{t.before}</b>
+                    <span>{t.everyRequestIsSortedBy}</span>
+                  </p>
+                  <p className="af">
+                    <b>{t.now}</b>
+                    <span>{t.requestsAreSortedAPerson}</span>
+                  </p>
+                </div>
+                <div className="pth" aria-hidden="true">
+                  <span>{t.request}</span>
+                  <div>
+                    <svg viewBox="0 0 300 52" preserveAspectRatio="none">
+                      <path
+                        className="bg"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                      <path
+                        className="sl2"
+                        pathLength="100"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                    </svg>
+                    <i className="fs2" />
+                  </div>
+                  <span>
+                    {t.reply}
+                    <em>
+                      <svg viewBox="0 0 24 24">
+                        <path d="M5 12.500l4.700 4.700L19 7.500" />
+                      </svg>
+                    </em>
+                  </span>
+                </div>
                 <div className="cv" aria-hidden="true">
+                  <div className="old">
+                    <div
+                      className="bn ma"
+                      style={{ left: '10px', top: '50px', width: '290px', '--r': '-4deg' }}
+                    >
+                      {t.mailNewRequestSeeAttachment}
+                    </div>
+                    <div
+                      className="bn ma"
+                      style={{ left: '226px', top: '148px', width: '284px', '--r': '3deg' }}
+                    >
+                      {t.mailDidYouGetMy}
+                    </div>
+                    <div
+                      className="bn sh"
+                      style={{ left: '30px', top: '252px', width: '330px', height: '190px', '--r': '-2deg' }}
+                    >
+                      <small>{t.planningV4New}</small>
+                      <i style={{ left: '80px', top: '62px' }} />
+                      <i style={{ left: '160px', top: '126px' }} />
+                    </div>
+                    <div
+                      className="bn st"
+                      style={{ left: '356px', top: '296px', width: '152px', height: '146px', '--r': '6deg' }}
+                    >
+                      {t.whoSendsTheReply}
+                    </div>
+                  </div>
                   <div className="lp">
                     <div className="ls">
                       <i className="cam" />
@@ -276,7 +407,7 @@ export default function PublicSector() {
                                 <span className="sw">
                                   <span />
                                   <span>{t.readingTheMail}</span>
-                                  <span>{t.questionSorted}</span>
+                                  <span>{t.wantsToJoin14January}</span>
                                 </span>
                                 <Ring size={19} />
                               </div>
@@ -300,7 +431,7 @@ export default function PublicSector() {
                                 <span className="sw">
                                   <span />
                                   <span>{t.readingTheSheet}</span>
-                                  <span>{t.planningUpdated}</span>
+                                  <span>{t.n14JanuaryOneSeatLeft}</span>
                                 </span>
                                 <Ring size={19} />
                               </div>
@@ -360,7 +491,7 @@ export default function PublicSector() {
                             <div>
                               <div className="res">
                                 <strong>{t.oneNeedsYou}</strong>
-                                <span>{t.shallISendTheReply}</span>
+                                <span>{t.aNewParticipantFor14}</span>
                                 <em className="bt">
                                   <span className="sw">
                                     <span>{t.approve}</span>
@@ -373,10 +504,25 @@ export default function PublicSector() {
                           </div>
                         </div>
                       </div>
+                      <div className="ml">
+                        <header>
+                          <span>{t.replyToTheMunicipality}</span>
+                          <em>{t.sent1042}</em>
+                        </header>
+                        <dl>
+                          <div>
+                            <dt>{t.subject}</dt>
+                            <dd>{t.regionalMeetingOn14January}</dd>
+                          </div>
+                        </dl>
+                        <p>{t.helloYouAreOnThe}</p>
+                        <u>{t.agendaAndRoutePdf}</u>
+                      </div>
                       <div className="fg" />
                     </div>
                     <div className="lb" />
                   </div>
+                  <div className="an">{t.municipality1044ThatWas}</div>
                   <div className="gc l1" data-s="0">
                     <div className="gh">
                       <span className="gt">
@@ -385,7 +531,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -410,7 +555,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -435,7 +579,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -455,7 +598,70 @@ export default function PublicSector() {
                 </div>
               </div>
               <div className="wp" role="tabpanel" id="wp2" aria-label={t.exampleOfAnIphoneApp}>
+                <div className="wcp">
+                  <p className="bf1">
+                    <b>{t.before}</b>
+                    <span>{t.betweenSessionsTheThreadGets}</span>
+                  </p>
+                  <p className="af">
+                    <b>{t.now}</b>
+                    <span>{t.theNextStepIsAlways}</span>
+                  </p>
+                </div>
+                <div className="pth" aria-hidden="true">
+                  <span>{t.session}</span>
+                  <div>
+                    <svg viewBox="0 0 300 52" preserveAspectRatio="none">
+                      <path
+                        className="bg"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                      <path
+                        className="sl2"
+                        pathLength="100"
+                        d="M2 26C40 4 60 48 96 26S120 2 140 20 110 50 150 44 190 6 214 22 200 50 236 40 262 8 298 26"
+                      />
+                    </svg>
+                    <i className="fs2" />
+                  </div>
+                  <span>
+                    {t.nextSession}
+                    <em>
+                      <svg viewBox="0 0 24 24">
+                        <path d="M5 12.500l4.700 4.700L19 7.500" />
+                      </svg>
+                    </em>
+                  </span>
+                </div>
                 <div className="cv" aria-hidden="true">
+                  <div className="old">
+                    <div
+                      className="bn cl"
+                      style={{ left: '26px', top: '60px', width: '138px', '--r': '-4deg' }}
+                    >
+                      <small>{t.session}</small>
+                      <b>1</b>
+                    </div>
+                    <div
+                      className="bn cl"
+                      style={{ left: '356px', top: '74px', width: '138px', '--r': '4deg' }}
+                    >
+                      <small>{t.session}</small>
+                      <b>2</b>
+                    </div>
+                    <div
+                      className="bn st"
+                      style={{ left: '60px', top: '232px', width: '200px', height: '158px', '--r': '-6deg' }}
+                    >
+                      {t.whatWasMyExerciseAgain}
+                    </div>
+                    <div
+                      className="bn ma"
+                      style={{ left: '236px', top: '312px', width: '274px', '--r': '3deg' }}
+                    >
+                      {t.twoWeeksLaterWhereDid}
+                    </div>
+                  </div>
                   <div className="fp io">
                     <div className="fs">
                       <span className="fi" />
@@ -516,7 +722,13 @@ export default function PublicSector() {
                         <div className="it">
                           <div>
                             <div className="res">
-                              <strong>{t.howWasToday}</strong>
+                              <div className="hq" data-s="0">
+                                <strong className="sw">
+                                  <span>{t.howWasToday}</span>
+                                  <span>{t.howWasToday}</span>
+                                  <span>{t.savedForThursday}</span>
+                                </strong>
+                              </div>
                               <div className="ci">
                                 <b />
                                 <b />
@@ -584,7 +796,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -609,7 +820,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -634,7 +844,6 @@ export default function PublicSector() {
                           height="22"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#fffdf9"
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"

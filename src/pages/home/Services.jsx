@@ -12,7 +12,7 @@ export default function Services() {
         <h2 id="svh">{t.whatWeDo}</h2>
         <ul className="sv">
           <li>
-            <img src="/img/svc-book.webp" alt="" width="440" height="440" loading="lazy" />
+            <i className="fl" aria-hidden="true" style={{ backgroundImage: 'url(/img/sk-flip-book.webp)' }} />
             <h3>{t.trainingAndConsultancy}</h3>
             <p className="eg">{t.forExampleATeamOf}</p>
             <p>{t.boardsTeamsAndWholeOrganisations}</p>
@@ -21,16 +21,24 @@ export default function Services() {
             </a>
           </li>
           <li>
-            <img src="/img/svc-watch.webp" alt="" width="440" height="440" loading="lazy" />
-            <h3>{t.clientSide}</h3>
-            <p className="eg">{t.hostingUpdatesAndAnSla}</p>
+            <i
+              className="fl"
+              aria-hidden="true"
+              style={{ backgroundImage: 'url(/img/sk-flip-watch.webp)' }}
+            />
+            <h3>{t.supportAndDevelopment}</h3>
+            <p className="eg">{t.hostingUpdatesAndSupportWith}</p>
             <p>{t.ourDevelopersWorkAsYour}</p>
             <a className="sl" href={href('clientSide')}>
               {t.seeWhatTheTeamDoes}
             </a>
           </li>
           <li>
-            <img src="/img/svc-tools.webp" alt="" width="440" height="440" loading="lazy" />
+            <i
+              className="fl"
+              aria-hidden="true"
+              style={{ backgroundImage: 'url(/img/sk-flip-tools.webp)' }}
+            />
             <h3>{t.softwareDevelopment}</h3>
             <p className="eg">{t.forExampleAnAppStore}</p>
             <dl>
@@ -41,10 +49,6 @@ export default function Services() {
               <div>
                 <dt>AI</dt>
                 <dd>{t.agentsThatFillYourSystems}</dd>
-              </div>
-              <div>
-                <dt>{t.apps}</dt>
-                <dd>{t.appsForAppStoreOr}</dd>
               </div>
             </dl>
             <a className="sl" href={href('software')}>

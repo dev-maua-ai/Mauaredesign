@@ -8,13 +8,13 @@ export default function Ways() {
   return (
     <main id="ways">
       <div>
-        <a href="https://maua.ai/plan">
+        <a href="#plan">
           <span>{t.forOrganisations}</span>
           <h2>{t.callCharlie}</h2>
           <p>{t.youLeaveWithAProposal}</p>
-          <b>{t.planA20MinuteCall}</b>
+          <b>{t.scheduleACall}</b>
         </a>
-        <a href="https://wa.me/3197010251603?text=Hi%20Maua!%20Here%27s%20my%20first%20task%3A%20">
+        <a href={t.httpsWaMe3197010251603Text}>
           <span>{t.forAPracticeStudioOr}</span>
           <h2>WhatsApp</h2>
           <p>{t.sendTheDigitalJobYou}</p>

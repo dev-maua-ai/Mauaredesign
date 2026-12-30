@@ -25,8 +25,8 @@ export default function Hero() {
           </h1>
           <p className="sub">{t.aPersonReadsEveryMessage}</p>
           <div className="cta">
-            <a className="btn" href="https://maua.ai/plan">
-              {t.planA20MinuteCall}
+            <a className="btn" href="#plan">
+              {t.scheduleACall}
             </a>
           </div>
         </div>
@@ -35,7 +35,7 @@ export default function Hero() {
             <div aria-hidden="true">
               <div className="gl4" />
               <div className="v v0">
-                <img src="/img/hi-chat.webp" alt="" width="1000" height="1000" />
+                <img src="/img/sk-chat.webp" alt="" width="1000" height="1000" />
                 <div className="tp t0">
                   <div className="th">
                     <img src="/img/maua-favicon.png" alt="" width="46" height="46" />
@@ -55,31 +55,30 @@ export default function Hero() {
               </div>
               <div className="v v1">
                 <div className="bx4">
-                  <img src="/img/hi-box.webp" alt="" width="750" height="1004" />
+                  <img src="/img/sk-box.webp" alt="" width="750" height="1004" />
                   <b>{t.email}</b>
                 </div>
                 <div className="sl4">
                   <span>
-                    <img src="/img/hi-letter.webp" alt="" width="378" height="252" />
+                    <img src="/img/sk-letter.webp" alt="" width="380" height="278" />
                     <i>@</i>
                   </span>
                   <span>
-                    <img src="/img/hi-letter.webp" alt="" width="378" height="252" />
+                    <img src="/img/sk-letter.webp" alt="" width="380" height="278" />
                     <i>@</i>
                   </span>
                   <span>
-                    <img src="/img/hi-letter.webp" alt="" width="378" height="252" />
+                    <img src="/img/sk-letter.webp" alt="" width="380" height="278" />
                     <i>@</i>
                   </span>
                 </div>
                 <div className="tp t1">{t.thanksIAmReadingIt}</div>
               </div>
               <div className="v v2">
-                <img className="ha" src="/img/hi-hand-a.webp" alt="" width="240" height="330" />
-                <img className="hb" src="/img/hi-hand-b.webp" alt="" width="270" height="365" />
-                <img className="tw" src="/img/hi-two.webp" alt="" width="1536" height="1024" />
-                <div className="tp t2">{t.hi}</div>
-                <div className="tp t3">{t.hello}</div>
+                <img className="tw" src="/img/sk-call.webp" alt="" width="1229" height="819" />
+                <div className="tp t2">{t.whereDoesItGetStuck}</div>
+                <div className="tp t3">{t.inThePlanningItCosts}</div>
+                <div className="tp t4">{t.thenWeStartThere}</div>
               </div>
               <div className="card k0" data-s="0">
                 <span className="tile own">

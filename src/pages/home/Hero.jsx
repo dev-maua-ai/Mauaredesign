@@ -28,8 +28,8 @@ export default function Hero() {
           </h1>
           <p className="sub">{t.weBuildItTrainYour}</p>
           <div className="cta">
-            <a className="btn" href="https://maua.ai/plan">
-              {t.planA20MinuteCall}
+            <a className="btn" href="#plan">
+              {t.scheduleACall}
             </a>
           </div>
         </div>
@@ -60,7 +60,7 @@ export default function Hero() {
                       <path d="M4 9h18M4 17h12" stroke="#1c1b18" strokeWidth="2.2" strokeLinecap="round" />
                     </svg>
                     <div style={{ textAlign: 'center', lineHeight: '1.25' }}>
-                      <strong>{t.assistant}</strong>
+                      <strong>{t.yourAi}</strong>
                       <div id="st" data-s="0">
                         <div className="sw">
                           <span>{t.ready}</span>
@@ -93,8 +93,8 @@ export default function Hero() {
                       </div>
                     </div>
                     <div id="rows">
-<StepRows steps={steps} copy={copy} />
-</div>
+                      <StepRows steps={steps} copy={copy} />
+                    </div>
                     <div className="it">
                       <div>
                         <div

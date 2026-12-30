@@ -44,7 +44,7 @@ export default function publicSector(copy) {
       async () => {
         const fb = one(p, '.fb'),
           ty = one(p, '.ty'),
-          T = copy.careIsStuckWhatNow;
+          T = copy.heRefusesCareWhatNow;
         await w(700);
         fb.classList.add('f');
         S(gc[0], 1);
@@ -89,7 +89,11 @@ export default function publicSector(copy) {
         await w(200);
         bt.classList.remove('hit');
         S(bt, 2);
-        await w(2400);
+        await w(700);
+        one(p, '.ml').classList.add('on');
+        await w(3000);
+        one(p, '.an').classList.add('on');
+        await w(3400);
       },
       async () => {
         const li = all(p, '.tr li'),
@@ -118,6 +122,7 @@ export default function publicSector(copy) {
         S(li[2], 2);
         S(gc[1], 2);
         S(st, 2);
+        S(one(p, '.hq'), 2);
         tr.style.setProperty('--p', 1);
         await w(500);
         S(li[3], 1);
@@ -127,6 +132,26 @@ export default function publicSector(copy) {
         await w(2300);
       },
     ];
+    // The old way first: notes land one by one, the line crawls. Then everything is pulled into the app
+    const before = async () => {
+      const N = all(p, '.bn');
+      await w(350);
+      p.classList.add('slow');
+      for (const e of N) {
+        e.classList.add('in');
+        await w(760);
+      }
+      await w(1700);
+      const o = one(p, '.old');
+      for (const e of N) {
+        e.style.setProperty('--x', o.offsetWidth / 2 - e.offsetLeft - e.offsetWidth / 2 + 'px');
+        e.style.setProperty('--y', 280 - e.offsetTop - e.offsetHeight / 2 + 'px');
+        e.classList.add('go');
+        await w(110);
+      }
+      p.classList.add('now');
+      await w(900);
+    };
     const reset = () => zero(p);
     try {
       for (let n = 0; ; n++) {
@@ -136,6 +161,7 @@ export default function publicSector(copy) {
           reset();
           p.classList.remove('dim');
         }
+        await before();
         await scenes[c]();
         if (!hold) {
           go((c + 1) % 3);
@@ -148,10 +174,11 @@ export default function publicSector(copy) {
   };
   const zero = (p) => {
     const S = (e, n) => (e.dataset.s = n);
-    p.classList.remove('dim');
+    p.classList.remove('dim', 'now', 'slow');
+    all(p, '.bn').forEach((e) => e.classList.remove('in', 'go'));
     wv.classList.add('rs');
     all(p, '[data-s]').forEach((e) => S(e, 0));
-    all(p, '.it,.p').forEach((e) => e.classList.remove('on'));
+    all(p, '.it,.p,.ml,.an').forEach((e) => e.classList.remove('on'));
     all(p, '.busy,.f,.r:not(.ft)').forEach((e) => e.classList.remove('busy', 'f', 'r'));
     all(p, '.tr').forEach((e) => e.style.removeProperty('--p'));
     all(p, '.ty').forEach((e) => (e.textContent = copy.askAnything));
@@ -162,14 +189,22 @@ export default function publicSector(copy) {
     const e = one(pb, '.cv');
     wv.style.setProperty(
       '--z',
-      Math.min(wv.clientWidth / (e.offsetWidth + 14), wv.clientHeight / e.offsetHeight, 1.12),
+      Math.min(
+        wv.clientWidth / (e.offsetWidth + 14),
+        (wv.clientHeight -
+          parseFloat(getComputedStyle(wv).getPropertyValue('--ct')) -
+          parseFloat(getComputedStyle(wv).getPropertyValue('--cb'))) /
+          e.offsetHeight,
+        1.12,
+      ),
     );
   };
   new ResizeObserver(fit).observe(wv);
   fit();
   const done = () => {
+    pn.forEach((p) => p.classList.add('now'));
     all(pb, '.wv [data-s]').forEach((e) => (e.dataset.s = 2));
-    all(pb, '.wv .it,.wv .ci .p').forEach((e) => e.classList.add('on'));
+    all(pb, '.wv .it,.wv .ci .p,.wv .ml,.wv .an').forEach((e) => e.classList.add('on'));
     all(pb, '.fc').forEach((e) => e.classList.add('busy'));
     one(pb, '.tr').style.setProperty('--p', 1);
   };

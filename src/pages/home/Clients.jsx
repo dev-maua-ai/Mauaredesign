@@ -28,13 +28,6 @@ export default function Clients() {
                 />
               </li>
               <li aria-hidden={copy > 0 || undefined}>
-                <img
-                  src="/img/client-helden.png"
-                  alt={copy ? '' : 'Helden Inc.'}
-                  style={{ width: '206px' }}
-                />
-              </li>
-              <li aria-hidden={copy > 0 || undefined}>
                 <img src="/img/client-cce.svg" alt={copy ? '' : 'CCE'} style={{ width: '78px' }} />
               </li>
               <li aria-hidden={copy > 0 || undefined} className="g">

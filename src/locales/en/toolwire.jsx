@@ -2,17 +2,111 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Toolwire | Connect your AI to your apps',
+    description:
+      'Toolwire connects Claude, ChatGPT or the AI you already use to Slack, Notion, HubSpot and your other apps.',
+  },
   hero: {
     oneWireFromYourAi: 'One wire from your AI to your apps',
     oneWire: 'One wire',
     fromYourAiToYour: 'from your AI to your apps',
-    toolwirePlugsClaudeOrChatgpt:
-      'Toolwire plugs Claude or ChatGPT into the apps you use. You ask in plain words, and the work gets done.',
+    toolwirePlugsClaudeChatgpt:
+      'Toolwire plugs Claude, ChatGPT or the AI you already use into your apps. You ask in plain words, and the work gets done.',
     useToolwireNow: 'Use Toolwire now',
     howItWorks: 'How it works',
     exampleARequestInClaude:
       'Example: a request in Claude or ChatGPT travels along a red cable through Maua Toolwire to HubSpot, Slack, Notion, Linear or Stripe, and the answer comes back.',
     yourAi: 'Your AI',
+  },
+  why: {
+    whyUseIt: (
+      <>
+        <em className="hl">Why</em>
+        {' use it?'}
+      </>
+    ),
+    knowledge: 'Knowledge',
+    rules: 'Rules',
+    skills: 'Skills',
+    herAi: 'Her AI',
+    hisAi: 'His AI',
+    youWorkAsOneTeam: 'You work as one team',
+    everyonesAiUsesTheSame: 'Everyone’s AI uses the same company knowledge, rules and skills.',
+    anotherAi: 'Another AI',
+    apps: 'Apps',
+    youCanUseAnyAi: 'You can use any AI',
+    ifYouSwitchOrIf: 'If you switch, or if AI changes, your apps, rules and skills stay in place.',
+    miaCanChangeRules: (
+      <>
+        Mia<small>Can change rules</small>
+        <i className="sg y" />
+      </>
+    ),
+    samCanChangeRules: (
+      <>
+        Sam<small>Can change rules</small>
+        <i className="sg m" />
+      </>
+    ),
+    anaCanChangeRules: (
+      <>
+        Ana<small>Can change rules</small>
+        <i className="sg" />
+      </>
+    ),
+    miaGaveSamAccess: 'Mia gave Sam access',
+    samChangedARule: 'Sam changed a rule',
+    itHelpsYouStayCompliant: 'It helps you stay compliant',
+    youDecideWhoCanDo: 'You decide who can do what, and you can see who changed what.',
+    whatIsASkill: 'What is a skill?',
+    itShowsYourAiHow:
+      'It shows your AI how you do a task, such as writing a quote. We make your first skills from your answers to the questionnaire.',
+  },
+  safe: {
+    howSafeIsIt: (
+      <>
+        {'How '}
+        <em className="hl">safe</em>
+        {' is it?'}
+      </>
+    ),
+    youGetYourOwnPrivate: 'You get your own private server',
+    toolwireRunsOnAVps: 'Toolwire runs on a VPS, an online computer just for your organisation.',
+    weCantSeeYourChats: 'We can’t see your chats',
+    theyStayInClaudeOr: 'They stay in Claude or ChatGPT.',
+    recordsAreDeletedAfter30: 'Records are deleted after 30 days',
+    toolwireOnlyRecordsTheActions: 'Toolwire only records the actions it does in your apps.',
+    youChooseWhichAppsTo: 'You choose which apps to connect',
+    yourAssistantNeverSeesYour: 'Your assistant never sees your passwords.',
+    toolwireActsWhenYouAsk: 'Toolwire acts when you ask',
+    anAutomationOnlyRunsAfter: 'An automation only runs after someone in your team turns it on.',
+    yourChat: 'Your chat',
+    weCantReadThis: 'We can’t read this',
+    yourServer: 'Your server',
+    mailSent1002: (
+      <>
+        Mail sent<small>10:02</small>
+      </>
+    ),
+    eventAdded1015: (
+      <>
+        Event added<small>10:15</small>
+      </>
+    ),
+    messagePosted1031: (
+      <>
+        Message posted<small>10:31</small>
+      </>
+    ),
+    automation: 'Automation',
+    onlyForYourOrganisation: 'Only for your organisation',
+    goneAfter30Days: 'Gone after 30 days',
+    turnedOnByMia: 'Turned on by Mia',
+    password: 'Password ••••••',
+    weDontSellYourData: 'We don’t sell your data or use it to train AI.',
+    claudeOrChatgptDoesSee:
+      'Claude or ChatGPT does see the results of what you ask, under the terms you have with them.',
   },
   ask: {
     thingsYouCanAskIt: (
@@ -51,8 +145,8 @@ export default {
         <em className="hl">let it run</em>
       </>
     ),
-    describeItInPlainText:
-      'Describe it in plain text, answer a short questionnaire, or upload a picture of the flow you already have. Toolwire turns it into a skill, so your AI does it the same way every time.',
+    toolwireWorksWithSkills:
+      'Toolwire works with skills. You can write a skill in plain text, answer a short questionnaire, or upload a picture of the flow you already have. Toolwire sets it up, so your AI does it the same way every time.',
     newMessageInNewClients: 'New message in #new-clients',
     startsIt: 'Starts it',
     listening: 'Listening…',
@@ -154,8 +248,9 @@ export default {
       </>
     ),
     useToolwireNow: 'Use Toolwire now',
-    yourDataStaysOnServers: 'Your data stays on servers in the EU and never trains AI.',
-    ratherHaveUsSetIt: 'Rather have us set it up? Plan a 20-minute call',
+    toolwireRunsOnServersIn:
+      'Toolwire runs on servers in the EU. The terms of your own AI provider apply to what you send to it.',
+    ratherHaveUsSetIt: 'Rather have us set it up? Schedule a call',
   },
   scenes: {
     postThisWeeksNewDeals: 'Post this week’s new deals in #sales.',

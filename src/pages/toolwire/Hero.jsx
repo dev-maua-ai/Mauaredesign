@@ -23,7 +23,7 @@ export default function Hero() {
               <i>{t.fromYourAiToYour}</i>
             </span>
           </h1>
-          <p className="sub">{t.toolwirePlugsClaudeOrChatgpt}</p>
+          <p className="sub">{t.toolwirePlugsClaudeChatgpt}</p>
           <div className="acts">
             <div className="cta">
               <a className="btn" href="https://toolwire.maua.ai/signup">

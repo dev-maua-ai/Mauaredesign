@@ -3,7 +3,7 @@ import Clients from './Clients.jsx';
 import PublicSector from './PublicSector.jsx';
 import Services from './Services.jsx';
 import ToolwireDemo from './ToolwireDemo.jsx';
-import Teams from '../../components/Teams.jsx';
+import WhyMaua from './WhyMaua.jsx';
 import About from './About.jsx';
 import Newsroom from './Newsroom.jsx';
 import Faq from './Faq.jsx';
@@ -16,10 +16,10 @@ export default function HomePage() {
     <>
       <Hero />
       <Clients />
-      <PublicSector />
-      <Services />
       <ToolwireDemo />
-      <Teams />
+      <PublicSector />
+      <WhyMaua />
+      <Services />
       <About />
       <Newsroom />
       <Faq />

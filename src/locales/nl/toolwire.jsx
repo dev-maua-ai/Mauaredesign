@@ -2,17 +2,111 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Toolwire | Verbind je AI met je apps',
+    description:
+      'Toolwire verbindt Claude, ChatGPT of de AI die je al gebruikt met Slack, Notion, HubSpot en je andere apps.',
+  },
   hero: {
     oneWireFromYourAi: 'Eén draad van je AI naar je apps',
     oneWire: 'Eén draad',
     fromYourAiToYour: 'van je AI naar je apps',
-    toolwirePlugsClaudeOrChatgpt:
-      'Toolwire sluit Claude of ChatGPT aan op de apps die je gebruikt. Jij vraagt het in gewone taal, en het werk wordt gedaan.',
+    toolwirePlugsClaudeChatgpt:
+      'Toolwire sluit Claude, ChatGPT of de AI die je al gebruikt aan op je apps. Jij vraagt het in gewone taal, en het werk wordt gedaan.',
     useToolwireNow: 'Start met Toolwire',
     howItWorks: 'Zo werkt het',
     exampleARequestInClaude:
       'Voorbeeld: een vraag in Claude of ChatGPT gaat via een rode kabel door Maua Toolwire naar HubSpot, Slack, Notion, Linear of Stripe, en het antwoord komt terug.',
     yourAi: 'Je AI',
+  },
+  why: {
+    whyUseIt: (
+      <>
+        <em className="hl">Waarom</em>
+        {' gebruik je het?'}
+      </>
+    ),
+    knowledge: 'Kennis',
+    rules: 'Regels',
+    skills: 'Skills',
+    herAi: 'Haar AI',
+    hisAi: 'Zijn AI',
+    youWorkAsOneTeam: 'Jullie werken als één team',
+    everyonesAiUsesTheSame: 'Ieders AI gebruikt dezelfde bedrijfskennis, regels en skills.',
+    anotherAi: 'Een andere AI',
+    apps: 'Apps',
+    youCanUseAnyAi: 'Je kunt elke AI gebruiken',
+    ifYouSwitchOrIf: 'Stap je over, of verandert AI? Je apps, regels en skills blijven staan.',
+    miaCanChangeRules: (
+      <>
+        Mia<small>Mag regels wijzigen</small>
+        <i className="sg y" />
+      </>
+    ),
+    samCanChangeRules: (
+      <>
+        Sam<small>Mag regels wijzigen</small>
+        <i className="sg m" />
+      </>
+    ),
+    anaCanChangeRules: (
+      <>
+        Ana<small>Mag regels wijzigen</small>
+        <i className="sg" />
+      </>
+    ),
+    miaGaveSamAccess: 'Mia gaf Sam toegang',
+    samChangedARule: 'Sam wijzigde een regel',
+    itHelpsYouStayCompliant: 'Het helpt je compliant te blijven',
+    youDecideWhoCanDo: 'Jij bepaalt wie wat mag, en je ziet wie wat heeft gewijzigd.',
+    whatIsASkill: 'Wat is een skill?',
+    itShowsYourAiHow:
+      'Die laat je AI zien hoe jullie een taak doen, zoals een offerte schrijven. We maken je eerste skills op basis van je antwoorden op de vragenlijst.',
+  },
+  safe: {
+    howSafeIsIt: (
+      <>
+        {'Hoe '}
+        <em className="hl">veilig</em>
+        {' is het?'}
+      </>
+    ),
+    youGetYourOwnPrivate: 'Je krijgt je eigen privéserver',
+    toolwireRunsOnAVps: 'Toolwire draait op een VPS, een online computer alleen voor jouw organisatie.',
+    weCantSeeYourChats: 'We kunnen je chats niet zien',
+    theyStayInClaudeOr: 'Die blijven in Claude of ChatGPT.',
+    recordsAreDeletedAfter30: 'Registraties worden na 30 dagen verwijderd',
+    toolwireOnlyRecordsTheActions: 'Toolwire legt alleen vast wat het in je apps doet.',
+    youChooseWhichAppsTo: 'Jij kiest welke apps je koppelt',
+    yourAssistantNeverSeesYour: 'Je assistent ziet nooit je wachtwoorden.',
+    toolwireActsWhenYouAsk: 'Toolwire doet iets als jij het vraagt',
+    anAutomationOnlyRunsAfter: 'Een automatisering draait pas nadat iemand in je team die aanzet.',
+    yourChat: 'Jouw chat',
+    weCantReadThis: 'Dit kunnen wij niet lezen',
+    yourServer: 'Jouw server',
+    mailSent1002: (
+      <>
+        Mail verstuurd<small>10:02</small>
+      </>
+    ),
+    eventAdded1015: (
+      <>
+        Afspraak gezet<small>10:15</small>
+      </>
+    ),
+    messagePosted1031: (
+      <>
+        Bericht geplaatst<small>10:31</small>
+      </>
+    ),
+    automation: 'Automatisering',
+    onlyForYourOrganisation: 'Alleen voor jouw organisatie',
+    goneAfter30Days: 'Weg na 30 dagen',
+    turnedOnByMia: 'Aangezet door Mia',
+    password: 'Wachtwoord ••••••',
+    weDontSellYourData: 'We verkopen je data niet en trainen er geen AI mee.',
+    claudeOrChatgptDoesSee:
+      'Claude of ChatGPT ziet wel de resultaten van wat je vraagt, onder de voorwaarden die jij met hen hebt.',
   },
   ask: {
     thingsYouCanAskIt: (
@@ -51,8 +145,8 @@ export default {
         <em className="hl">laat het lopen</em>
       </>
     ),
-    describeItInPlainText:
-      'Beschrijf het in gewone tekst, vul een korte vragenlijst in of upload een afbeelding van je bestaande flow. Toolwire maakt er een skill van, zodat je AI het elke keer op dezelfde manier doet.',
+    toolwireWorksWithSkills:
+      'Toolwire werkt met skills. Je schrijft een skill in gewone tekst, beantwoordt een korte vragenlijst of uploadt een foto van de flow die je al hebt. Toolwire zet hem klaar, zodat je AI het elke keer op dezelfde manier doet.',
     newMessageInNewClients: 'Nieuw bericht in #nieuwe-klanten',
     startsIt: 'Start het proces',
     listening: 'Luistert…',
@@ -75,7 +169,7 @@ export default {
     markedAsClient: 'Gemarkeerd als klant',
     postInTeam: 'Post in #team',
     step5: 'Stap 5',
-    tellingTheTeam: 'Vertelt het team…',
+    tellingTheTeam: 'Brengt het team op de hoogte…',
     postedInTeam: 'Gepost in #team',
     runIt: 'Laat lopen',
     exampleWhatHappensWhenA: 'Voorbeeld: wat er gebeurt als een nieuwe klant tekent.',
@@ -110,7 +204,7 @@ export default {
     firstTaskAdded: 'Eerste taak toegevoegd',
     updatingTheContact: 'Werkt contact bij…',
     markedAsClient: 'Gemarkeerd als klant',
-    tellingTheTeam: 'Vertelt het team…',
+    tellingTheTeam: 'Brengt het team op de hoogte…',
     postedInTeam: 'Gepost in #team',
     assistant: 'Assistent',
     ready2: (
@@ -155,8 +249,9 @@ export default {
       </>
     ),
     useToolwireNow: 'Start met Toolwire',
-    yourDataStaysOnServers: 'Je data blijft op servers in de EU en traint nooit AI.',
-    ratherHaveUsSetIt: 'Liever dat wij het inrichten? Plan 20 minuten',
+    toolwireRunsOnServersIn:
+      'Toolwire draait op servers in de EU. Voor wat je naar je eigen AI-aanbieder stuurt, gelden hun voorwaarden.',
+    ratherHaveUsSetIt: 'Liever dat wij het inrichten? Plan een gesprek',
   },
   scenes: {
     postThisWeeksNewDeals: 'Post de nieuwe deals van deze week in #sales.',

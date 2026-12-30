@@ -10,7 +10,7 @@ export default function clientSideScene() {
       const W = cell.clientWidth,
         H = cell.clientHeight,
         ph = sc.classList.contains('cs2'),
-        w = tall.matches && ph ? 1020 : 1240,
+        w = tall.matches ? (ph ? 1020 : 1290) : 1240,
         h = 1010,
         k = Math.min(W / w, (H - 14) / h, 1);
       sc.style.transform = `translate(${(W - 1240 * k) / 2}px,${Math.max(0, (H - h * k) / 2)}px) scale(${k})`;

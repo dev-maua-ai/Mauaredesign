@@ -11,8 +11,8 @@ export default function GetStarted() {
         <h2>{t.whereDoWeStart}</h2>
         <p>{t.tellUsInTwentyMinutes}</p>
         <div className="cta">
-          <a className="btn" href="https://maua.ai/plan">
-            {t.planA20MinuteCall}
+          <a className="btn" href="#plan">
+            {t.scheduleACall}
           </a>
         </div>
         <p className="stu">{t.studentOrFromAUniversity}</p>

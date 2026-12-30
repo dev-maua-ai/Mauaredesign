@@ -20,13 +20,13 @@ export default function Talk() {
           loading="lazy"
         />
         <div>
-          <p>{t.inTwentyMinutesICan}</p>
+          <p>{t.n20MinutesAndWellKnow}</p>
           <p className="w3">
             <strong>Charlie Duran</strong>
             <span>{t.founderOfMaua}</span>
           </p>
           <div className="b3">
-            <a href="https://maua.ai/plan">{t.pickATimeWithCharlie}</a>
+            <a href="#plan">{t.pickATimeWithCharlie}</a>
             <a href={href('contact')}>{t.orSendAMessage}</a>
           </div>
         </div>

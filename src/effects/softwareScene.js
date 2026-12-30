@@ -10,7 +10,7 @@ export default function softwareScene() {
       const W = cell.clientWidth,
         H = cell.clientHeight,
         ph = sc.classList.contains('cs2'),
-        w = tall.matches && ph ? 1020 : 1240,
+        w = tall.matches ? (ph ? 1020 : 1290) : 1240,
         h = 1010,
         k = Math.min(W / w, (H - 14) / h, 1);
       sc.style.transform = `translate(${(W - 1240 * k) / 2}px,${Math.max(0, (H - h * k) / 2)}px) scale(${k})`;
@@ -47,72 +47,125 @@ export default function softwareScene() {
     };
   const C = $$('.sc .card'),
     cls = (e, c, v) => e.classList.toggle(c, v);
-  const N = $$('.nt3'),
-    Q = $$('.rq li:not(.ap)'),
-    B = $('.rq .go2'),
-    W = $('#nw');
-  const num = (n) => {
-    W.textContent = n;
-    W.classList.remove('up');
-    void W.offsetWidth;
-    W.classList.add('up');
+  const S = $$('.cs'),
+    TP = $$('.tps span'),
+    AL = '.nt3,.src,.tk,.mv,.srch,.dl li,.dc mark,.fld';
+  let c = 0;
+  const at = (i) => {
+    TP.forEach((e, j) => cls(e, 'now', j === i));
+    S.forEach((e, j) => cls(e, 'now', j === i));
+  };
+  const press = async (b) => {
+    cls(b, 'rd', 1);
+    await wait(1000);
+    cls(b, 'ht', 1);
+    await wait(180);
+    cls(b, 'ht', 0);
+    st(b, 2);
+    await wait(500);
   };
   const play = async () => {
-    const up = [2, 5, 7, 10, 11, 14],
-      dn = [11, 9, 7, 4, 2, 1];
-    for (let i = 0; i < 6; i++) {
-      cls(N[i], 'in', 1);
-      num(up[i]);
-      await wait(i < 2 ? 620 : 400);
+    const s = S[c],
+      q = (x) => [...s.querySelectorAll(x)],
+      N = q('.nt3'),
+      F = q('.fld'),
+      wk = q('.cal strong')[0];
+    at(c);
+    await wait(700);
+    const slow = (async () => {
+      if (wk)
+        for (const n of [2, 4, 7, 9, 11]) {
+          await wait(620);
+          wk.textContent = n;
+          wk.classList.remove('up');
+          void wk.offsetWidth;
+          wk.classList.add('up');
+        }
+      for (const f of F) {
+        cls(f, 'in', 1);
+        await wait(330);
+      }
+    })();
+    const R = q('.src');
+    for (const [i, e] of N.entries()) {
+      if (R[i]) cls(R[i], 'in', 1);
+      cls(e, 'in', 1);
+      await wait(R[i] ? 1350 : 1050);
     }
-    await wait(1700);
-    run(C[0], 5600);
-    await wait(500);
-    for (let i = 0; i < 6; i++) {
-      const e = N[i],
-        r = Q[i];
-      e.style.setProperty('--x', 620 - e.offsetLeft - e.offsetWidth / 2 + 'px');
-      e.style.setProperty(
-        '--y',
-        44 +
-          28 +
-          74 +
-          r.offsetTop -
-          Q[0].offsetTop +
-          r.offsetHeight / 2 -
-          e.offsetTop -
-          e.offsetHeight / 2 +
-          'px',
-      );
+    await slow;
+    await wait(1500);
+    for (const e of N) {
+      e.style.setProperty('--x', 765 - e.offsetLeft - e.offsetWidth / 2 + 'px');
+      e.style.setProperty('--y', 540 - e.offsetTop - e.offsetHeight / 2 + 'px');
       cls(e, 'go', 1);
-      await wait(430);
-      cls(r, 'on', 1);
-      num(dn[i]);
-      await wait(330);
+      await wait(170);
     }
-    await wait(350);
-    cls(B, 'rd', 1);
-    await wait(900);
-    cls(B, 'ht', 1);
-    await wait(180);
-    cls(B, 'ht', 0);
-    st(B, 2);
-    st(C[0], 2);
-    num(0);
-    await wait(900);
+    F.slice(1)
+      .reverse()
+      .forEach((f, i) => setTimeout(() => cls(f, 'go', 1), i * 60));
+    await wait(260);
+    cls(s, 'ok', 1);
+    await wait(1100);
+    if (c === 0) {
+      const K = q('.tk');
+      for (const [i, r] of R.entries()) {
+        cls(r, 'rd', 1);
+        await wait(750);
+        cls(K[i], 'in', 1);
+        await wait(850);
+        cls(K[i], 'ok', 1);
+        cls(r, 'rd', 0);
+        cls(r, 'ok', 1);
+        await wait(1050);
+      }
+      cls(s, 'lit', 1);
+    }
+    if (c === 1) {
+      const m = q('.mv')[0];
+      await wait(500);
+      cls(m, 'm1', 1);
+      await wait(1100);
+      await press(q('.go2')[0]);
+      cls(m, 'm2', 1);
+      await wait(700);
+      cls(s, 'lit', 1);
+    }
+    if (c === 2) {
+      cls(q('.srch')[0], 'on', 1);
+      await wait(1200);
+      for (const l of q('.dl li')) {
+        cls(l, 'on', 1);
+        await wait(380);
+      }
+      await wait(400);
+      for (const m of q('.dc mark')) {
+        cls(m, 'on', 1);
+        await wait(560);
+      }
+      await press(q('.go2')[0]);
+      cls(s, 'lit', 1);
+    }
   };
   const reset = () => {
-      N.forEach((e) => e.classList.remove('in', 'go'));
-      Q.forEach((e) => cls(e, 'on', 0));
-      cls(B, 'rd', 0);
-      st(B, 0);
-      st(C[0], 0);
-      W.textContent = 0;
+      const s = S[c];
+      cls(s, 'now', 0);
+      setTimeout(() => {
+        s.classList.remove('ok', 'lit');
+        s.querySelectorAll(AL).forEach((e) => e.classList.remove('in', 'go', 'on', 'ok', 'rd', 'm1', 'm2'));
+        s.querySelectorAll('.row,.go2').forEach((e) => {
+          st(e, 0);
+          cls(e, 'rd', 0);
+        });
+        const k = s.querySelector('.cal strong');
+        if (k) k.textContent = 1;
+      }, 600);
+      c = (c + 1) % 3;
     },
     end = () => {
-      Q.forEach((e) => cls(e, 'on', 1));
-      st(B, 2);
-      st(C[0], 2);
+      at(0);
+      cls(S[0], 'ok', 1);
+      cls(S[0], 'lit', 1);
+      S[0].querySelectorAll('.src,.tk').forEach((e) => e.classList.add('in', 'ok'));
     };
   if (still) {
     sc.classList.add('in');

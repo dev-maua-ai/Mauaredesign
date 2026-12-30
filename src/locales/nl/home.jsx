@@ -2,6 +2,10 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Maua | Wij zetten AI aan het werk in je apps',
+    description: 'Maua bouwt AI in de apps die je gebruikt, traint je team en houdt alles draaiend.',
+  },
   hero: {
     wePutAiToWork: 'Wij zetten AI aan het werk in je apps',
     wePutAi: (
@@ -11,11 +15,11 @@ export default {
       </>
     ),
     toWorkInYourApps: 'aan het werk in je apps',
-    weBuildItTrainYour: 'We bouwen het, trainen je team en beheren het.',
-    planA20MinuteCall: 'Plan 20 minuten',
+    weBuildItTrainYour: 'We bouwen het, trainen je team en onze experts houden het draaiend.',
+    scheduleACall: 'Plan een gesprek',
     exampleAnAiAssistantOn:
       'Voorbeeld: een AI-assistent op een telefoon gebruikt Maua Toolwire en bereidt een afspraak voor, met AI-kennis, HubSpot, Calendly, Notion, een skill en Slack.',
-    assistant: 'Assistent',
+    yourAi: 'Je AI',
     ready: (
       <>
         <i />
@@ -50,10 +54,10 @@ export default {
   },
   clients: { theyAlreadyMadeTheCall: 'Zij belden ons al' },
   publicSector: {
-    thePublicSectorAlreadyWorks: (
+    healthcareAndThePublicSector: (
       <>
-        {'De publieke sector '}
-        <u>werkt al met ons</u>
+        {'De zorg en de publieke sector '}
+        <u>werken al met ons</u>
       </>
     ),
     weBuildAiNativeApps: (
@@ -69,15 +73,32 @@ export default {
     healthcareExpertise: 'Zorg, expertise',
     cceAdvisesWhenCareFor:
       'Het CCE adviseert als de zorg voor iemand vastloopt. Die kennis moest sneller bij zorgverleners komen.',
-    anAppInTheApp: 'Een app in de App Store, een eigen GPT en een portal met e-learning.',
+    smartPersonalisedAndEasyAccess: 'Slimme, persoonlijke en makkelijke toegang tot 37 jaar expertise.',
     publicSector: 'Overheid',
     aPublicProgrammeRanIts: 'Een publiek programma draaide zijn werkproces op mail en spreadsheets.',
-    workflowAutomationOnTheirOwn: 'Workflow-automatisering op eigen server.',
+    workflowAutomationOnAServer: 'Workflow-automatisering op een server in de EU.',
     healthcare: 'Zorg',
     clientsOfAPsychologyPractice:
       'Cliënten van een psychologiepraktijk raakten de draad kwijt tussen sessies.',
-    anAppStoreAppIn: 'Een App Store-app waarin cliënten hun eigen traject volgen.',
+    anAppStoreAppIn: 'Een App Store-app waarin cliënten hun eigen voortgang bijhouden.',
     exampleOfAScreenThat: 'Voorbeeld van een scherm dat een vraag beantwoordt en een e-learningles toont',
+    before: 'Eerst',
+    theKnowledgeIsThereFinding: 'De kennis is er. Zoeken duurt te lang.',
+    now: 'Nu',
+    askTheQuestionAndGet: 'Stel de vraag en krijg de volgende stap.',
+    question: 'Vraag',
+    advice: 'Advies',
+    questionFromACareTeam: (
+      <>
+        <small>Vraag van een zorgteam</small>Hij weigert zorg. Wat nu?
+      </>
+    ),
+    whoKnowsThis: 'Wie weet dit?',
+    replyWeWillLookIt: (
+      <>
+        <small>Antwoord</small>We zoeken het op.
+      </>
+    ),
     careAssistant: 'Zorgassistent',
     ready: (
       <>
@@ -104,14 +125,14 @@ export default {
         ik helpen?
       </>
     ),
-    careIsStuckWhatNow: 'Zorg loopt vast. Wat nu?',
+    heRefusesCareWhatNow: 'Hij weigert zorg. Wat nu?',
     letMeLookThatUp: 'Ik zoek het even op.',
     askingTheCceGpt: 'Vraagt CCE GPT…',
     cceGptAsked: 'CCE GPT gevraagd',
     findingALesson: 'Zoekt een les…',
     lessonFound: 'Les gevonden',
-    startWithToday: 'Begin bij vandaag',
-    lookAtWhatChangedFirst: 'Kijk eerst wat er veranderde. Les 2 laat zien hoe.',
+    findOutWhatChanged: 'Zoek uit wat er veranderde',
+    askTheNightShiftWhen: 'Vraag de nachtdienst wanneer het begon. Les 2 laat zien hoe, in 6 minuten.',
     askAnything: 'Vraag maar',
     app: 'App',
     ready2: 'Klaar',
@@ -124,6 +145,22 @@ export default {
     lesson2: 'Les 2',
     exampleOfALaptopScreen:
       'Voorbeeld van een laptopscherm waarop mails en spreadsheets één gesorteerde lijst worden',
+    everyRequestIsSortedBy: 'Elke aanvraag wordt met de hand gesorteerd.',
+    requestsAreSortedAPerson: 'Aanvragen zijn gesorteerd. Een mens keurt alleen goed.',
+    request: 'Aanvraag',
+    reply: 'Antwoord',
+    mailNewRequestSeeAttachment: (
+      <>
+        <small>Mail</small>Nieuwe aanvraag, zie bijlage
+      </>
+    ),
+    mailDidYouGetMy: (
+      <>
+        <small>Mail</small>Heb je mijn mail gezien?
+      </>
+    ),
+    planningV4New: 'planning_v4_nieuw',
+    whoSendsTheReply: 'Wie stuurt het antwoord?',
     requests: 'Aanvragen',
     sorting: (
       <>
@@ -145,15 +182,27 @@ export default {
       </>
     ),
     readingTheMail: 'Leest de mail…',
-    questionSorted: 'Vraag gesorteerd',
+    wantsToJoin14January: 'Wil erbij zijn op 14 januari',
     readingTheSheet: 'Leest de sheet…',
-    planningUpdated: 'Planning bijgewerkt',
+    n14JanuaryOneSeatLeft: '14 januari: nog één plek',
     reportFiled: 'Verslag opgeslagen',
     numbersAdded: 'Cijfers ingevuld',
     oneNeedsYou: 'Eén wacht op jou',
-    shallISendTheReply: 'Zal ik het antwoord sturen?',
+    aNewParticipantFor14: 'Een nieuwe deelnemer voor 14 januari. Antwoord sturen?',
     approve: 'Akkoord',
     approved: 'Goedgekeurd',
+    replyToTheMunicipality: 'Antwoord aan de gemeente',
+    sent1042: 'Verstuurd 10:42',
+    subject: 'Onderwerp',
+    regionalMeetingOn14January: 'Regiobijeenkomst op 14 januari',
+    helloYouAreOnThe:
+      'Hallo, je staat op de lijst. We beginnen donderdag 14 januari om 10:00 uur in Utrecht, zaal 2. Om 12:00 uur zijn we klaar.',
+    agendaAndRoutePdf: 'Agenda en route.pdf',
+    municipality1044ThatWas: (
+      <>
+        <small>Gemeente, 10:44</small>Dat was snel! Tot donderdag.
+      </>
+    ),
     mail: 'Mail',
     n2New: '2 nieuw',
     empty: 'Leeg',
@@ -164,6 +213,16 @@ export default {
     storing: 'Slaat op…',
     stored: 'Opgeslagen',
     exampleOfAnIphoneApp: 'Voorbeeld van een iPhone-app met een traject en een dagelijkse check-in',
+    betweenSessionsTheThreadGets: 'Tussen sessies raakt de draad zoek.',
+    theNextStepIsAlways: 'De volgende stap heb je altijd op zak.',
+    session: 'Sessie',
+    nextSession: 'Volgende sessie',
+    whatWasMyExerciseAgain: 'Wat was mijn oefening ook alweer?',
+    twoWeeksLaterWhereDid: (
+      <>
+        <small>Twee weken later</small>Waar waren we gebleven?
+      </>
+    ),
     myTrajectory: 'Mijn traject',
     week3: (
       <>
@@ -186,8 +245,8 @@ export default {
     firstSession: 'Eerste sessie',
     exerciseAtHome: 'Oefening thuis',
     dailyCheckIn: 'Dagelijkse check-in',
-    nextSession: 'Volgende sessie',
     howWasToday: 'Hoe was vandaag?',
+    savedForThursday: 'Bewaard voor donderdag',
     exercise: 'Oefening',
     toDo: 'Te doen',
     doing: 'Bezig…',
@@ -199,6 +258,29 @@ export default {
     planning: 'Plant in…',
     exampleScreensWhatWeBuild: 'Voorbeeldschermen. Wat we voor klanten bouwen, blijft vertrouwelijk.',
   },
+  whyMaua: {
+    whyMaua: (
+      <>
+        {'Waarom '}
+        <em className="hl">Maua</em>?
+      </>
+    ),
+    weBuildYourAiAnd: (
+      <>
+        {'We bouwen je AI en leren je team ermee werken. Veilig, en '}
+        <span className="un">samen met jou</span>.
+      </>
+    ),
+    safe: 'Veilig',
+    yourDataIsOnPrivate: 'Je data staat op private servers in de EU.',
+    compliant: 'Volgens de regels',
+    weKeepYourGdprAnd: 'We houden je AVG- en AI Act-documenten actueel.',
+    builtWithYou: 'Samen met jou gebouwd',
+    weStartWithHowYour: 'We beginnen bij hoe je team nu werkt, en maken dat samen beter.',
+    yourTeamKeepsUpWith: 'Je team blijft bij met AI',
+    aTeamRunsItsOwn:
+      'Een team draait in twaalf weken zijn eigen AI-agent. Onze AI-onderzoeker van de universiteit volgt wat er verandert.',
+  },
   services: {
     whatWeDo: 'Wat we doen',
     trainingAndConsultancy: 'Training en advies',
@@ -206,8 +288,9 @@ export default {
     boardsTeamsAndWholeOrganisations:
       'Besturen, teams en hele organisaties leren AI veilig te gebruiken, en horen van ons waar het niet thuishoort.',
     seeTrainingAndConsultancy: 'Bekijk training en advies',
-    clientSide: 'Bij de klant',
-    hostingUpdatesAndAnSla: 'Hosting, updates en een SLA voor één vaste prijs per maand',
+    supportAndDevelopment: 'Beheer en doorontwikkeling',
+    hostingUpdatesAndSupportWith:
+      'Hosting, updates en support met duidelijke reactietijden, voor één vaste prijs per maand',
     ourDevelopersWorkAsYour:
       'Onze developers werken als je externe team. Ze bouwen door, brengen nieuwe versies uit en repareren wat stukgaat.',
     seeWhatTheTeamDoes: 'Bekijk wat het team doet',
@@ -215,9 +298,7 @@ export default {
     forExampleAnAppStore: 'Bijvoorbeeld een App Store-app voor een psychologiepraktijk',
     compliance: 'Compliance',
     gdprDpaAiActAnd: 'AVG, DPA, AI Act en DPIA',
-    agentsThatFillYourSystems: 'Agents die je systemen invullen',
-    apps: 'Apps',
-    appsForAppStoreOr: 'Apps voor App Store of Play Store, dashboards en portalen',
+    agentsThatFillYourSystems: 'Agents die gegevens in je systemen zetten',
     seeHowWeBuild: 'Bekijk hoe we bouwen',
   },
   toolwireDemo: {
@@ -227,12 +308,18 @@ export default {
         {' van je AI naar je apps'}
       </>
     ),
-    toolwirePlugsClaudeOrChatgpt:
-      'Toolwire sluit Claude of ChatGPT aan op de apps die je gebruikt. Jij vraagt het in gewone taal, en het werk wordt gedaan.',
+    toolwireIsOnePlaceWhere: 'Toolwire is één plek waar je hele team samen regelt hoe jullie AI gebruiken.',
+    itConnectsTheAiAssistant:
+      'Het verbindt de AI-assistent die je al gebruikt, zoals Claude of ChatGPT, met de apps waarin je werkt, zoals Gmail, Google Agenda of Slack.',
+    youAskPlanACall: 'Je vraagt “Plan morgen om 10 uur een call met Sam”, en het staat in je agenda.',
     seeHowToolwireWorks: 'Bekijk hoe Toolwire werkt',
     exampleARequestInClaude:
-      'Voorbeeld: een vraag in Claude of ChatGPT gaat via een rode kabel door Maua Toolwire naar HubSpot, Slack, Notion, Linear of Calendly, en het antwoord komt terug.',
+      'Voorbeeld: een vraag in Claude of ChatGPT om morgen om 10 uur een call met Sam te plannen gaat via een rode kabel door Maua Toolwire, en de call verschijnt in de agenda.',
     yourAi: 'Je AI',
+    tomorrow: 'Morgen',
+    teamMeeting: 'Teamoverleg',
+    callWithSam: 'Call met Sam',
+    lunch: 'Lunch',
   },
   about: {
     partOfDuranGroup: (
@@ -242,38 +329,36 @@ export default {
       </>
     ),
     mauaIsTheSoftwareAnd:
-      'Maua is het software- en AI-bedrijf van Duran Group, naast Helden Inc. voor leren en events. Voor jou betekent dat: een team dat al draait, hulp in jouw taal, en data die in de EU blijft.',
+      'Maua is het software- en AI-bedrijf van Duran Group, naast Helden Inc. voor leren en events. Voor jou betekent dat: een team dat al draait, hulp in jouw taal, en data die in de EU wordt opgeslagen. Onze teams werken vanuit Haarlem, Bali, Malang, Solo en Kinshasa.',
     ubuntuIAmBecauseWe: 'Ubuntu: ik ben omdat wij zijn',
     ubuntuIsAnAfricanPhilosophy:
       'Ubuntu is een Afrikaanse filosofie: wat je doet, moet goed zijn voor de gemeenschap. Daarom beginnen wij bij je team en daarna pas bij de techniek.',
     aTurningGlobeWithRed:
-      'Een draaiende wereldbol met rode pinnen in Nederland, Suriname, Indonesië en Congo',
-    theNetherlands: 'Nederland',
-    indonesia: 'Indonesië',
-    congo: 'Congo',
+      'Een draaiende wereldbol met rode pinnen in Haarlem, Bali, Malang, Solo en Kinshasa',
     viaHeldenIncOurTeam: 'Via Helden Inc. werkte ons team voor',
   },
   newsroom: {
+    readAllNews: 'Lees al het nieuws',
     fourStudentsAtUniversitasMuhammadiyah:
       'Vier studenten van Universitas Muhammadiyah Malang buigen zich over een puzzel op tafel',
     n23November2026Malang: '23 november 2026, Malang',
     studentsPlayOurGamesFirst: 'Studenten spelen onze games als eerste',
     atUniversitasMuhammadiyahMalangInformatics:
       'Aan Universitas Muhammadiyah Malang testen informaticastudenten een game voordat een klant dat doet.',
-    handsOverPapersANotebook: 'Handen boven papieren, een notitieboek en een laptop op een houten tafel',
-    compliance: 'Compliance',
-    whenYourSoftwareChangesThe: 'Verandert je software, dan veranderen de documenten mee',
-    ourTeamKeepsYourGdpr: 'Ons team houdt je AVG-stukken, DPA, DPIA en AI Act-documenten actueel.',
+    thisTimeFourOfThem: 'Dit keer werkten vier van hen aan een puzzel met papieren kaartjes en een telefoon.',
+    threePeopleInConversationAround: 'Drie mensen in gesprek rond een laptop bij Universitas Sugeng Hartono',
+    n18June2026Solo: '18 juni 2026, Solo',
+    aVisitToUniversitasSugeng: 'Op bezoek bij Universitas Sugeng Hartono',
+    ourTeamSitsDownWith: 'Ons team gaat in Solo om tafel met de universiteit.',
     groupPhotoInFrontOf: 'Groepsfoto voor de technische faculteit van Universitas Muhammadiyah Malang',
     n17June2026Malang: '17 juni 2026, Malang',
     withTheFacultyOfEngineering: 'Bij de technische faculteit',
     weMeetTheFacultyOf:
       'We ontmoeten de faculteit van Universitas Muhammadiyah Malang rond een proef met een game.',
-    handOnTheKeyboardOf: 'Hand op het toetsenbord van een laptop, naast een witte mok',
-    deployment: 'Livegang',
-    newVersionsRunInA: 'Nieuwe versies draaien eerst in een lab',
-    weBuildAndTestApart: 'We bouwen en testen los van je kritieke systemen.',
-    readAllNews: 'Lees al het nieuws',
+    twoColleaguesTalkOnThe: 'Twee collega’s praten op de trap van een huis met palmen',
+    n3June2026: '3 juni 2026',
+    twoCountriesOneTeam: 'Twee landen, één team',
+    colleaguesFromTheNetherlandsAnd: 'Collega’s uit Nederland en Indonesië plannen het werk zij aan zij.',
   },
   faq: {
     askTheHardOnes: (
@@ -305,7 +390,7 @@ export default {
       </>
     ),
     byDefaultOnPrivateServers:
-      'Standaard op private servers in Europese datacenters, versleuteld in rust en onderweg. Voor zeer gevoelige data werken we on-premise of in jouw eigen cloud.',
+      'Standaard op private servers in Europese datacenters, versleuteld in rust en onderweg. Met gevoelige data, zoals gezondheidsgegevens, werken we alleen onder een aparte overeenkomst en na een privacycheck.',
     whatDoesItCost: (
       <>
         Wat kost het?
@@ -336,8 +421,8 @@ export default {
         <i aria-hidden="true" />
       </>
     ),
-    theSubscriptionRunsForAt:
-      'Het abonnement loopt minimaal drie maanden. Vertrek je, dan neem je software, data en configuratie mee.',
+    mostSubscriptionsStartWithThree:
+      'De meeste abonnementen beginnen met drie maanden. Daarna kun je elke maand stoppen, met één maand opzegtermijn. Wat we speciaal voor jou bouwden, blijft van jou.',
     weHaveNoItDepartment: (
       <>
         We hebben geen IT-afdeling. Kan dat?
@@ -349,15 +434,11 @@ export default {
   },
   publicSectorText: {
     askAnything: 'Vraag maar',
-    careIsStuckWhatNow: 'Zorg loopt vast. Wat nu?',
+    heRefusesCareWhatNow: 'Hij weigert zorg. Wat nu?',
   },
   toolwireDemoText: {
-    postThisWeeksNewDeals: 'Post de nieuwe deals van deze week in #sales.',
-    doneFourNewDealsFrom: 'Klaar. Vier nieuwe deals uit HubSpot staan in #sales.',
-    turnMyMeetingNotesInto: 'Maak taken van mijn notities.',
-    doneSixTasksFromNotion: 'Klaar. Zes taken uit Notion staan in Linear.',
-    whenIsMyNextMeeting: 'Wanneer is mijn volgende afspraak?',
-    tomorrowAt1000Fifteen: 'Morgen om 10:00. Een kwartier, online.',
+    planACallWithSam: 'Plan morgen om 10 uur een call met Sam.',
+    doneTheCallWithSam: 'Klaar. De call met Sam staat in je agenda.',
   },
   heroText: {
     usingMauaToolwireBusy: 'Gebruikt Maua Toolwire…',
@@ -379,7 +460,7 @@ export default {
     writingTheBriefing: 'Schrijft de briefing…',
     briefingInYourFormat: 'Briefing in jouw stijl',
     yourChannels: 'Je kanalen',
-    tellingTheTeam: 'Vertelt het team…',
+    tellingTheTeam: 'Brengt het team op de hoogte…',
     postedInMeetings: 'Gepost in #afspraken',
     prepareMyMeetingWithThe: 'Bereid mijn afspraak met de gemeente van morgen voor.',
     askAnything: 'Vraag maar',

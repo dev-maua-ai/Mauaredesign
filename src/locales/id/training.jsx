@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Pelatihan dan konsultasi AI | Maua',
+    description:
+      'Pelatihan AI untuk direksi, tim, dan seluruh organisasi. Kami juga jujur soal tugas yang sebaiknya tidak memakai AI.',
+  },
   hero: {
     weTrainWhileWeBuild: 'Kami melatih sambil membangun',
     weTrain: (
@@ -63,7 +68,7 @@ export default {
     consultancy: 'Konsultasi',
     adviceOnPaperBeforeYou: 'Saran tertulis sebelum Anda membangun',
     notEveryTaskNeedsAi:
-      'Tidak semua tugas butuh AI. Kami mempelajari cara kerja tim Anda, menguji apa yang mungkin bersama tim kami di tiga negara, dan jujur bilang di mana AI sebaiknya tidak dipakai.',
+      'Tidak semua tugas butuh AI. Kami mempelajari cara kerja tim Anda dan menguji apa yang mungkin bersama tim kami di Haarlem, Bali, Malang, Solo, dan Kinshasa. Kami jujur bilang di mana AI sebaiknya tidak dipakai.',
     value: 'Manfaat',
     whichTasksCostYourTeam: 'Tugas mana yang paling menyita waktu tim Anda, dan mana yang siap untuk AI',
     risk: 'Risiko',
@@ -104,7 +109,7 @@ export default {
     ),
     tellUsInTwentyMinutes:
       'Ceritakan dalam dua puluh menit di mana tim Anda mentok. Anda dapat proposal untuk pelatihan, konsultasi, atau keduanya.',
-    planA20MinuteCall: 'Atur call 20 menit',
+    scheduleACall: 'Jadwalkan call',
     studentOrFromAUniversity: (
       <>
         {'Mahasiswa, atau dari universitas? '}

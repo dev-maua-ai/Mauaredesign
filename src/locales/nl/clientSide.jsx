@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Beheer en doorontwikkeling van software | Maua',
+    description:
+      'Onze developers zorgen voor je software: hosting, beveiligingsupdates, support en elke maand een nieuwe agent.',
+  },
   hero: {
     ourDevelopersWorkAsYour: 'Onze developers in jouw team',
     ourDevelopers: 'Onze developers',
@@ -12,12 +17,12 @@ export default {
       </>
     ),
     theyKeepBuildingReleaseNew: 'Ze bouwen door, zetten nieuwe versies live en lossen op wat stukgaat.',
-    planA20MinuteCall: 'Plan 20 minuten',
+    scheduleACall: 'Plan een gesprek',
     exampleAClientReportsA:
       'Voorbeeld: een klant meldt een probleem in een chat, een mens antwoordt en de oplossing gaat live',
     mauaTeam: 'Maua-team',
     yourExternalTeam: 'Jouw externe team',
-    theExportButtonDoesNothing: 'De exportknop doet sinds vanochtend niets meer.',
+    theExportButtonHasntWorked: 'De exportknop doet het sinds vanochtend niet meer.',
     thanksISeeItToo: 'Dank je, ik zie het ook. Ik ga ermee aan de slag.',
     findingTheCause: 'Oorzaak zoeken…',
     causeFound: 'Oorzaak gevonden',
@@ -50,11 +55,11 @@ export default {
       </>
     ),
     hostingAndSecurityUpdates: 'Hosting en beveiligingsupdates',
-    supportUnderAnSlaThat: 'Support onder een SLA die past bij hoe je werkt',
+    supportWithClearResponseTimes: 'Support met duidelijke reactietijden',
     oneNewAgentEveryMonth: 'Elke maand één nieuwe agent',
     adviceOnLinksBetweenSystems: 'Advies over koppelingen, taken en prompts',
     ifYouWantToBuild:
-      'Wil je meer bouwen dan in je abonnement past? Dan plannen we een extra sprint. Het abonnement loopt per maand, met een minimum van drie maanden.',
+      'Wil je meer bouwen dan in je abonnement past? Dan plannen we een extra sprint. De meeste abonnementen beginnen met drie maanden en lopen daarna per maand.',
   },
   price: {
     howWeStart: (
@@ -68,11 +73,10 @@ export default {
     in20MinutesWeMap:
       'In 20 minuten brengen we in kaart waar je team vastloopt. Je krijgt een voorstel met een prijs.',
     monthOne: 'Maand één',
-    wePutStorageAndContracts:
-      'We brengen opslag en contracten op orde en zetten je eerste agent aan. Draait er na maand één geen agent, dan is maand twee gratis.',
+    wePutStorageAndContracts: 'We brengen opslag en contracten op orde en zetten je eerste agent aan.',
     everyMonth: 'Elke maand',
     oneMoreAgentAndA: 'Nog een agent, en iemand die ervoor instaat.',
     ifYouStop: 'Als je stopt',
-    youKeepTheSoftwareThe: 'Je houdt de software, de data en de configuratie.',
+    whatWeBuiltSpecificallyFor: 'Wat we speciaal voor jou bouwden, blijft van jou.',
   },
 };

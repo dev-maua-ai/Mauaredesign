@@ -10,42 +10,58 @@ export default {
         <em className="hl">Charlie</em>
       </>
     ),
+    loadingHisCalendar: 'Memuat kalendernya…',
+    theCalendarDoesNotLoad: 'Kalendernya tidak bisa dimuat di sini.',
+    openHisLiveCalendar: 'Buka kalender aslinya',
+    meetWithCharlieDuran: 'Bertemu Charlie Duran',
     previousMonth: 'Bulan sebelumnya',
     nextMonth: 'Bulan berikutnya',
+    howLongDoYouNeed: 'Butuh berapa lama?',
+    n20Minutes: '20 menit',
+    whatTimeWorksBest: 'Jam berapa yang paling cocok?',
+    showingTimesFor: 'Jam untuk',
+    amsterdamTime: 'Waktu Amsterdam',
+    yourInformation: 'Data Anda',
+    edit: 'Ubah',
+    firstName: 'Nama depan',
+    lastName: 'Nama belakang',
+    yourEmailAddress: 'Alamat email Anda',
     back: 'Kembali',
-    morning: 'Pagi',
-    afternoon: 'Siang',
-    yourName: 'Nama Anda',
-    yourEmail: 'Email Anda',
-    weSendTheDayAnd: 'Hari dan jam pilihan Anda kami kirim ke alamat ini.',
-    whereDoesYourTeamGet: 'Di mana tim Anda tersendat?',
-    emailMeThisTime: 'Kirim jadwal ke email saya',
-    yourMailIsReady: 'Email Anda siap',
-    pressSendInYourMail:
-      'Tekan kirim di aplikasi email Anda. Anda mendapat salinan berisi hari dan jamnya, lalu kami konfirmasi dalam 4 jam kerja.',
-    addToGoogleCalendar: 'Tambah ke Google Calendar',
-    openTheMailAgain: 'Buka emailnya lagi',
-    timesAreInAmsterdamOpen: (
-      <>
-        {'Jam mengikuti waktu Amsterdam. '}
-        <a href="https://meetings-eu1.hubspot.com/charlie64" target="_blank" rel="noopener">
-          Buka kalender aslinya
-        </a>
-      </>
-    ),
+    confirm: 'Konfirmasi',
+    thisIsAPrototypeNothing: 'Ini prototipe. Tidak ada yang dijadwalkan dan tidak ada email yang dikirim.',
+    weUseYourDetailsOnly: 'Data Anda hanya kami pakai untuk mengatur call ini.',
+    readOurPrivacyStatement: 'Baca pernyataan privasi kami.',
+    notLoadingOpenTheCalendar: 'Tidak muncul? Buka kalendernya di tab baru.',
   },
   footer: {
+    footer: 'Bagian bawah',
     news: 'Berita',
     contact: 'Kontak',
     privacy: 'Privasi',
     terms: 'Ketentuan',
+    cookieSettings: 'Pengaturan cookie',
+    mauaIsATradeName: (
+      <>
+        Maua adalah nama dagang dari Katulondi B.V.
+        <br />
+        Tappersweg 14 027, 2031 EV Haarlem, Belanda
+        <br />
+        KvK 84821035 · VAT NL863390602B01
+      </>
+    ),
     partOfDuranGroup2026: 'Bagian dari Duran Group. © 2026 Maua.AI',
+    backToTop: 'Kembali ke atas',
   },
   talk: {
     whereDoesYourTeamGet: 'Di mana tim Anda tersendat?',
     drawingOfCharlieDuranFounder: 'Gambar tangan Charlie Duran, pendiri Maua',
-    inTwentyMinutesICan:
-      'Dalam dua puluh menit saya bisa bilang harus mulai dari mana, dan Anda mendapat proposal beserta harganya.',
+    n20MinutesAndWellKnow: (
+      <>
+        <b>20 menit</b>
+        {', dan kita tahu '}
+        <b>harus mulai dari mana.</b>
+      </>
+    ),
     founderOfMaua: 'pendiri Maua',
     pickATimeWithCharlie: 'Pilih waktu dengan Charlie',
     orSendAMessage: 'Atau kirim pesan',
@@ -67,7 +83,7 @@ export default {
       'Kami mengembangkan satu agent baru bersama Anda. Dibangun di lab, terpisah dari sistem kritis Anda, dan dirilis saat sudah aman.',
     allTheTime: 'Setiap saat',
     hostingSecurityUpdatesAndSupport:
-      'Hosting, pembaruan keamanan, dan dukungan dengan SLA, serta dokumen kepatuhan yang selalu terbaru. Satu harga tetap per bulan.',
+      'Hosting, pembaruan keamanan, dan dukungan dengan waktu respons yang jelas, serta dokumen kepatuhan yang selalu terbaru. Satu harga tetap per bulan.',
   },
   header: {
     main: 'Menu utama',
@@ -80,27 +96,19 @@ export default {
     agentsThatDoTheRepeat: 'Agent yang mengerjakan tugas berulang',
     apps: 'Aplikasi',
     appsDashboardsAndPortals: 'Aplikasi, dashboard, dan portal',
-    clientSide: 'Di sisi klien',
+    supportAndDevelopment: 'Dukungan dan pengembangan',
     ourDevelopersWorkAsYour: 'Developer kami bekerja sebagai tim Anda, setelah software Anda rilis.',
     hostingAndSecurityUpdates: 'Hosting dan pembaruan keamanan',
-    supportUnderAnSla: 'Dukungan dengan SLA',
+    supportWithClearResponseTimes: 'Dukungan dengan waktu respons yang jelas',
     oneNewAgentEveryMonth: 'Satu agent baru setiap bulan',
     aboutUs: 'Tentang kami',
     news: 'Berita',
     contact: 'Kontak',
     language: 'Bahasa',
-    planA20MinuteCall: 'Atur call 20 menit',
+    scheduleACall: 'Jadwalkan call',
     logIn: 'Masuk',
     home: 'Maua, beranda',
     useToolwireNow: 'Pakai Toolwire',
   },
-  planDialogText: {
-    amsterdamTime: 'Waktu Amsterdam',
-    forYou: 'Di tempat Anda:',
-    callWithCharlie: 'Call dengan Charlie',
-    hiCharlieIWouldLike: 'Halo Charlie, saya ingin menjadwalkan call 20 menit.',
-    yourTimeIsSent: 'Jadwal Anda terkirim',
-    checkYourInboxForThe: 'Cek inbox Anda untuk hari dan jamnya. Kami konfirmasi dalam 4 jam kerja.',
-    sendingDidNotWorkPlease: 'Gagal terkirim. Coba lagi atau email ke hi@maua.ai.',
-  },
+  planDialogText: { yourCallIsBooked: 'Call Anda sudah terjadwal' },
 };

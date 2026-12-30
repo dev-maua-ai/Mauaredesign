@@ -27,7 +27,7 @@ export default function WhatWeBuild() {
               </svg>
             </i>
             <h3>{t.compliance}</h3>
-            <p>{t.firstTheBaseWhereYour}</p>
+            <p>{t.firstTheBasicsWhereYour}</p>
           </li>
           <li id="ai">
             <i>

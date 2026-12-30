@@ -67,12 +67,12 @@ export default function FiveSteps() {
               <div className="sl5">
                 <div className="pn p2">
                   <div className="ph5">
-                    <strong>{t.whatMustItLiveUp}</strong>
+                    <strong>{t.whatDoesItHaveTo}</strong>
                     <span>{t.example}</span>
                   </div>
                   <div className="pb5">
                     <div className="rw bz ck5" data-s="0">
-                      <span>{t.dataStaysInTheEu}</span>
+                      <span>{t.dataStoredInTheEu}</span>
                       <svg className="cb5" width="42" height="42" viewBox="0 0 24 24">
                         <rect x="2" y="2" width="20" height="20" rx="5" />
                         <path pathLength="1" d="M7 12.500l3.500 3.500L17.500 8.500" />
@@ -375,7 +375,7 @@ export default function FiveSteps() {
                   <path d="M2 10h25M19 2l8 8-8 8" />
                 </svg>
                 <span className="x5">
-                  <span>{t.whatMustTheSolutionLive}</span>
+                  <span>{t.whatRequirementsMustTheSolution}</span>
                 </span>
               </button>
             </li>
@@ -419,7 +419,7 @@ export default function FiveSteps() {
                   <path d="M2 10h25M19 2l8 8-8 8" />
                 </svg>
                 <span className="x5">
-                  <span>{t.youGetAnAdviceOn}</span>
+                  <span>{t.youGetWrittenAdviceYour}</span>
                 </span>
               </button>
             </li>

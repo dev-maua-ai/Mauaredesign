@@ -2,62 +2,16 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Berita | Maua',
+    description:
+      'Yang sedang dikerjakan tim kami di Belanda, Indonesia, dan Kongo, serta riset kami bersama universitas.',
+  },
   hero: {
-    whatOurExternalTeamsDo:
-      'Apa yang dikerjakan tim eksternal kami untuk software Anda, dan di mana tim internasional kami melakukan riset.',
+    whereOurInternationalTeamWorks:
+      'Tempat tim internasional kami bekerja dan melakukan riset bersama universitas.',
   },
   articles: {
-    chooseNews: 'Pilih berita',
-    allNews: 'Semua berita',
-    ourExternalTeams: 'Tim eksternal kami',
-    internationalTeamAndUniversities: 'Tim internasional dan universitas',
-    sixPeopleTalkAroundA: 'Enam orang berdiskusi di meja panjang dengan laptop, di dekat jendela besar',
-    softwareDevelopment: 'Pengembangan software',
-    yourSoftwareGetsBetterEvery: (
-      <>
-        {'Software Anda makin baik '}
-        <em className="hl">setiap bulan</em>
-      </>
-    ),
-    everyMonthWeDevelopOne: 'Setiap bulan kami mengembangkan satu agent baru bersama Anda.',
-    weLookAtWhereYour:
-      'Kami melihat di mana tim Anda paling banyak kehilangan waktu, lalu membuat solusi untuk itu lebih dulu.',
-    smallChangesAreUsuallyDone:
-      'Perubahan kecil biasanya selesai dalam 24 jam. Untuk yang lebih besar, Anda menerima rencananya dulu.',
-    handsOverPapersANotebook: 'Tangan di atas kertas, buku catatan, dan laptop di meja kayu',
-    compliance: 'Kepatuhan',
-    whenYourSoftwareChangesThe: (
-      <>
-        {'Saat software Anda berubah, dokumennya '}
-        <em className="hl">ikut berubah</em>
-      </>
-    ),
-    ourTeamKeepsYourGdpr: 'Tim kami menjaga dokumen GDPR, DPA, DPIA, dan AI Act Anda selalu terbaru.',
-    soYouHaveTheRight: 'Jadi versi yang benar selalu siap saat direksi atau klien memintanya.',
-    handOnTheKeyboardOf: 'Tangan di keyboard laptop, di samping mug putih',
-    deployment: 'Deployment',
-    newVersionsRunInA: (
-      <>
-        {'Versi baru dijalankan '}
-        <em className="hl">di lab</em>
-        {' lebih dulu'}
-      </>
-    ),
-    weBuildAndTestApart: 'Kami membuat dan menguji terpisah dari sistem kritis Anda.',
-    anAgentGoesLiveWhen:
-      'Agent baru dirilis saat sudah aman. Sampai saat itu, pekerjaan harian Anda tetap berjalan.',
-    twoColleaguesLookAtA: 'Dua rekan melihat laptop bersama sambil berbagi earphone',
-    upkeep: 'Perawatan',
-    someoneLooksAfterYourSoftware: (
-      <>
-        <em className="hl">Selalu ada</em>
-        {' yang merawat software Anda'}
-      </>
-    ),
-    hostingSecurityUpdatesAndSupport:
-      'Hosting, pembaruan keamanan, dan dukungan, dengan satu harga tetap per bulan.',
-    whatYouCanCountOn: 'Apa yang bisa Anda andalkan tertulis dalam SLA.',
-    doYouHaveAQuestion: 'Ada pertanyaan? Seorang manusia menjawab dalam 4 jam kerja.',
     fourStudentsAtUniversitasMuhammadiyah:
       'Empat mahasiswa Universitas Muhammadiyah Malang mengerjakan puzzle di meja',
     n23November2026Malang: '23 November 2026, Malang',

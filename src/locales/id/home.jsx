@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Maua | Kami buat AI bekerja di aplikasi Anda',
+    description:
+      'Maua memasang AI di aplikasi yang Anda pakai, melatih tim Anda, dan menjaganya tetap berjalan.',
+  },
   hero: {
     wePutAiToWork: 'Kami buat AI bekerja di aplikasi Anda',
     wePutAi: (
@@ -11,11 +16,11 @@ export default {
       </>
     ),
     toWorkInYourApps: 'bekerja di aplikasi Anda',
-    weBuildItTrainYour: 'Kami bangun, latih tim Anda, dan rawat.',
-    planA20MinuteCall: 'Atur call 20 menit',
+    weBuildItTrainYour: 'Kami membangunnya, melatih tim Anda, dan ahli kami menjaganya tetap berjalan.',
+    scheduleACall: 'Jadwalkan call',
     exampleAnAiAssistantOn:
       'Contoh: asisten AI di ponsel memakai Maua Toolwire untuk menyiapkan rapat, dengan pengetahuan AI, HubSpot, Calendly, Notion, sebuah skill, dan Slack.',
-    assistant: 'Asisten',
+    yourAi: 'AI Anda',
     ready: (
       <>
         <i />
@@ -50,9 +55,9 @@ export default {
   },
   clients: { theyAlreadyMadeTheCall: 'Mereka sudah lebih dulu menelepon' },
   publicSector: {
-    thePublicSectorAlreadyWorks: (
+    healthcareAndThePublicSector: (
       <>
-        {'Sektor publik sudah '}
+        {'Sektor kesehatan dan publik sudah '}
         <u>bekerja dengan kami</u>
       </>
     ),
@@ -69,14 +74,31 @@ export default {
     healthcareExpertise: 'Kesehatan, keahlian',
     cceAdvisesWhenCareFor:
       'CCE memberi saran saat perawatan seseorang menemui jalan buntu. Pengetahuan itu harus lebih cepat sampai ke tenaga kesehatan.',
-    anAppInTheApp: 'Aplikasi di App Store, GPT sendiri, dan portal e-learning.',
+    smartPersonalisedAndEasyAccess: 'Akses yang cerdas, personal, dan mudah ke 37 tahun keahlian.',
     publicSector: 'Sektor publik',
     aPublicProgrammeRanIts: 'Sebuah program publik menjalankan alur kerjanya lewat email dan spreadsheet.',
-    workflowAutomationOnTheirOwn: 'Otomatisasi alur kerja di server mereka sendiri.',
+    workflowAutomationOnAServer: 'Otomatisasi alur kerja di server di Uni Eropa.',
     healthcare: 'Kesehatan',
     clientsOfAPsychologyPractice: 'Klien sebuah praktik psikologi kehilangan arah di antara sesi.',
-    anAppStoreAppIn: 'Aplikasi App Store tempat klien mengikuti perjalanannya sendiri.',
+    anAppStoreAppIn: 'Aplikasi App Store tempat klien memantau kemajuannya sendiri.',
     exampleOfAScreenThat: 'Contoh layar yang menjawab pertanyaan dan menampilkan pelajaran e-learning',
+    before: 'Dulu',
+    theKnowledgeIsThereFinding: 'Pengetahuannya ada. Mencarinya terlalu lama.',
+    now: 'Sekarang',
+    askTheQuestionAndGet: 'Ajukan pertanyaan, langsung dapat langkah berikutnya.',
+    question: 'Pertanyaan',
+    advice: 'Saran',
+    questionFromACareTeam: (
+      <>
+        <small>Pertanyaan dari tim perawatan</small>Dia menolak dirawat. Lalu?
+      </>
+    ),
+    whoKnowsThis: 'Siapa yang tahu?',
+    replyWeWillLookIt: (
+      <>
+        <small>Balasan</small>Kami cari dulu.
+      </>
+    ),
     careAssistant: 'Asisten perawatan',
     ready: (
       <>
@@ -103,25 +125,41 @@ export default {
         saya bantu?
       </>
     ),
-    careIsStuckWhatNow: 'Perawatan buntu. Lalu?',
+    heRefusesCareWhatNow: 'Dia menolak dirawat. Lalu?',
     letMeLookThatUp: 'Saya carikan dulu.',
     askingTheCceGpt: 'Tanya CCE GPT…',
     cceGptAsked: 'CCE GPT menjawab',
     findingALesson: 'Mencari materi…',
     lessonFound: 'Materi ketemu',
-    startWithToday: 'Mulai dari hari ini',
-    lookAtWhatChangedFirst: 'Lihat dulu apa yang berubah. Pelajaran 2 menunjukkan caranya.',
+    findOutWhatChanged: 'Cari tahu apa yang berubah',
+    askTheNightShiftWhen: 'Tanya shift malam kapan mulainya. Pelajaran 2 menunjukkan caranya, 6 menit saja.',
     askAnything: 'Tanya apa saja',
     app: 'Aplikasi',
     ready2: 'Siap',
     opened: 'Dibuka',
     inUse: 'Dipakai',
-    ownGpt: 'GPT sendiri',
+    ownGpt: 'GPT khusus',
     reading: 'Membaca…',
     answered: 'Terjawab',
     searching: 'Mencari…',
     lesson2: 'Pelajaran 2',
     exampleOfALaptopScreen: 'Contoh layar laptop: email dan spreadsheet menjadi satu daftar rapi',
+    everyRequestIsSortedBy: 'Setiap permintaan disortir manual.',
+    requestsAreSortedAPerson: 'Permintaan sudah tersortir. Orang tinggal menyetujui.',
+    request: 'Permintaan',
+    reply: 'Balasan',
+    mailNewRequestSeeAttachment: (
+      <>
+        <small>Email</small>Permintaan baru, lihat lampiran
+      </>
+    ),
+    mailDidYouGetMy: (
+      <>
+        <small>Email</small>Email saya sudah masuk?
+      </>
+    ),
+    planningV4New: 'jadwal_v4_baru',
+    whoSendsTheReply: 'Siapa yang membalas?',
     requests: 'Permintaan',
     sorting: (
       <>
@@ -143,15 +181,27 @@ export default {
       </>
     ),
     readingTheMail: 'Membaca email…',
-    questionSorted: 'Pertanyaan beres',
+    wantsToJoin14January: 'Ingin ikut 14 Januari',
     readingTheSheet: 'Membaca sheet…',
-    planningUpdated: 'Jadwal diperbarui',
+    n14JanuaryOneSeatLeft: '14 Januari: sisa satu kursi',
     reportFiled: 'Laporan disimpan',
     numbersAdded: 'Angka terisi',
     oneNeedsYou: 'Satu butuh Anda',
-    shallISendTheReply: 'Kirim balasannya?',
+    aNewParticipantFor14: 'Peserta baru untuk 14 Januari. Kirim balasannya?',
     approve: 'Setujui',
     approved: 'Disetujui',
+    replyToTheMunicipality: 'Balasan ke pemerintah kota',
+    sent1042: 'Terkirim 10:42',
+    subject: 'Perihal',
+    regionalMeetingOn14January: 'Pertemuan regional 14 Januari',
+    helloYouAreOnThe:
+      'Halo, Anda sudah terdaftar. Kami mulai Kamis, 14 Januari pukul 10.00 di Utrecht, ruang 2. Selesai pukul 12.00.',
+    agendaAndRoutePdf: 'Agenda dan rute.pdf',
+    municipality1044ThatWas: (
+      <>
+        <small>Pemerintah kota, 10.44</small>Cepat sekali! Sampai jumpa Kamis.
+      </>
+    ),
     mail: 'Email',
     n2New: '2 baru',
     empty: 'Kosong',
@@ -162,6 +212,16 @@ export default {
     storing: 'Menyimpan…',
     stored: 'Tersimpan',
     exampleOfAnIphoneApp: 'Contoh aplikasi iPhone dengan perjalanan dan check-in harian',
+    betweenSessionsTheThreadGets: 'Di antara sesi, alurnya hilang.',
+    theNextStepIsAlways: 'Langkah berikutnya selalu ada di saku.',
+    session: 'Sesi',
+    nextSession: 'Sesi berikutnya',
+    whatWasMyExerciseAgain: 'Latihan saya apa, ya?',
+    twoWeeksLaterWhereDid: (
+      <>
+        <small>Dua minggu kemudian</small>Terakhir sampai mana?
+      </>
+    ),
     myTrajectory: 'Perjalanan saya',
     week3: (
       <>
@@ -184,8 +244,8 @@ export default {
     firstSession: 'Sesi pertama',
     exerciseAtHome: 'Latihan di rumah',
     dailyCheckIn: 'Check-in harian',
-    nextSession: 'Sesi berikutnya',
     howWasToday: 'Bagaimana hari ini?',
+    savedForThursday: 'Tersimpan untuk Kamis',
     exercise: 'Latihan',
     toDo: 'Belum',
     doing: 'Berjalan…',
@@ -197,6 +257,29 @@ export default {
     planning: 'Mengatur…',
     exampleScreensWhatWeBuild: 'Contoh layar. Yang kami bangun untuk klien tetap rahasia.',
   },
+  whyMaua: {
+    whyMaua: (
+      <>
+        {'Kenapa '}
+        <em className="hl">Maua</em>?
+      </>
+    ),
+    weBuildYourAiAnd: (
+      <>
+        {'Kami membangun AI Anda dan mengajari tim Anda memakainya. Aman, dan '}
+        <span className="un">bersama Anda</span>.
+      </>
+    ),
+    safe: 'Aman',
+    yourDataIsOnPrivate: 'Data Anda ada di server privat di Uni Eropa.',
+    compliant: 'Patuh aturan',
+    weKeepYourGdprAnd: 'Kami menjaga dokumen GDPR dan AI Act Anda selalu terbaru.',
+    builtWithYou: 'Dibangun bersama Anda',
+    weStartWithHowYour: 'Kami mulai dari cara kerja tim Anda sekarang, lalu memperbaikinya bersama.',
+    yourTeamKeepsUpWith: 'Tim Anda terus paham AI',
+    aTeamRunsItsOwn:
+      'Dalam dua belas minggu, tim menjalankan agent AI sendiri. Peneliti AI kami dari universitas mengikuti perubahannya.',
+  },
   services: {
     whatWeDo: 'Yang kami kerjakan',
     trainingAndConsultancy: 'Pelatihan dan konsultasi',
@@ -204,8 +287,9 @@ export default {
     boardsTeamsAndWholeOrganisations:
       'Direksi, tim, dan seluruh organisasi belajar memakai AI dengan aman, dan kami beri tahu di mana AI sebaiknya tidak dipakai.',
     seeTrainingAndConsultancy: 'Lihat pelatihan dan konsultasi',
-    clientSide: 'Di sisi klien',
-    hostingUpdatesAndAnSla: 'Hosting, pembaruan, dan SLA dengan satu harga bulanan',
+    supportAndDevelopment: 'Dukungan dan pengembangan',
+    hostingUpdatesAndSupportWith:
+      'Hosting, pembaruan, dan dukungan dengan waktu respons yang jelas, dengan satu harga bulanan',
     ourDevelopersWorkAsYour:
       'Developer kami bekerja sebagai tim eksternal Anda. Mereka terus membangun, merilis versi baru, dan memperbaiki yang rusak.',
     seeWhatTheTeamDoes: 'Lihat yang dikerjakan tim',
@@ -214,8 +298,6 @@ export default {
     compliance: 'Kepatuhan',
     gdprDpaAiActAnd: 'GDPR, DPA, AI Act, dan DPIA',
     agentsThatFillYourSystems: 'Agent yang mengisi sistem Anda',
-    apps: 'Aplikasi',
-    appsForAppStoreOr: 'Aplikasi App Store atau Play Store, dashboard, dan portal',
     seeHowWeBuild: 'Lihat cara kami membangun',
   },
   toolwireDemo: {
@@ -225,12 +307,20 @@ export default {
         {' dari AI ke aplikasi Anda'}
       </>
     ),
-    toolwirePlugsClaudeOrChatgpt:
-      'Toolwire menghubungkan Claude atau ChatGPT ke aplikasi yang Anda pakai. Minta dengan kalimat biasa, dan pekerjaannya beres.',
+    toolwireIsOnePlaceWhere:
+      'Toolwire adalah satu tempat bagi seluruh tim untuk mengatur cara memakai AI, bersama-sama.',
+    itConnectsTheAiAssistant:
+      'Toolwire menghubungkan asisten AI yang sudah Anda pakai, seperti Claude atau ChatGPT, ke aplikasi kerja Anda, seperti Gmail, Google Calendar, atau Slack.',
+    youAskPlanACall:
+      'Anda minta “Jadwalkan call dengan Sam besok jam 10”, dan langsung masuk ke kalender Anda.',
     seeHowToolwireWorks: 'Lihat cara kerja Toolwire',
     exampleARequestInClaude:
-      'Contoh: permintaan di Claude atau ChatGPT mengalir lewat kabel merah melalui Maua Toolwire ke HubSpot, Slack, Notion, Linear, atau Calendly, lalu jawabannya kembali.',
+      'Contoh: permintaan di Claude atau ChatGPT untuk menjadwalkan call dengan Sam besok jam 10 mengalir lewat kabel merah melalui Maua Toolwire, lalu call itu muncul di kalender.',
     yourAi: 'AI Anda',
+    tomorrow: 'Besok',
+    teamMeeting: 'Rapat tim',
+    callWithSam: 'Call dengan Sam',
+    lunch: 'Makan siang',
   },
   about: {
     partOfDuranGroup: (
@@ -240,37 +330,35 @@ export default {
       </>
     ),
     mauaIsTheSoftwareAnd:
-      'Maua adalah perusahaan software dan AI dari Duran Group, bersama Helden Inc. untuk pembelajaran dan event. Bagi Anda itu berarti tim yang sudah berjalan, bantuan dalam bahasa Anda, dan data yang tetap di Uni Eropa.',
+      'Maua adalah perusahaan software dan AI dari Duran Group, bersama Helden Inc. untuk pembelajaran dan event. Bagi Anda itu berarti tim yang sudah berjalan, bantuan dalam bahasa Anda, dan data yang disimpan di Uni Eropa. Tim kami bekerja dari Haarlem, Bali, Malang, Solo, dan Kinshasa.',
     ubuntuIAmBecauseWe: 'Ubuntu: aku ada karena kita ada',
     ubuntuIsAnAfricanPhilosophy:
       'Ubuntu adalah filosofi Afrika: apa yang Anda lakukan harus baik bagi komunitas. Karena itu kami mulai dari tim Anda, baru kemudian teknologinya.',
-    aTurningGlobeWithRed: 'Globe berputar dengan pin merah di Belanda, Suriname, Indonesia, dan Kongo',
-    theNetherlands: 'Belanda',
-    indonesia: 'Indonesia',
-    congo: 'Kongo',
+    aTurningGlobeWithRed: 'Globe berputar dengan pin merah di Haarlem, Bali, Malang, Solo, dan Kinshasa',
     viaHeldenIncOurTeam: 'Lewat Helden Inc. tim kami bekerja untuk',
   },
   newsroom: {
+    readAllNews: 'Baca semua berita',
     fourStudentsAtUniversitasMuhammadiyah:
       'Empat mahasiswa Universitas Muhammadiyah Malang mengerjakan puzzle di meja',
     n23November2026Malang: '23 November 2026, Malang',
     studentsPlayOurGamesFirst: 'Mahasiswa memainkan game kami lebih dulu',
     atUniversitasMuhammadiyahMalangInformatics:
       'Di Universitas Muhammadiyah Malang, mahasiswa informatika menguji game sebelum klien memainkannya.',
-    handsOverPapersANotebook: 'Tangan di atas kertas, buku catatan, dan laptop di meja kayu',
-    compliance: 'Kepatuhan',
-    whenYourSoftwareChangesThe: 'Saat software Anda berubah, dokumennya ikut berubah',
-    ourTeamKeepsYourGdpr: 'Tim kami menjaga dokumen GDPR, DPA, DPIA, dan AI Act Anda selalu terbaru.',
+    thisTimeFourOfThem: 'Kali ini empat dari mereka mengerjakan puzzle dengan kartu kertas dan ponsel.',
+    threePeopleInConversationAround: 'Tiga orang berbincang di sekitar laptop di Universitas Sugeng Hartono',
+    n18June2026Solo: '18 Juni 2026, Solo',
+    aVisitToUniversitasSugeng: 'Berkunjung ke Universitas Sugeng Hartono',
+    ourTeamSitsDownWith: 'Tim kami berbincang dengan pihak universitas di Solo.',
     groupPhotoInFrontOf: 'Foto bersama di depan Fakultas Teknik Universitas Muhammadiyah Malang',
     n17June2026Malang: '17 Juni 2026, Malang',
     withTheFacultyOfEngineering: 'Bersama Fakultas Teknik',
     weMeetTheFacultyOf:
       'Kami bertemu pihak fakultas Universitas Muhammadiyah Malang dalam rangka uji coba game.',
-    handOnTheKeyboardOf: 'Tangan di keyboard laptop, di samping mug putih',
-    deployment: 'Deployment',
-    newVersionsRunInA: 'Versi baru dijalankan di lab lebih dulu',
-    weBuildAndTestApart: 'Kami membuat dan menguji terpisah dari sistem kritis Anda.',
-    readAllNews: 'Baca semua berita',
+    twoColleaguesTalkOnThe: 'Dua rekan mengobrol di tangga rumah dengan pohon palem',
+    n3June2026: '3 Juni 2026',
+    twoCountriesOneTeam: 'Dua negara, satu tim',
+    colleaguesFromTheNetherlandsAnd: 'Rekan dari Belanda dan Indonesia merencanakan pekerjaan bersama.',
   },
   faq: {
     askTheHardOnes: (
@@ -302,7 +390,7 @@ export default {
       </>
     ),
     byDefaultOnPrivateServers:
-      'Biasanya di server pribadi di pusat data Eropa, terenkripsi saat disimpan dan saat dikirim. Untuk data yang sangat sensitif, kami bekerja di server Anda sendiri atau di cloud Anda.',
+      'Biasanya di server pribadi di pusat data Eropa, terenkripsi saat disimpan dan saat dikirim. Data sensitif, seperti data kesehatan, hanya kami proses dengan perjanjian terpisah dan setelah pemeriksaan privasi.',
     whatDoesItCost: (
       <>
         Berapa biayanya?
@@ -333,8 +421,8 @@ export default {
         <i aria-hidden="true" />
       </>
     ),
-    theSubscriptionRunsForAt:
-      'Langganan berjalan minimal tiga bulan. Kalau berhenti, Anda membawa software, data, dan konfigurasinya.',
+    mostSubscriptionsStartWithThree:
+      'Kebanyakan langganan dimulai dengan tiga bulan. Setelah itu Anda bisa berhenti kapan saja, dengan pemberitahuan satu bulan. Yang kami buat khusus untuk Anda tetap milik Anda.',
     weHaveNoItDepartment: (
       <>
         Kami tidak punya tim IT. Bisakah?
@@ -346,15 +434,11 @@ export default {
   },
   publicSectorText: {
     askAnything: 'Tanya apa saja',
-    careIsStuckWhatNow: 'Perawatan buntu. Lalu?',
+    heRefusesCareWhatNow: 'Dia menolak dirawat. Lalu?',
   },
   toolwireDemoText: {
-    postThisWeeksNewDeals: 'Kirim deal baru minggu ini ke #sales.',
-    doneFourNewDealsFrom: 'Selesai. Empat deal baru dari HubSpot ada di #sales.',
-    turnMyMeetingNotesInto: 'Ubah catatan rapat saya jadi tugas.',
-    doneSixTasksFromNotion: 'Selesai. Enam tugas dari Notion ada di Linear.',
-    whenIsMyNextMeeting: 'Kapan rapat saya berikutnya?',
-    tomorrowAt1000Fifteen: 'Besok jam 10.00. Lima belas menit, online.',
+    planACallWithSam: 'Jadwalkan call dengan Sam besok jam 10.',
+    doneTheCallWithSam: 'Selesai. Call dengan Sam sudah ada di kalender Anda.',
   },
   heroText: {
     usingMauaToolwireBusy: 'Memakai Maua Toolwire…',

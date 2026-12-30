@@ -14,9 +14,9 @@ export default function GetStarted() {
             {t.useToolwireNow}
           </a>
         </div>
-        <p>{t.yourDataStaysOnServers}</p>
+        <p>{t.toolwireRunsOnServersIn}</p>
         <p>
-          <a href="https://maua.ai/plan" style={{ textUnderlineOffset: '5px' }}>
+          <a href="#plan" style={{ textUnderlineOffset: '5px' }}>
             {t.ratherHaveUsSetIt}
           </a>
         </p>

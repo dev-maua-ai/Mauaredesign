@@ -2,62 +2,16 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Nieuws | Maua',
+    description:
+      'Waar onze teams in Nederland, Indonesië en Congo aan werken, en ons onderzoek met universiteiten.',
+  },
   hero: {
-    whatOurExternalTeamsDo:
-      'Wat onze externe teams voor je software doen, en waar ons internationale team onderzoek doet.',
+    whereOurInternationalTeamWorks:
+      'Waar ons internationale team werkt en onderzoek doet met universiteiten.',
   },
   articles: {
-    chooseNews: 'Kies nieuws',
-    allNews: 'Al het nieuws',
-    ourExternalTeams: 'Onze externe teams',
-    internationalTeamAndUniversities: 'Internationaal team en universiteiten',
-    sixPeopleTalkAroundA: 'Zes mensen overleggen aan een lange tafel met laptops, bij een groot raam',
-    softwareDevelopment: 'Softwareontwikkeling',
-    yourSoftwareGetsBetterEvery: (
-      <>
-        {'Je software wordt '}
-        <em className="hl">elke maand</em>
-        {' beter'}
-      </>
-    ),
-    everyMonthWeDevelopOne: 'Elke maand ontwikkelen we samen met jou één nieuwe agent.',
-    weLookAtWhereYour: 'We kijken waar je team de meeste tijd verliest en bouwen daar eerst voor.',
-    smallChangesAreUsuallyDone:
-      'Kleine aanpassingen zijn meestal binnen 24 uur klaar. Voor grotere krijg je eerst een plan.',
-    handsOverPapersANotebook: 'Handen boven papieren, een notitieboek en een laptop op een houten tafel',
-    compliance: 'Compliance',
-    whenYourSoftwareChangesThe: (
-      <>
-        {'Verandert je software, dan '}
-        <em className="hl">veranderen de documenten mee</em>
-      </>
-    ),
-    ourTeamKeepsYourGdpr: 'Ons team houdt je AVG-stukken, DPA, DPIA en AI Act-documenten actueel.',
-    soYouHaveTheRight: 'Zo heb je de juiste versie bij de hand als je bestuur of een klant erom vraagt.',
-    handOnTheKeyboardOf: 'Hand op het toetsenbord van een laptop, naast een witte mok',
-    deployment: 'Livegang',
-    newVersionsRunInA: (
-      <>
-        {'Nieuwe versies draaien eerst '}
-        <em className="hl">in een lab</em>
-      </>
-    ),
-    weBuildAndTestApart: 'We bouwen en testen los van je kritieke systemen.',
-    anAgentGoesLiveWhen:
-      'Een agent gaat live als het veilig is. Tot die tijd gaat je dagelijkse werk gewoon door.',
-    twoColleaguesLookAtA: 'Twee collega’s kijken samen naar een laptop en delen oortjes',
-    upkeep: 'Onderhoud',
-    someoneLooksAfterYourSoftware: (
-      <>
-        {'Er let '}
-        <em className="hl">altijd iemand</em>
-        {' op je software'}
-      </>
-    ),
-    hostingSecurityUpdatesAndSupport:
-      'Hosting, beveiligingsupdates en support, voor één vaste prijs per maand.',
-    whatYouCanCountOn: 'Waar je op kunt rekenen, staat in een SLA.',
-    doYouHaveAQuestion: 'Heb je een vraag? Een mens antwoordt binnen 4 werkuren.',
     fourStudentsAtUniversitasMuhammadiyah:
       'Vier studenten van Universitas Muhammadiyah Malang buigen zich over een puzzel op tafel',
     n23November2026Malang: '23 november 2026, Malang',

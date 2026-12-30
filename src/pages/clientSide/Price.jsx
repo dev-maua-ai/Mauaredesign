@@ -24,7 +24,7 @@ export default function Price() {
           </li>
           <li>
             <b>{t.ifYouStop}</b>
-            <p>{t.youKeepTheSoftwareThe}</p>
+            <p>{t.whatWeBuiltSpecificallyFor}</p>
           </li>
         </ol>
       </div>

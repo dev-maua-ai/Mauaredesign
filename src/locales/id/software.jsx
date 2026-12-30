@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Pengembangan software dengan AI | Maua',
+    description:
+      'Aplikasi, dashboard, dan agent AI yang mengikuti cara kerja tim Anda. Data Anda disimpan di EU.',
+  },
   hero: {
     softwareBuiltAroundYourWork: 'Software sesuai cara kerja Anda',
     softwareBuilt: 'Software sesuai',
@@ -12,45 +17,76 @@ export default {
       </>
     ),
     appsDashboardsAndAiAgents: 'Aplikasi, dashboard, dan agent AI, aman sejak hari pertama.',
-    planA20MinuteCall: 'Atur call 20 menit',
-    exampleNotesMailsAndMissed:
-      'Contoh: catatan, email, dan panggilan tak terjawab menumpuk. Software merapikannya satu per satu, seseorang menyetujui yang terakhir, dan tidak ada lagi yang menunggu.',
-    requests: 'Permintaan',
-    example: 'Contoh',
-    mrsJansen: 'Bu Jansen',
-    callPlannedAt1000: 'Ditelepon pukul 10:00',
-    questionByMail: 'Pertanyaan email',
-    answerIsReady: 'Jawaban siap',
-    planning: 'Menyusun jadwal',
-    oneListForEveryone: 'Satu daftar untuk semua',
-    missedCalls: 'Panggilan',
-    onTheCallList: 'Masuk daftar telepon',
-    openTask: 'Tugas terbuka',
-    samHasIt: 'Dipegang Sam',
-    intakeForm: 'Formulir intake',
-    page2IsIn: 'Halaman 2 sudah ada',
-    approve: 'Setujui',
-    approved: 'Disetujui',
-    callMrsJansenBack: 'Telepon balik Bu Jansen!',
+    scheduleACall: 'Jadwalkan call',
+    threeExamplesTasksLostIn:
+      'Tiga contoh. Tugas yang tercecer di email, rapat, dan chat, permintaan bantuan di rumah, dan permintaan informasi dimulai sebagai masalah dan berakhir di web app yang menyelesaikannya.',
+    theProblem: 'Masalahnya',
+    tasksGetLostInEmail: 'Tugas tercecer di email, rapat, dan chat grup.',
+    theWebApp: 'Web app-nya',
+    itReadsThemAllAnd: 'Semuanya dibaca, lalu tiap tugas diberikan ke orang yang tepat.',
+    email: 'Email',
+    meeting: 'Rapat',
+    groupChat: 'Chat grup',
+    emailCanYouSendThe: (
+      <>
+        <small>Email</small>Bisa kirim penawarannya sebelum Jumat?
+      </>
+    ),
+    meetingTranscriptSomeoneHasTo: (
+      <>
+        <small>Transkrip rapat</small>Tombol ekspornya harus diperbaiki.
+      </>
+    ),
+    groupChatWhoBooksThe: (
+      <>
+        <small>Chat grup</small>Siapa yang pesan ruang workshop?
+      </>
+    ),
+    teamBoard: 'Papan tim',
+    toDo: 'Belum',
+    doing: 'Dikerjakan',
+    done: 'Selesai',
+    sendTheQuote: 'Kirim penawaran',
+    sales: 'Penjualan',
+    fixTheExportButton: 'Perbaiki tombol ekspor',
+    bookTheWorkshopRoom: 'Pesan ruang workshop',
+    office: 'Administrasi',
+    aRequestForHelpAt: 'Permintaan bantuan di rumah macet di spreadsheet.',
+    everyoneSeesWhoIsWaiting: 'Semua orang melihat siapa yang menunggu dan apa langkah berikutnya.',
+    week: 'Minggu ke-',
+    clientsFinalV7: 'klien_FINAL_v7',
+    thisFileIsDamaged: 'File ini rusak',
     newMailAnyNewsAbout: (
       <>
         <small>Email baru</small>Permintaan saya sudah diproses?
       </>
     ),
-    planningFinalV7: 'jadwal_FINAL_v7',
-    phone3MissedCalls: (
+    page2IsMissing: 'Halaman 2 hilang',
+    helpAtHome: 'Bantuan di rumah',
+    new: 'Baru',
+    checked: 'Sudah dicek',
+    helpPlanned: 'Bantuan terjadwal',
+    mrsJansen: 'Bu Jansen',
+    approve: 'Setujui',
+    approved: 'Disetujui',
+    aCitizenAsksForInformation: 'Seorang warga meminta informasi. Datanya tersebar di empat kotak email.',
+    itFindsTheDocumentsAnd: 'Aplikasinya menemukan dokumen dan menutup nama orang.',
+    searchInMailboxes: 'Mencari di kotak email',
+    whichVersionIsTheLast: 'Versi mana yang terakhir?',
+    newMailTheDeadlineWas: (
       <>
-        <small>Telepon</small>3 panggilan tak terjawab
+        <small>Email baru</small>Tenggatnya minggu lalu.
       </>
     ),
-    whoDoesThisOne: 'Ini siapa yang kerjakan?',
-    intakeFormPage2Is: (
-      <>
-        <small>Formulir intake</small>Halaman 2 hilang
-      </>
-    ),
-    peopleAreWaiting: 'orang menunggu',
-    theSoftwareSortsIt: 'Software merapikan…',
+    informationRequests: 'Permintaan informasi',
+    newBridge2025: 'Jembatan baru, 2025',
+    buildingPlan: 'Rencana bangunan',
+    letterToResidents: 'Surat untuk warga',
+    reportOfTheMeeting: 'Laporan rapat',
+    letterFrom: 'Surat dari',
+    phone: 'Telepon',
+    theBridgeOpensInMay: 'Jembatan dibuka bulan Mei.',
+    teamTasks: 'Tugas tim',
   },
   whatWeBuild: {
     whatWeBuild: (
@@ -60,7 +96,7 @@ export default {
       </>
     ),
     compliance: 'Kepatuhan',
-    firstTheBaseWhereYour: (
+    firstTheBasicsWhereYour: (
       <>
         {'Dasarnya dulu: di mana data Anda disimpan dan kontrak apa yang dibutuhkan. '}
         <u>GDPR, DPA, AI Act, dan DPIA beres sebelum Anda mulai.</u>
@@ -93,8 +129,8 @@ export default {
     ready: 'Siap',
     choosing: 'Memilih…',
     chosen: 'Terpilih',
-    whatMustItLiveUp: 'Apa syaratnya?',
-    dataStaysInTheEu: 'Data tetap di Uni Eropa',
+    whatDoesItHaveTo: 'Apa syaratnya?',
+    dataStoredInTheEu: 'Data disimpan di Uni Eropa',
     aPersonApproves: 'Disetujui manusia',
     everyStepIsLogged: 'Setiap langkah tercatat',
     owner: 'Penanggung jawab',
@@ -126,17 +162,39 @@ export default {
     tryingItOut: 'Mencoba…',
     upAndRunning: 'Sudah memakainya',
     organise: 'Tentukan arah',
-    whatDoYouWantTo: 'Apa yang ingin Anda capai, dan di mana posisi AI dalam organisasi Anda?',
+    whatDoYouWantTo: 'Apa yang ingin Anda capai, dan apa peran AI dalam organisasi Anda?',
     operations: 'Operasional',
-    whatMustTheSolutionLive: 'Apa syarat solusinya, dan siapa pemiliknya?',
+    whatRequirementsMustTheSolution: 'Apa syarat solusinya, dan siapa pemiliknya?',
     research: 'Riset',
     ourOwnTeamsTestIt:
       'Tim kami sendiri mengujinya: bisakah dibuat, amankah, dan siapa yang memegang kendali?',
     adviceAndCheck: 'Saran dan cek',
-    youGetAnAdviceOn: 'Anda menerima saran tertulis. Organisasi Anda yang memutuskan.',
+    youGetWrittenAdviceYour: 'Anda menerima saran tertulis. Organisasi Anda yang memutuskan.',
     buildAndAdopt: 'Bangun dan pakai',
     weBuildInShortSprints:
       'Kami membangun dalam sprint pendek, merilisnya, dan membantu orang Anda mulai memakainya.',
+  },
+  teamPhoto: {
+    whatOurTeamDoesFor: (
+      <>
+        {'Yang dikerjakan '}
+        <em className="hl">tim kami</em>
+        {' untuk Anda'}
+      </>
+    ),
+    sixPeopleTalkAroundA: 'Enam orang berdiskusi di meja panjang dengan laptop, di dekat jendela besar',
+    yourSoftwareGetsBetterEvery: 'Software Anda makin baik setiap bulan',
+    everyMonthWeDevelopOne: 'Setiap bulan kami mengembangkan satu agent baru bersama Anda.',
+    handsOverPapersANotebook: 'Tangan di atas kertas, buku catatan, dan laptop di meja kayu',
+    whenYourSoftwareChangesThe: 'Saat software Anda berubah, dokumennya ikut berubah',
+    ourTeamKeepsYourGdpr: 'Tim kami menjaga dokumen GDPR, DPA, DPIA, dan AI Act Anda selalu terbaru.',
+    handOnTheKeyboardOf: 'Tangan di keyboard laptop, di samping mug putih',
+    newVersionsRunInA: 'Versi baru dijalankan di lab lebih dulu',
+    weBuildAndTestApart: 'Kami membuat dan menguji terpisah dari sistem kritis Anda.',
+    someoneTypesOnALaptop: 'Seseorang mengetik di laptop di meja kayu, tampak dari belakang',
+    someoneLooksAfterYourSoftware: 'Selalu ada yang merawat software Anda',
+    hostingSecurityUpdatesAndSupport:
+      'Hosting, pembaruan keamanan, dan dukungan, dengan satu harga tetap per bulan.',
   },
   ownership: {
     onePersonHandsASet:
@@ -147,8 +205,8 @@ export default {
         <em className="hl">milik Anda</em>
       </>
     ),
-    softwareDataAndConfigurationYours: 'Software, data, dan konfigurasi: milik Anda',
-    yourDataNeverLeavesThe: 'Data Anda tidak pernah keluar dari Uni Eropa',
+    whatWeBuildSpecificallyFor: 'Yang kami buat khusus untuk Anda adalah milik Anda',
+    yourDataIsStoredIn: 'Data Anda disimpan di Uni Eropa',
     weBuildInALab: 'Kami membangun di lab, tidak pernah di sistem kritis Anda',
     aNamedPersonAnswersFor: 'Untuk setiap tugas ada orang yang jelas bertanggung jawab',
     doYouPayForA:

@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'AI training and advice | Maua',
+    description:
+      'AI training for boards, teams and whole organisations. We also tell you which tasks AI should stay out of.',
+  },
   hero: {
     weTrainWhileWeBuild: 'We train while we build',
     weTrain: (
@@ -63,7 +68,7 @@ export default {
     consultancy: 'Consultancy',
     adviceOnPaperBeforeYou: 'Advice on paper before you build',
     notEveryTaskNeedsAi:
-      'Not every task needs AI. We study how your team works, test what is possible with our teams in three countries, and tell you honestly where AI does not belong.',
+      'Not every task needs AI. We study how your team works and test what is possible with our teams in Haarlem, Bali, Malang, Solo and Kinshasa. We tell you honestly where AI does not belong.',
     value: 'Value',
     whichTasksCostYourTeam: 'Which tasks cost your team the most time, and which are ready for AI',
     risk: 'Risk',
@@ -103,7 +108,7 @@ export default {
     ),
     tellUsInTwentyMinutes:
       'Tell us in twenty minutes where your team gets stuck. You get a proposal for training, advice or both.',
-    planA20MinuteCall: 'Plan a 20-minute call',
+    scheduleACall: 'Schedule a call',
     studentOrFromAUniversity: (
       <>
         {'Student, or from a university? '}

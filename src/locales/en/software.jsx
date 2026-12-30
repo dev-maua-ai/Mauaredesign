@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Software development with AI | Maua',
+    description:
+      'Apps, dashboards and AI agents built around how your team works. Your data is stored in the EU.',
+  },
   hero: {
     softwareBuiltAroundYourWork: 'Software built around your work',
     softwareBuilt: 'Software built',
@@ -12,45 +17,76 @@ export default {
       </>
     ),
     appsDashboardsAndAiAgents: 'Apps, dashboards and AI agents, safe from the first day.',
-    planA20MinuteCall: 'Plan a 20-minute call',
-    exampleNotesMailsAndMissed:
-      'Example: notes, mails and missed calls pile up. The software sorts them one by one, a person approves the last one, and nobody is waiting any more.',
-    requests: 'Requests',
-    example: 'Example',
-    mrsJansen: 'Mrs Jansen',
-    callPlannedAt1000: 'Call planned at 10:00',
-    questionByMail: 'Question by mail',
-    answerIsReady: 'Answer is ready',
-    planning: 'Planning',
-    oneListForEveryone: 'One list for everyone',
-    missedCalls: 'Missed calls',
-    onTheCallList: 'On the call list',
-    openTask: 'Open task',
-    samHasIt: 'Sam has it',
-    intakeForm: 'Intake form',
-    page2IsIn: 'Page 2 is in',
-    approve: 'Approve',
-    approved: 'Approved',
-    callMrsJansenBack: 'Call Mrs Jansen back!',
+    scheduleACall: 'Schedule a call',
+    threeExamplesTasksLostIn:
+      'Three examples. Tasks lost in email, meetings and chats, a request for help at home and a request for information each start as a problem and end in a web app that solves it.',
+    theProblem: 'The problem',
+    tasksGetLostInEmail: 'Tasks get lost in email, meetings and group chats.',
+    theWebApp: 'The web app',
+    itReadsThemAllAnd: 'It reads them all and gives each task to the right person.',
+    email: 'Email',
+    meeting: 'Meeting',
+    groupChat: 'Group chat',
+    emailCanYouSendThe: (
+      <>
+        <small>Email</small>Can you send the quote by Friday?
+      </>
+    ),
+    meetingTranscriptSomeoneHasTo: (
+      <>
+        <small>Meeting transcript</small>Someone has to fix the export button.
+      </>
+    ),
+    groupChatWhoBooksThe: (
+      <>
+        <small>Group chat</small>Who books the workshop room?
+      </>
+    ),
+    teamBoard: 'Team board',
+    toDo: 'To do',
+    doing: 'Doing',
+    done: 'Done',
+    sendTheQuote: 'Send the quote',
+    sales: 'Sales',
+    fixTheExportButton: 'Fix the export button',
+    bookTheWorkshopRoom: 'Book the workshop room',
+    office: 'Office',
+    aRequestForHelpAt: 'A request for help at home is stuck in a spreadsheet.',
+    everyoneSeesWhoIsWaiting: 'Everyone sees who is waiting and what comes next.',
+    week: 'Week',
+    clientsFinalV7: 'clients_FINAL_v7',
+    thisFileIsDamaged: 'This file is damaged',
     newMailAnyNewsAbout: (
       <>
         <small>New mail</small>Any news about my request?
       </>
     ),
-    planningFinalV7: 'planning_FINAL_v7',
-    phone3MissedCalls: (
+    page2IsMissing: 'Page 2 is missing',
+    helpAtHome: 'Help at home',
+    new: 'New',
+    checked: 'Checked',
+    helpPlanned: 'Help planned',
+    mrsJansen: 'Mrs Jansen',
+    approve: 'Approve',
+    approved: 'Approved',
+    aCitizenAsksForInformation: 'A citizen asks for information. It is spread over four mailboxes.',
+    itFindsTheDocumentsAnd: 'It finds the documents and hides the names.',
+    searchInMailboxes: 'Search in mailboxes',
+    whichVersionIsTheLast: 'Which version is the last one?',
+    newMailTheDeadlineWas: (
       <>
-        <small>Phone</small>3 missed calls
+        <small>New mail</small>The deadline was last week.
       </>
     ),
-    whoDoesThisOne: 'Who does this one?',
-    intakeFormPage2Is: (
-      <>
-        <small>Intake form</small>Page 2 is missing
-      </>
-    ),
-    peopleAreWaiting: 'people are waiting',
-    theSoftwareSortsIt: 'The software sorts it…',
+    informationRequests: 'Information requests',
+    newBridge2025: 'New bridge, 2025',
+    buildingPlan: 'Building plan',
+    letterToResidents: 'Letter to residents',
+    reportOfTheMeeting: 'Report of the meeting',
+    letterFrom: 'Letter from',
+    phone: 'Phone',
+    theBridgeOpensInMay: 'The bridge opens in May.',
+    teamTasks: 'Team tasks',
   },
   whatWeBuild: {
     whatWeBuild: (
@@ -60,9 +96,9 @@ export default {
       </>
     ),
     compliance: 'Compliance',
-    firstTheBaseWhereYour: (
+    firstTheBasicsWhereYour: (
       <>
-        {'First the base: where your data lives and which contracts you need. '}
+        {'First, the basics: where your data lives and which contracts you need. '}
         <u>GDPR, DPA, AI Act and DPIA are in order before you start.</u>
       </>
     ),
@@ -71,7 +107,7 @@ export default {
       'Agents read requests, prepare intakes and put the data in your system. Your team keeps the last word.',
     aiNativeApps: 'AI-native apps',
     appsWithAiInsideFrom:
-      'Apps with AI inside from the first screen. What now sits in heads, mail and spreadsheets becomes an app your team can use safely.',
+      'Apps with AI inside from the first screen. What now lives in people’s heads, email and spreadsheets becomes an app your team can use safely.',
     apps: 'Apps',
     appsForTheAppStore:
       'Apps for the App Store or Play Store, dashboards and portals in your own house style, on your own private European server.',
@@ -93,8 +129,8 @@ export default {
     ready: 'Ready',
     choosing: 'Choosing…',
     chosen: 'Chosen',
-    whatMustItLiveUp: 'What must it live up to?',
-    dataStaysInTheEu: 'Data stays in the EU',
+    whatDoesItHaveTo: 'What does it have to meet?',
+    dataStoredInTheEu: 'Data stored in the EU',
     aPersonApproves: 'A person approves',
     everyStepIsLogged: 'Every step is logged',
     owner: 'Owner',
@@ -126,15 +162,36 @@ export default {
     tryingItOut: 'Trying it out…',
     upAndRunning: 'Up and running',
     organise: 'Organise',
-    whatDoYouWantTo: 'What do you want to achieve, and which place does AI get in your organisation?',
+    whatDoYouWantTo: 'What do you want to achieve, and what role should AI play in your organisation?',
     operations: 'Operations',
-    whatMustTheSolutionLive: 'What must the solution live up to, and who owns it?',
+    whatRequirementsMustTheSolution: 'What requirements must the solution meet, and who owns it?',
     research: 'Research',
     ourOwnTeamsTestIt: 'Our own teams test it: can it be done, is it safe, and who stays in control?',
     adviceAndCheck: 'Advice and check',
-    youGetAnAdviceOn: 'You get an advice on paper. Your organisation decides.',
+    youGetWrittenAdviceYour: 'You get written advice. Your organisation decides.',
     buildAndAdopt: 'Build and adopt',
     weBuildInShortSprints: 'We build in short sprints, put it live and help your people get going.',
+  },
+  teamPhoto: {
+    whatOurTeamDoesFor: (
+      <>
+        {'What '}
+        <em className="hl">our team</em>
+        {' does for you'}
+      </>
+    ),
+    sixPeopleTalkAroundA: 'Six people talk around a long table with laptops, by a large window',
+    yourSoftwareGetsBetterEvery: 'Your software gets better every month',
+    everyMonthWeDevelopOne: 'Every month we develop one new agent with you.',
+    handsOverPapersANotebook: 'Hands over papers, a notebook and a laptop on a wooden table',
+    whenYourSoftwareChangesThe: 'When your software changes, the documents change too',
+    ourTeamKeepsYourGdpr: 'Our team keeps your GDPR papers, DPA, DPIA and AI Act documents up to date.',
+    handOnTheKeyboardOf: 'Hand on the keyboard of a laptop, next to a white mug',
+    newVersionsRunInA: 'New versions run in a lab first',
+    weBuildAndTestApart: 'We build and test apart from your critical systems.',
+    someoneTypesOnALaptop: 'Someone types on a laptop at a wooden table, seen from behind',
+    someoneLooksAfterYourSoftware: 'Someone looks after your software all the time',
+    hostingSecurityUpdatesAndSupport: 'Hosting, security updates and support, for one fixed price per month.',
   },
   ownership: {
     onePersonHandsASet: 'One person hands a set of keys with a red tag to another, over a wooden desk',
@@ -144,8 +201,8 @@ export default {
         <em className="hl">yours</em>
       </>
     ),
-    softwareDataAndConfigurationYours: 'Software, data and configuration: yours',
-    yourDataNeverLeavesThe: 'Your data never leaves the EU',
+    whatWeBuildSpecificallyFor: 'What we build specifically for you is yours',
+    yourDataIsStoredIn: 'Your data is stored in the EU',
     weBuildInALab: 'We build in a lab, never in your critical systems',
     aNamedPersonAnswersFor: 'A named person answers for every task',
     doYouPayForA:

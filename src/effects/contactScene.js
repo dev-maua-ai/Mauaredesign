@@ -122,13 +122,18 @@ export default function contactScene() {
     st(C[1], 2);
     await wait(1900);
     view(2);
-    run(C[2], 2300);
-    await wait(900);
+    run(C[2], 7000);
+    await wait(1100);
     cls(T[2], 'on', 1);
-    await wait(650);
+    await wait(2100);
     cls(T[3], 'on', 1);
-    await wait(800);
+    await wait(2600);
+    cls(T[2], 'on', 0);
+    await wait(250);
+    cls(T[4], 'on', 1);
+    await wait(1200);
     st(C[2], 2);
+    await wait(1600);
   };
   const reset = () => {
       T.forEach((e) => cls(e, 'on', 0));
@@ -137,8 +142,8 @@ export default function contactScene() {
     },
     end = () => {
       view(2);
-      cls(T[2], 'on', 1);
       cls(T[3], 'on', 1);
+      cls(T[4], 'on', 1);
       C.forEach((e) => st(e, 2));
     };
   if (still) {

@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Dukungan dan pengembangan software | Maua',
+    description:
+      'Developer kami merawat software Anda: hosting, pembaruan keamanan, dukungan, dan satu agent baru tiap bulan.',
+  },
   hero: {
     ourDevelopersWorkAsYour: 'Developer kami bekerja sebagai tim Anda',
     ourDevelopers: 'Developer kami',
@@ -12,12 +17,12 @@ export default {
       </>
     ),
     theyKeepBuildingReleaseNew: 'Mereka terus membangun, merilis versi baru, dan memperbaiki yang rusak.',
-    planA20MinuteCall: 'Atur call 20 menit',
+    scheduleACall: 'Jadwalkan call',
     exampleAClientReportsA:
       'Contoh: klien melaporkan masalah lewat chat, dijawab manusia, dan perbaikannya dirilis',
     mauaTeam: 'Tim Maua',
     yourExternalTeam: 'Tim eksternal Anda',
-    theExportButtonDoesNothing: 'Tombol ekspor tidak berfungsi sejak tadi pagi.',
+    theExportButtonHasntWorked: 'Tombol ekspor tidak berfungsi sejak tadi pagi.',
     thanksISeeItToo: 'Terima kasih, saya juga melihatnya. Saya kerjakan.',
     findingTheCause: 'Mencari penyebab…',
     causeFound: 'Penyebab ditemukan',
@@ -50,11 +55,11 @@ export default {
       </>
     ),
     hostingAndSecurityUpdates: 'Hosting dan pembaruan keamanan',
-    supportUnderAnSlaThat: 'Dukungan dengan SLA yang cocok dengan cara kerja Anda',
+    supportWithClearResponseTimes: 'Dukungan dengan waktu respons yang jelas',
     oneNewAgentEveryMonth: 'Satu agent baru setiap bulan',
     adviceOnLinksBetweenSystems: 'Saran tentang koneksi antarsistem, tugas, dan prompt',
     ifYouWantToBuild:
-      'Kalau Anda ingin membangun lebih dari cakupan langganan, kami jadwalkan sprint tambahan. Langganan berjalan per bulan, minimal tiga bulan.',
+      'Kalau Anda ingin membangun lebih dari cakupan langganan, kami jadwalkan sprint tambahan. Kebanyakan langganan dimulai dengan tiga bulan, lalu berjalan per bulan.',
   },
   price: {
     howWeStart: (
@@ -67,11 +72,10 @@ export default {
     in20MinutesWeMap:
       'Dalam 20 menit kami petakan di mana tim Anda tersendat. Anda mendapat proposal beserta harganya.',
     monthOne: 'Bulan pertama',
-    wePutStorageAndContracts:
-      'Kami membereskan penyimpanan dan kontrak lalu menyalakan agent pertama Anda. Jika setelah bulan pertama belum ada agent yang berjalan, bulan kedua gratis.',
+    wePutStorageAndContracts: 'Kami membereskan penyimpanan dan kontrak lalu menyalakan agent pertama Anda.',
     everyMonth: 'Setiap bulan',
     oneMoreAgentAndA: 'Satu agent lagi, dan orang yang bertanggung jawab atasnya.',
     ifYouStop: 'Kalau Anda berhenti',
-    youKeepTheSoftwareThe: 'Software, data, dan konfigurasinya tetap milik Anda.',
+    whatWeBuiltSpecificallyFor: 'Yang kami buat khusus untuk Anda tetap milik Anda.',
   },
 };

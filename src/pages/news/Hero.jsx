@@ -14,7 +14,7 @@ export default function Hero() {
         <h1>
           <em className="hl">News</em>room
         </h1>
-        <p className="sub">{t.whatOurExternalTeamsDo}</p>
+        <p className="sub">{t.whereOurInternationalTeamWorks}</p>
       </div>
     </section>
   );

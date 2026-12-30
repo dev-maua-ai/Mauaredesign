@@ -9,9 +9,15 @@ export default function Newsroom() {
   return (
     <section id="news" aria-labelledby="nwh">
       <div>
-        <h2 id="nwh">Newsroom</h2>
-        <ul className="n1">
-          <li className="big">
+        <div className="mh">
+          <h2 id="nwh">Newsroom</h2>
+          <p>Haarlem, Bali, Malang, Solo, Kinshasa</p>
+          <a className="na" href={href('news')}>
+            {t.readAllNews}
+          </a>
+        </div>
+        <ul>
+          <li className="w1">
             <img
               src="/img/news-test.webp"
               alt={t.fourStudentsAtUniversitasMuhammadiyah}
@@ -24,26 +30,29 @@ export default function Newsroom() {
               <h3>
                 <a href={href('news', '#student-test')}>{t.studentsPlayOurGamesFirst}</a>
               </h3>
-              <p>{t.atUniversitasMuhammadiyahMalangInformatics}</p>
+              <div className="bd">
+                <p>{t.atUniversitasMuhammadiyahMalangInformatics}</p>
+                <p>{t.thisTimeFourOfThem}</p>
+              </div>
             </div>
           </li>
-          <li>
+          <li className="w2">
             <img
-              src="/img/news-desk.webp"
-              alt={t.handsOverPapersANotebook}
-              width="1200"
-              height="1000"
+              src="/img/news-solo.webp"
+              alt={t.threePeopleInConversationAround}
+              width="840"
+              height="630"
               loading="lazy"
             />
             <div>
-              <span className="nk">{t.compliance}</span>
+              <span className="nk">{t.n18June2026Solo}</span>
               <h3>
-                <a href={href('news', '#compliance')}>{t.whenYourSoftwareChangesThe}</a>
+                <a href={href('news', '#solo')}>{t.aVisitToUniversitasSugeng}</a>
               </h3>
-              <p>{t.ourTeamKeepsYourGdpr}</p>
+              <p>{t.ourTeamSitsDownWith}</p>
             </div>
           </li>
-          <li>
+          <li className="w3">
             <img
               src="/img/news-faculty.webp"
               alt={t.groupPhotoInFrontOf}
@@ -59,28 +68,23 @@ export default function Newsroom() {
               <p>{t.weMeetTheFacultyOf}</p>
             </div>
           </li>
-          <li>
+          <li className="w4">
             <img
-              src="/img/news-keys.webp"
-              alt={t.handOnTheKeyboardOf}
-              width="1200"
-              height="1000"
+              src="/img/news-together.webp"
+              alt={t.twoColleaguesTalkOnThe}
+              width="840"
+              height="630"
               loading="lazy"
             />
             <div>
-              <span className="nk">{t.deployment}</span>
+              <span className="nk">{t.n3June2026}</span>
               <h3>
-                <a href={href('news', '#deployment')}>{t.newVersionsRunInA}</a>
+                <a href={href('news', '#one-team')}>{t.twoCountriesOneTeam}</a>
               </h3>
-              <p>{t.weBuildAndTestApart}</p>
+              <p>{t.colleaguesFromTheNetherlandsAnd}</p>
             </div>
           </li>
         </ul>
-        <div className="nz">
-          <a className="na" href={href('news')}>
-            {t.readAllNews}
-          </a>
-        </div>
       </div>
     </section>
   );

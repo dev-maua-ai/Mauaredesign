@@ -1,8 +1,3 @@
-let refresh = () => {};
-
-/** Check again whether the bar should float, for when the height of the page changes. */
-export const refreshHeader = () => refresh();
-
 export default function header(onHome) {
   const hd = document.querySelector('.top'),
     top = document.getElementById('top'),
@@ -41,7 +36,6 @@ export default function header(onHome) {
   };
   const stick = () => bar(top.getBoundingClientRect().bottom < 70);
   if (!onHome) {
-    refresh = stick;
     addEventListener('scroll', stick, { passive: true });
     stick();
     return;
@@ -62,7 +56,6 @@ export default function header(onHome) {
       else a.removeAttribute('aria-current');
     });
   };
-  refresh = spy;
   addEventListener('scroll', () => queued || (queued = requestAnimationFrame(spy)), { passive: true });
   addEventListener('resize', spy);
   spy();

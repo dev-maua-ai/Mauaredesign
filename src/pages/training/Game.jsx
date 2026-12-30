@@ -8,7 +8,7 @@ export default function Game() {
   return (
     <section id="done" aria-labelledby="dh">
       <div>
-        <img src="/img/2-boardroom.jpg" alt={t.drawingOfBoardMembersLeaning} />
+        <img src="/img/sk-board.webp" alt={t.drawingOfBoardMembersLeaning} />
         <div className="dt">
           <h2 id="dh">{t.itStartsWithAGame}</h2>
           <ol className="stp">

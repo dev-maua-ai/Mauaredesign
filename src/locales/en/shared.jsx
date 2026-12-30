@@ -9,42 +9,58 @@ export default {
         <em className="hl">Charlie</em>
       </>
     ),
+    loadingHisCalendar: 'Loading his calendar…',
+    theCalendarDoesNotLoad: 'The calendar does not load here.',
+    openHisLiveCalendar: 'Open his live calendar',
+    meetWithCharlieDuran: 'Meet with Charlie Duran',
     previousMonth: 'Previous month',
     nextMonth: 'Next month',
+    howLongDoYouNeed: 'How long do you need?',
+    n20Minutes: '20 minutes',
+    whatTimeWorksBest: 'What time works best?',
+    showingTimesFor: 'Showing times for',
+    amsterdamTime: 'Amsterdam time',
+    yourInformation: 'Your information',
+    edit: 'Edit',
+    firstName: 'First name',
+    lastName: 'Last name',
+    yourEmailAddress: 'Your email address',
     back: 'Back',
-    morning: 'Morning',
-    afternoon: 'Afternoon',
-    yourName: 'Your name',
-    yourEmail: 'Your email',
-    weSendTheDayAnd: 'We send the day and time you picked to this address.',
-    whereDoesYourTeamGet: 'Where does your team get stuck?',
-    emailMeThisTime: 'Email me this time',
-    yourMailIsReady: 'Your mail is ready',
-    pressSendInYourMail:
-      'Press send in your mail app. You get a copy with the day and time, and a person confirms it within 4 working hours.',
-    addToGoogleCalendar: 'Add to Google Calendar',
-    openTheMailAgain: 'Open the mail again',
-    timesAreInAmsterdamOpen: (
-      <>
-        {'Times are in Amsterdam. '}
-        <a href="https://meetings-eu1.hubspot.com/charlie64" target="_blank" rel="noopener">
-          Open his live calendar
-        </a>
-      </>
-    ),
+    confirm: 'Confirm',
+    thisIsAPrototypeNothing: 'This is a prototype. Nothing is booked and no mail is sent.',
+    weUseYourDetailsOnly: 'We use your details only to plan this call.',
+    readOurPrivacyStatement: 'Read our privacy statement.',
+    notLoadingOpenTheCalendar: 'Not loading? Open the calendar in a new tab.',
   },
   footer: {
+    footer: 'Footer',
     news: 'News',
     contact: 'Contact',
     privacy: 'Privacy',
     terms: 'Terms',
+    cookieSettings: 'Cookie settings',
+    mauaIsATradeName: (
+      <>
+        Maua is a trade name of Katulondi B.V.
+        <br />
+        Tappersweg 14 027, 2031 EV Haarlem, the Netherlands
+        <br />
+        KvK 84821035 · VAT NL863390602B01
+      </>
+    ),
     partOfDuranGroup2026: 'Part of Duran Group. © 2026 Maua.AI',
+    backToTop: 'Back to top',
   },
   talk: {
     whereDoesYourTeamGet: 'Where does your team get stuck?',
     drawingOfCharlieDuranFounder: 'Drawing of Charlie Duran, founder of Maua',
-    inTwentyMinutesICan:
-      'In twenty minutes I can say where I would start, and you get a proposal with a price.',
+    n20MinutesAndWellKnow: (
+      <>
+        <b>20 minutes</b>
+        {', and we’ll know what’s a '}
+        <b>good place to start.</b>
+      </>
+    ),
     founderOfMaua: 'founder of Maua',
     pickATimeWithCharlie: 'Pick a time with Charlie',
     orSendAMessage: 'Or send a message',
@@ -66,7 +82,7 @@ export default {
       'We develop one new agent with you. It is built in a lab, apart from your critical systems, and deployed when it is safe.',
     allTheTime: 'All the time',
     hostingSecurityUpdatesAndSupport:
-      'Hosting, security updates and support under an SLA, and your compliance documents kept up to date. One fixed price per month.',
+      'Hosting, security updates and support with clear response times, and your compliance documents kept up to date. One fixed price per month.',
   },
   header: {
     main: 'Main',
@@ -79,28 +95,19 @@ export default {
     agentsThatDoTheRepeat: 'Agents that do the repeat work',
     apps: 'Apps',
     appsDashboardsAndPortals: 'Apps, dashboards and portals',
-    clientSide: 'Client side',
+    supportAndDevelopment: 'Support and development',
     ourDevelopersWorkAsYour: 'Our developers work as your team, after your software is live.',
     hostingAndSecurityUpdates: 'Hosting and security updates',
-    supportUnderAnSla: 'Support under an SLA',
+    supportWithClearResponseTimes: 'Support with clear response times',
     oneNewAgentEveryMonth: 'One new agent every month',
     aboutUs: 'About us',
     news: 'News',
     contact: 'Contact',
     language: 'Language',
-    planA20MinuteCall: 'Plan a 20-minute call',
+    scheduleACall: 'Schedule a call',
     logIn: 'Log in',
     home: 'Maua, home',
     useToolwireNow: 'Use Toolwire now',
   },
-  planDialogText: {
-    amsterdamTime: 'Amsterdam time',
-    forYou: 'For you:',
-    callWithCharlie: 'Call with Charlie',
-    hiCharlieIWouldLike: 'Hi Charlie, I would like to plan a 20-minute call.',
-    yourTimeIsSent: 'Your time is sent',
-    checkYourInboxForThe:
-      'Check your inbox for the day and time. A person confirms it within 4 working hours.',
-    sendingDidNotWorkPlease: 'Sending did not work. Please try again or mail hi@maua.ai.',
-  },
+  planDialogText: { yourCallIsBooked: 'Your call is booked' },
 };

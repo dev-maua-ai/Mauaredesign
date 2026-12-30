@@ -40,13 +40,29 @@ export default function PlanDialog() {
         </div>
       </div>
       <div className="pl-r">
-        <h2 id="plh">{t.pickATimeWithCharlie}</h2>
-        <div className="pl-v">
-          <div className="pl-a go1">
-            <div className="pl-l">
-              <div className="pl-m">
-                <b aria-live="polite" />
-                <div>
+        <h2 id="plh" aria-live="polite">
+          {t.pickATimeWithCharlie}
+        </h2>
+        <div className="pl-h">
+          <div className="pl-q" role="status">
+            <i aria-hidden="true" />
+            <p className="ld">{t.loadingHisCalendar}</p>
+            <p className="no">{t.theCalendarDoesNotLoad}</p>
+            <a
+              className="pl-k no"
+              href="https://meetings-eu1.hubspot.com/charlie64"
+              target="_blank"
+              rel="noopener"
+            >
+              {t.openHisLiveCalendar}
+            </a>
+          </div>
+          <div className="pl-fr" />
+          <div id="plp" hidden>
+            <div className="pp" data-s="1">
+              <div className="pp1 p1">
+                <b>{t.meetWithCharlieDuran}</b>
+                <div className="ppm">
                   <button type="button" data-m="-1" aria-label={t.previousMonth}>
                     <svg
                       width="20"
@@ -62,6 +78,7 @@ export default function PlanDialog() {
                       <path d="M12.500 4l-6 6 6 6" />
                     </svg>
                   </button>
+                  <strong aria-live="polite" />
                   <button type="button" data-m="1" aria-label={t.nextMonth}>
                     <svg
                       width="20"
@@ -78,130 +95,74 @@ export default function PlanDialog() {
                     </svg>
                   </button>
                 </div>
+                <div className="ppw" aria-hidden="true" />
+                <div className="ppg" />
               </div>
-              <div className="pl-w" aria-hidden="true" />
-              <div className="pl-g" />
-            </div>
-            <div className="pl-t">
-              <b>
-                <button type="button" className="pl-b" data-b="cal" aria-label={t.back}>
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 20 20"
+              <div className="pp2 p1">
+                <h3>{t.howLongDoYouNeed}</h3>
+                <div className="ppd">{t.n20Minutes}</div>
+                <h3>{t.whatTimeWorksBest}</h3>
+                <p>
+                  <span>{t.showingTimesFor}</span> <b className="day" />
+                </p>
+                <p>{t.amsterdamTime}</p>
+                <div className="pps" />
+              </div>
+              <form className="ppf p2">
+                <h3>{t.yourInformation}</h3>
+                <div className="w">
+                  <b className="when" />
+                  <button type="button" data-b="">
+                    {t.edit}
+                  </button>
+                </div>
+                <label>
+                  {t.firstName}
+                  <input autoComplete="given-name" required />
+                </label>
+                <label>
+                  {t.lastName}
+                  <input autoComplete="family-name" required />
+                </label>
+                <label>
+                  {t.yourEmailAddress}
+                  <input type="email" autoComplete="email" required />
+                </label>
+                <div className="ppb">
+                  <button type="button" data-b="">
+                    {t.back}
+                  </button>
+                  <button className="pl-k">{t.confirm}</button>
+                </div>
+              </form>
+              <div className="ppk p3" tabIndex="-1">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="12" fill="#cc0000" />
+                  <path
+                    d="M6.500 12.500l3.600 3.600L17.500 8.500"
                     fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.4"
+                    stroke="#fffdf9"
+                    strokeWidth="2.400"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M12.500 4l-6 6 6 6" />
-                  </svg>
-                </button>
-                <span />
-              </b>
-              <small>{t.morning}</small>
-              <div className="pl-s">
-                <button type="button" data-t="09:00">
-                  09:00
-                </button>
-                <button type="button" data-t="09:30">
-                  09:30
-                </button>
-                <button type="button" data-t="10:00">
-                  10:00
-                </button>
-                <button type="button" data-t="10:30">
-                  10:30
-                </button>
-                <button type="button" data-t="11:00">
-                  11:00
-                </button>
-                <button type="button" data-t="11:30">
-                  11:30
-                </button>
-              </div>
-              <small>{t.afternoon}</small>
-              <div className="pl-s">
-                <button type="button" data-t="13:00">
-                  13:00
-                </button>
-                <button type="button" data-t="13:30">
-                  13:30
-                </button>
-                <button type="button" data-t="14:00">
-                  14:00
-                </button>
-                <button type="button" data-t="14:30">
-                  14:30
-                </button>
-                <button type="button" data-t="15:00">
-                  15:00
-                </button>
-                <button type="button" data-t="15:30">
-                  15:30
-                </button>
-              </div>
-            </div>
-          </div>
-          <form className="pl-f">
-            <div className="pl-c">
-              <button type="button" className="pl-b" data-b="time" aria-label={t.back}>
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.4"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M12.500 4l-6 6 6 6" />
+                  />
                 </svg>
-              </button>
-              <div>
-                <b />
-                <small />
+                <b className="when" />
+                <p>{t.thisIsAPrototypeNothing}</p>
               </div>
             </div>
-            <label>
-              {t.yourName}
-              <input name="n" autoComplete="name" required />
-            </label>
-            <label>
-              {t.yourEmail}
-              <span className="pl-n">{t.weSendTheDayAnd}</span>
-              <input name="e" type="email" autoComplete="email" inputMode="email" required />
-            </label>
-            <label>
-              {t.whereDoesYourTeamGet}
-              <input name="q" />
-            </label>
-            <p className="pl-e" role="alert" />
-            <button className="pl-k">{t.emailMeThisTime}</button>
-          </form>
-          <div className="pl-d" tabIndex="-1">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="12" r="12" />
-              <path d="M6.500 12.500l3.600 3.600L17.500 8.500" />
-            </svg>
-            <h3>{t.yourMailIsReady}</h3>
-            <p>{t.pressSendInYourMail}</p>
-            <p>
-              <strong className="pl-w2" />
-            </p>
-            <div className="pl-o">
-              <a className="pl-k" target="_blank" rel="noopener">
-                {t.addToGoogleCalendar}
-              </a>
-              <a>{t.openTheMailAgain}</a>
-            </div>
           </div>
+          <p className="pl-y">
+            <span>{t.weUseYourDetailsOnly}</span>{' '}
+            <a href="https://maua.ai/privacy" target="_blank" rel="noopener">
+              {t.readOurPrivacyStatement}
+            </a>
+            <br />
+            <a href="https://meetings-eu1.hubspot.com/charlie64" target="_blank" rel="noopener">
+              {t.notLoadingOpenTheCalendar}
+            </a>
+          </p>
         </div>
-        <p className="pl-z">{t.timesAreInAmsterdamOpen}</p>
       </div>
     </dialog>
   );

@@ -2,6 +2,15 @@ import { useEffect } from 'react';
 import { useI18n } from '../../i18n.jsx';
 import globe from '../../effects/globe.js';
 
+// Shown four times in a row, so the belt can loop; the copies are hidden from screen readers
+const WORKED_FOR = [
+  ['UMC Utrecht', '/img/via-umc.webp', 186],
+  ['RVKO', '/img/via-rvko.webp', 158],
+  ['De Rijnhoven', '/img/via-rijnhoven.webp', 166],
+  ['Stip Theaterproducties'],
+  ['Club Guy & Roni', '/img/via-guyroni.webp', 172],
+];
+
 export default function About() {
   const {
     t: { about: t },
@@ -23,40 +32,47 @@ export default function About() {
             <img src="/img/globe-still.webp" alt="" loading="lazy" width="1100" height="1100" />
             <canvas />
             <span data-pin="" aria-hidden="true">
-              {t.theNetherlands}
+              Haarlem
             </span>
             <span data-pin="" aria-hidden="true">
-              Suriname
+              Solo
             </span>
             <span data-pin="" aria-hidden="true">
-              {t.indonesia}
+              Malang
             </span>
             <span data-pin="" aria-hidden="true">
-              {t.congo}
+              Bali
+            </span>
+            <span data-pin="" aria-hidden="true">
+              Kinshasa
             </span>
           </div>
         </div>
         <div className="via">
           <h4>{t.viaHeldenIncOurTeam}</h4>
-          <ul>
-            <li>
-              <img src="/img/via-umc.webp" alt="UMC Utrecht" width="186" loading="lazy" />
-            </li>
-            <li>
-              <img src="/img/via-rvko.webp" alt="RVKO" width="158" loading="lazy" />
-            </li>
-            <li>
-              <img src="/img/via-rijnhoven.webp" alt="De Rijnhoven" width="166" loading="lazy" />
-            </li>
-            <li className="st">
-              Stip
-              <br />
-              Theaterproducties
-            </li>
-            <li>
-              <img src="/img/via-guyroni.webp" alt={'Club Guy & Roni'} width="172" loading="lazy" />
-            </li>
-          </ul>
+          <div className="vb">
+            <ul>
+              {Array.from({ length: 4 }, (_, copy) =>
+                WORKED_FOR.map(([name, src, width]) => (
+                  <li
+                    key={name + copy}
+                    className={[!src && 'st', copy && 'cp'].filter(Boolean).join(' ') || undefined}
+                    aria-hidden={copy > 0 || undefined}
+                  >
+                    {src ? (
+                      <img src={src} alt={copy ? '' : name} width={width} loading="lazy" />
+                    ) : (
+                      <>
+                        Stip
+                        <br />
+                        Theaterproducties
+                      </>
+                    )}
+                  </li>
+                )),
+              )}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

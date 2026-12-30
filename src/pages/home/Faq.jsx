@@ -47,7 +47,7 @@ export default function Faq() {
             </details>
             <details name="faq">
               <summary>{t.canWeLeave}</summary>
-              <p>{t.theSubscriptionRunsForAt}</p>
+              <p>{t.mostSubscriptionsStartWithThree}</p>
             </details>
             <details name="faq">
               <summary>{t.weHaveNoItDepartment}</summary>

@@ -9,42 +9,58 @@ export default {
         <em className="hl">Charlie</em>
       </>
     ),
+    loadingHisCalendar: 'Zijn agenda laden…',
+    theCalendarDoesNotLoad: 'De agenda laadt hier niet.',
+    openHisLiveCalendar: 'Open zijn echte agenda',
+    meetWithCharlieDuran: 'Afspraak met Charlie Duran',
     previousMonth: 'Vorige maand',
     nextMonth: 'Volgende maand',
+    howLongDoYouNeed: 'Hoeveel tijd heb je nodig?',
+    n20Minutes: '20 minuten',
+    whatTimeWorksBest: 'Welke tijd past het best?',
+    showingTimesFor: 'Tijden voor',
+    amsterdamTime: 'Tijd in Amsterdam',
+    yourInformation: 'Jouw gegevens',
+    edit: 'Wijzig',
+    firstName: 'Voornaam',
+    lastName: 'Achternaam',
+    yourEmailAddress: 'Je e-mailadres',
     back: 'Terug',
-    morning: 'Ochtend',
-    afternoon: 'Middag',
-    yourName: 'Je naam',
-    yourEmail: 'Je e-mailadres',
-    weSendTheDayAnd: 'Hier sturen we de gekozen dag en tijd naartoe.',
-    whereDoesYourTeamGet: 'Waar loopt je team vast?',
-    emailMeThisTime: 'Mail mij deze tijd',
-    yourMailIsReady: 'Je mail staat klaar',
-    pressSendInYourMail:
-      'Druk op verzenden in je mailprogramma. Je krijgt een kopie met de dag en tijd, en een mens bevestigt binnen 4 werkuren.',
-    addToGoogleCalendar: 'Zet in Google Agenda',
-    openTheMailAgain: 'Open de mail opnieuw',
-    timesAreInAmsterdamOpen: (
-      <>
-        {'Tijden in Amsterdam. '}
-        <a href="https://meetings-eu1.hubspot.com/charlie64" target="_blank" rel="noopener">
-          Open zijn echte agenda
-        </a>
-      </>
-    ),
+    confirm: 'Bevestig',
+    thisIsAPrototypeNothing: 'Dit is een prototype. Er wordt niets geboekt en geen mail verstuurd.',
+    weUseYourDetailsOnly: 'We gebruiken je gegevens alleen om dit gesprek te plannen.',
+    readOurPrivacyStatement: 'Lees onze privacyverklaring.',
+    notLoadingOpenTheCalendar: 'Laadt hij niet? Open de agenda in een nieuw tabblad.',
   },
   footer: {
+    footer: 'Onderaan',
     news: 'Nieuws',
     contact: 'Contact',
     privacy: 'Privacy',
     terms: 'Voorwaarden',
+    cookieSettings: 'Cookie-instellingen',
+    mauaIsATradeName: (
+      <>
+        Maua is een handelsnaam van Katulondi B.V.
+        <br />
+        Tappersweg 14 027, 2031 EV Haarlem, Nederland
+        <br />
+        KvK 84821035 · btw NL863390602B01
+      </>
+    ),
     partOfDuranGroup2026: 'Onderdeel van Duran Group. © 2026 Maua.AI',
+    backToTop: 'Terug naar boven',
   },
   talk: {
     whereDoesYourTeamGet: 'Waar loopt je team vast?',
     drawingOfCharlieDuranFounder: 'Tekening van Charlie Duran, oprichter van Maua',
-    inTwentyMinutesICan:
-      'In twintig minuten kan ik zeggen waar ik zou beginnen, en je krijgt een voorstel met een prijs.',
+    n20MinutesAndWellKnow: (
+      <>
+        <b>20 minuten</b>
+        {', en we weten wat '}
+        <b>een goed begin is.</b>
+      </>
+    ),
     founderOfMaua: 'oprichter van Maua',
     pickATimeWithCharlie: 'Kies een moment met Charlie',
     orSendAMessage: 'Of stuur een bericht',
@@ -66,7 +82,7 @@ export default {
       'We ontwikkelen samen met jou één nieuwe agent. Die bouwen we in een lab, los van je kritieke systemen, en zetten we live als het veilig is.',
     allTheTime: 'Altijd',
     hostingSecurityUpdatesAndSupport:
-      'Hosting, beveiligingsupdates en support onder een SLA, en je compliance-documenten blijven actueel. Eén vaste prijs per maand.',
+      'Hosting, beveiligingsupdates en support met duidelijke reactietijden, en je compliance-documenten blijven actueel. Eén vaste prijs per maand.',
   },
   header: {
     main: 'Hoofdmenu',
@@ -79,27 +95,19 @@ export default {
     agentsThatDoTheRepeat: 'Agents die het herhaalwerk doen',
     apps: 'Apps',
     appsDashboardsAndPortals: 'Apps, dashboards en portalen',
-    clientSide: 'Bij de klant',
+    supportAndDevelopment: 'Beheer en doorontwikkeling',
     ourDevelopersWorkAsYour: 'Onze developers werken in jouw team, ook als je software live is.',
     hostingAndSecurityUpdates: 'Hosting en beveiligingsupdates',
-    supportUnderAnSla: 'Support onder een SLA',
+    supportWithClearResponseTimes: 'Support met duidelijke reactietijden',
     oneNewAgentEveryMonth: 'Elke maand één nieuwe agent',
     aboutUs: 'Over ons',
     news: 'Nieuws',
     contact: 'Contact',
     language: 'Taal',
-    planA20MinuteCall: 'Plan 20 minuten',
+    scheduleACall: 'Plan een gesprek',
     logIn: 'Inloggen',
     home: 'Maua, home',
     useToolwireNow: 'Start met Toolwire',
   },
-  planDialogText: {
-    amsterdamTime: 'Tijd in Amsterdam',
-    forYou: 'Bij jou:',
-    callWithCharlie: 'Gesprek met Charlie',
-    hiCharlieIWouldLike: 'Hoi Charlie, ik wil graag een gesprek van 20 minuten plannen.',
-    yourTimeIsSent: 'Je tijd is verstuurd',
-    checkYourInboxForThe: 'Kijk in je inbox voor de dag en tijd. Een mens bevestigt binnen 4 werkuren.',
-    sendingDidNotWorkPlease: 'Versturen lukte niet. Probeer het opnieuw of mail hi@maua.ai.',
-  },
+  planDialogText: { yourCallIsBooked: 'Je gesprek staat gepland' },
 };

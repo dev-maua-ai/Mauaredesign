@@ -25,8 +25,8 @@ export default function Hero() {
           </h1>
           <p className="sub">{t.theyKeepBuildingReleaseNew}</p>
           <div className="cta">
-            <a className="btn" href="https://maua.ai/plan">
-              {t.planA20MinuteCall}
+            <a className="btn" href="#plan">
+              {t.scheduleACall}
             </a>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function Hero() {
                 <div className="phc">
                   <div className="it">
                     <div>
-                      <div className="b">{t.theExportButtonDoesNothing}</div>
+                      <div className="b">{t.theExportButtonHasntWorked}</div>
                     </div>
                   </div>
                   <div className="it">

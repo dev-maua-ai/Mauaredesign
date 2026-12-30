@@ -2,6 +2,11 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'Software support and development | Maua',
+    description:
+      'Our developers look after your software: hosting, security updates, support and one new agent every month.',
+  },
   hero: {
     ourDevelopersWorkAsYour: 'Our developers work as your team',
     ourDevelopers: 'Our developers',
@@ -12,12 +17,12 @@ export default {
       </>
     ),
     theyKeepBuildingReleaseNew: 'They keep building, release new versions and fix what breaks.',
-    planA20MinuteCall: 'Plan a 20-minute call',
+    scheduleACall: 'Schedule a call',
     exampleAClientReportsA:
       'Example: a client reports a problem in a chat, a person answers and the fix goes live',
     mauaTeam: 'Maua team',
     yourExternalTeam: 'Your external team',
-    theExportButtonDoesNothing: 'The export button does nothing since this morning.',
+    theExportButtonHasntWorked: 'The export button hasn’t worked since this morning.',
     thanksISeeItToo: 'Thanks, I see it too. I am on it.',
     findingTheCause: 'Finding the cause…',
     causeFound: 'Cause found',
@@ -50,11 +55,11 @@ export default {
       </>
     ),
     hostingAndSecurityUpdates: 'Hosting and security updates',
-    supportUnderAnSlaThat: 'Support under an SLA that fits how you work',
+    supportWithClearResponseTimes: 'Support with clear response times',
     oneNewAgentEveryMonth: 'One new agent every month',
     adviceOnLinksBetweenSystems: 'Advice on links between systems, tasks and prompts',
     ifYouWantToBuild:
-      'If you want to build more than your subscription covers, we plan an extra sprint. The subscription runs per month, with a minimum of three months.',
+      'If you want to build more than your subscription covers, we plan an extra sprint. Most subscriptions start with three months and then run per month.',
   },
   price: {
     howWeStart: (
@@ -66,11 +71,10 @@ export default {
     theCall: 'The call',
     in20MinutesWeMap: 'In 20 minutes we map where your team gets stuck. You get a proposal with a price.',
     monthOne: 'Month one',
-    wePutStorageAndContracts:
-      'We put storage and contracts in order and switch on your first agent. If no agent is running after month one, month two is free.',
+    wePutStorageAndContracts: 'We put storage and contracts in order and switch on your first agent.',
     everyMonth: 'Every month',
     oneMoreAgentAndA: 'One more agent, and a person who vouches for it.',
     ifYouStop: 'If you stop',
-    youKeepTheSoftwareThe: 'You keep the software, the data and the configuration.',
+    whatWeBuiltSpecificallyFor: 'What we built specifically for you stays yours.',
   },
 };

@@ -1,109 +1,157 @@
 export default function planDialog(copy) {
   const P = document.getElementById('plan'),
     q = (s) => P.querySelector(s),
-    qa = (s) => [...P.querySelectorAll(s)],
     R = document.documentElement,
-    L = R.lang || 'en',
     still = matchMedia('(prefers-reduced-motion: reduce)'),
-    A = q('.pl-a'),
-    F = q('.pl-f'),
-    D = q('.pl-d'),
-    grid = q('.pl-g'),
-    Z = 'Europe/Amsterdam';
+    B = q('.pl-h'),
+    H = 'https://meetings-eu1.hubspot.com',
+    T = q('h2').textContent,
+    TH = q('h2').innerHTML;
   let from = null,
-    day = null,
-    time = '',
     shut = 0,
-    mon;
-  const two = (n) => String(n).padStart(2, '0'),
-    key = (d) => d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()),
-    now = new Date(),
-    first = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-  while (first.getDay() % 6 === 0) first.setDate(first.getDate() + 1);
-  const last = new Date(first.getFullYear(), first.getMonth() + 2, first.getDate()),
-    ok = (d) => d >= first && d <= last && d.getDay() % 6;
-  const say = (d, o) => {
-    const t = d.toLocaleDateString(L, o);
-    return t[0].toUpperCase() + t.slice(1);
+    fr = null,
+    late = 0;
+  // The calendar is only built when someone opens the pop-up. HubSpot then sends its height, and a message when a call is booked
+  const bad = () => {
+    if (!B.classList.contains('rdy')) B.classList.add('bad');
   };
-  // The moment a time in Amsterdam falls, to show it in the visitor's own time too
-  const at = () => {
-    const u = new Date(key(day) + 'T' + time + ':00Z'),
-      p = new Intl.DateTimeFormat('en-GB', {
-        timeZone: Z,
-        hour: '2-digit',
-        minute: '2-digit',
-        hourCycle: 'h23',
-      })
-        .format(u)
-        .split(':'),
-      w = time.split(':');
-    let m = p[0] * 60 + +p[1] - (w[0] * 60 + +w[1]);
-    if (m < -720) m += 1440;
-    return new Date(u - m * 6e4);
-  };
-  const draw = (dir) => {
-    q('.pl-m b').textContent = say(mon, { month: 'long', year: 'numeric' });
-    grid.textContent = '';
-    const n = new Date(mon.getFullYear(), mon.getMonth() + 1, 0).getDate();
-    for (let i = 1; i <= n; i++) {
-      const d = new Date(mon.getFullYear(), mon.getMonth(), i),
-        b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = i;
-      b.disabled = !ok(d);
-      b.setAttribute('aria-label', say(d, { weekday: 'long', day: 'numeric', month: 'long' }));
-      b.setAttribute('aria-pressed', !!day && key(d) === key(day));
-      if (i === 1) b.style.gridColumnStart = ((d.getDay() + 6) % 7) + 1;
-      b.onclick = () => {
-        pick(d);
-        step('time');
+  // HubSpot's real calendar runs on maua.ai and on the Vercel draft. Anywhere else the same steps run as a prototype
+  const LIVE = /(^|\.)(maua\.ai|vercel\.app)$/.test(location.hostname);
+  const proto = () => {
+    fr = q('#plp').firstElementChild.cloneNode(true);
+    q('.pl-fr').append(fr);
+    B.classList.add('rdy', 'pro');
+    const L = R.lang || 'en',
+      f = (s) => fr.querySelector(s),
+      all = (s) => [...fr.querySelectorAll(s)],
+      now = new Date(),
+      first = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1),
+      last = new Date(first.getFullYear(), first.getMonth() + 2, first.getDate()),
+      free = (d) =>
+        d >= first &&
+        d <= last &&
+        d.getDay() % 6 &&
+        !/^(0-1|11-25|11-26)$/.test(d.getMonth() + '-' + d.getDate());
+    while (!free(first)) first.setDate(first.getDate() + 1);
+    let day = new Date(first),
+      mon = new Date(day.getFullYear(), day.getMonth(), 1);
+    const say = (d, o) => d.toLocaleDateString(L, o),
+      long = { weekday: 'long', day: 'numeric', month: 'long' },
+      step = (n) => {
+        fr.dataset.s = n;
+        B.scrollTop = 0;
+        n === 3 ? (q('h2').textContent = copy.yourCallIsBooked) : (q('h2').innerHTML = TH);
       };
-      grid.append(b);
-    }
-    const [a, z] = qa('[data-m]');
-    a.disabled = mon <= new Date(first.getFullYear(), first.getMonth(), 1);
-    z.disabled = mon >= new Date(last.getFullYear(), last.getMonth(), 1);
-    if (dir && !still.matches)
-      grid.animate(
-        [
-          { opacity: 0, transform: `translateX(${dir * 34}px)` },
-          { opacity: 1, transform: 'none' },
-        ],
-        { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' },
-      );
-  };
-  const pick = (d) => {
-    const ch = !day || key(d) !== key(day);
-    day = d;
-    [...grid.children].forEach((b, i) => b.setAttribute('aria-pressed', i + 1 === d.getDate()));
-    q('.pl-t>b span').textContent = say(d, { weekday: 'long', day: 'numeric', month: 'long' });
-    if (ch) {
-      time = '';
-      qa('.pl-s button').forEach((b, i) => {
-        b.classList.remove('sel');
-        if (P.classList.contains('on') && !still.matches)
-          b.animate(
-            [
-              { opacity: 0, transform: 'translateY(10px)' },
-              { opacity: 1, transform: 'none' },
-            ],
-            { duration: 420, delay: i * 22, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' },
-          );
-      });
-    }
-  };
-  const O = [A, F, D],
-    step = (s) => {
-      const k = s === 'form' ? 1 : s === 'done' ? 2 : 0;
-      O.forEach((e, i) => {
-        e.classList.toggle('go1', i === k);
-        e.classList.toggle('was', i < k);
-      });
-      A.classList.toggle('tm', s === 'time');
-      q('.pl-r').scrollTop = 0;
-      q('.pl-z').style.visibility = k ? 'hidden' : '';
+    const times = () => {
+      f('.day').textContent = say(day, long);
+      const b = f('.pps');
+      b.textContent = '';
+      b.scrollTop = 0;
+      for (let m = 540; m <= 1000; m += 20) {
+        if ((m >= 720 && m < 780) || ((m / 20) * 7 + day.getDate() * 3) % 5 === 0) continue;
+        const x = document.createElement('button');
+        x.type = 'button';
+        x.textContent = String((m / 60) | 0).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+        x.onclick = () => {
+          all('.when').forEach((e) => (e.textContent = say(day, long) + ', ' + x.textContent));
+          step(2);
+          f('input').focus({ preventScroll: true });
+        };
+        b.append(x);
+      }
     };
+    const draw = () => {
+      f('.ppm strong').textContent = say(mon, { month: 'long', year: 'numeric' });
+      const g = f('.ppg');
+      g.textContent = '';
+      const n = new Date(mon.getFullYear(), mon.getMonth() + 1, 0).getDate();
+      for (let i = 1; i <= n; i++) {
+        const d = new Date(mon.getFullYear(), mon.getMonth(), i),
+          b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = i;
+        b.disabled = !free(d);
+        b.setAttribute('aria-label', say(d, long));
+        b.setAttribute('aria-pressed', +d === +day);
+        if (i === 1) b.style.gridColumnStart = ((d.getDay() + 6) % 7) + 1;
+        b.onclick = () => {
+          day = d;
+          [...g.children].forEach((e) => e.setAttribute('aria-pressed', e === b));
+          times();
+          if (f('.pp2').offsetTop > 200)
+            f('.pp2').scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' });
+        };
+        g.append(b);
+      }
+      const [a, z] = all('[data-m]');
+      a.disabled = mon <= new Date(first.getFullYear(), first.getMonth(), 1);
+      z.disabled = mon >= new Date(last.getFullYear(), last.getMonth(), 1);
+    };
+    f('.ppw').innerHTML = [1, 2, 3, 4, 5, 6, 7]
+      .map((i) => '<span>' + say(new Date(2024, 0, i), { weekday: 'short' }) + '</span>')
+      .join('');
+    all('[data-m]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          mon = new Date(mon.getFullYear(), mon.getMonth() + +b.dataset.m, 1);
+          draw();
+        }),
+    );
+    all('[data-b]').forEach((b) => (b.onclick = () => step(1)));
+    f('form').onsubmit = (e) => {
+      e.preventDefault();
+      step(3);
+      f('.ppk').focus({ preventScroll: true });
+    };
+    draw();
+    times();
+    fr.again = () => {
+      if (fr.dataset.s === '3') {
+        f('form').reset();
+        step(1);
+      }
+    };
+  };
+  const mount = () => {
+    if (fr) {
+      if (fr.again) fr.again();
+      return;
+    }
+    if (!LIVE) {
+      proto();
+      return;
+    }
+    fr = document.createElement('iframe');
+    fr.title = T;
+    fr.src =
+      H + '/charlie64?embed=true&parentPageUrl=' + encodeURIComponent(location.origin + location.pathname);
+    q('.pl-fr').append(fr);
+    late = setTimeout(bad, 15000);
+  };
+  document.addEventListener('securitypolicyviolation', (e) => {
+    if (/hubspot/.test(e.blockedURI)) bad();
+  });
+  addEventListener('message', (e) => {
+    if (!fr || !fr.contentWindow || e.source !== fr.contentWindow || e.origin !== H) return;
+    const d = e.data;
+    clearTimeout(late);
+    B.classList.remove('bad');
+    B.classList.add('rdy');
+    if (d && d.height) fr.style.height = d.height + 'px';
+    if (d === 'readyForConsentListener')
+      fr.contentWindow.postMessage(
+        {
+          type: 'privacy-consent',
+          shouldTrackAnalytics: !!window.mauaConsent && mauaConsent.status() === 'granted',
+        },
+        H,
+      );
+    if (d && d.meetingBookSucceeded === true) {
+      q('h2').textContent = copy.yourCallIsBooked;
+      B.scrollTop = 0;
+      if (window.gtag) gtag('event', 'meeting_booked');
+    }
+  });
   const open = (e) => {
     clearTimeout(shut);
     from = e;
@@ -117,10 +165,6 @@ export default function planDialog(copy) {
       Math.max(-160, Math.min(160, (b.top + b.height / 2 - innerHeight / 2) * 0.4)) + 'px',
     );
     if (!P.open) {
-      if (!day) pick(new Date(first));
-      mon = new Date(day.getFullYear(), day.getMonth(), 1);
-      draw(0);
-      step('cal');
       const g = innerWidth - R.clientWidth;
       R.classList.add('pl-lock');
       document.body.style.paddingRight = g ? g + 'px' : '';
@@ -128,6 +172,7 @@ export default function planDialog(copy) {
       P.offsetWidth;
     }
     P.classList.add('on');
+    mount();
   };
   const close = () => {
     if (!P.classList.contains('on')) return;
@@ -143,15 +188,13 @@ export default function planDialog(copy) {
       still.matches ? 0 : 450,
     );
   };
-  q('.pl-w').innerHTML = [1, 2, 3, 4, 5, 6, 7]
-    .map((i) => '<span>' + say(new Date(2024, 0, i), { weekday: 'short' }) + '</span>')
-    .join('');
   addEventListener(
     'click',
     (e) => {
-      const a = e.target.closest && e.target.closest('a[href="https://maua.ai/plan"]');
-      if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target.closest && e.target.closest('a[href="#plan"]');
+      if (!a) return;
       e.preventDefault();
+      e.stopImmediatePropagation();
       open(a);
     },
     true,
@@ -170,109 +213,4 @@ export default function planDialog(copy) {
     const r = P.getBoundingClientRect();
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
   });
-  qa('[data-m]').forEach(
-    (b) =>
-      (b.onclick = () => {
-        mon = new Date(mon.getFullYear(), mon.getMonth() + +b.dataset.m, 1);
-        draw(+b.dataset.m);
-      }),
-  );
-  qa('[data-b]').forEach((b) => (b.onclick = () => step(b.dataset.b)));
-  qa('.pl-s button').forEach(
-    (b) =>
-      (b.onclick = () => {
-        time = b.dataset.t;
-        qa('.pl-s button').forEach((x) => x.classList.toggle('sel', x === b));
-        q('.pl-c b').textContent = say(day, { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' + time;
-        const t = at(),
-          me = new Intl.DateTimeFormat(L, {
-            weekday: 'long',
-            hour: '2-digit',
-            minute: '2-digit',
-            hourCycle: 'h23',
-          }).format(t),
-          same =
-            new Intl.DateTimeFormat(L, {
-              weekday: 'long',
-              hour: '2-digit',
-              minute: '2-digit',
-              hourCycle: 'h23',
-              timeZone: Z,
-            }).format(t) === me;
-        q('.pl-c small').textContent = same
-          ? copy.amsterdamTime
-          : copy.amsterdamTime + '. ' + copy.forYou + ' ' + me;
-        setTimeout(
-          () => {
-            step('form');
-            if (matchMedia('(hover:hover)').matches)
-              setTimeout(() => F.n.focus({ preventScroll: true }), 380);
-          },
-          still.matches ? 0 : 240,
-        );
-      }),
-  );
-  /* On the live site: put the address of the mail service in SEND. The visitor and Maua then get the mail straight away.
-   While it is empty, the visitor's own mail app opens with everything filled in and the visitor in copy. */
-  const SEND = '';
-  const full = () => q('.pl-c b').textContent + ' (' + copy.amsterdamTime + ')';
-  F.onsubmit = async (e) => {
-    e.preventDefault();
-    q('.pl-e').textContent = '';
-    const s = copy.callWithCharlie + ': ' + q('.pl-c b').textContent,
-      b = [copy.hiCharlieIWouldLike, '', full(), F.q.value, '', F.n.value, F.e.value].join('\n'),
-      a = q('.pl-o a:last-child'),
-      u = (d) => d.toISOString().replace(/[-:]|\.\d+/g, ''),
-      t = at();
-    q('.pl-o .pl-k').href =
-      'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' +
-      encodeURIComponent(copy.callWithCharlie + ' (Maua)') +
-      '&dates=' +
-      u(t) +
-      '/' +
-      u(new Date(+t + 12e5));
-    a.href =
-      'mailto:hi@maua.ai?cc=' +
-      encodeURIComponent(F.e.value) +
-      '&subject=' +
-      encodeURIComponent(s) +
-      '&body=' +
-      encodeURIComponent(b);
-    q('.pl-w2').textContent = full();
-    if (SEND) {
-      const k = q('.pl-f .pl-k');
-      k.disabled = true;
-      try {
-        const r = await fetch(SEND, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            name: F.n.value,
-            email: F.e.value,
-            topic: F.q.value,
-            start: at().toISOString(),
-            minutes: 20,
-            language: L,
-          }),
-        });
-        if (!r.ok) throw 0;
-        q('.pl-d h3').textContent = copy.yourTimeIsSent;
-        q('.pl-d p').textContent = copy.checkYourInboxForThe;
-        a.hidden = true;
-      } catch (x) {
-        q('.pl-e').textContent = copy.sendingDidNotWorkPlease;
-        k.disabled = false;
-        return;
-      }
-      k.disabled = false;
-    }
-    step('done');
-    setTimeout(
-      () => {
-        D.focus({ preventScroll: true });
-        if (!SEND) a.click();
-      },
-      still.matches ? 0 : 700,
-    );
-  };
 }

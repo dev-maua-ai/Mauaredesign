@@ -2,59 +2,16 @@ import shared from './shared.jsx';
 
 export default {
   ...shared,
+  meta: {
+    title: 'News | Maua',
+    description:
+      'What our teams in the Netherlands, Indonesia and Congo are working on, and our research with universities.',
+  },
   hero: {
-    whatOurExternalTeamsDo:
-      'What our external teams do for your software, and where our international team does its research.',
+    whereOurInternationalTeamWorks:
+      'Where our international team works and does its research with universities.',
   },
   articles: {
-    chooseNews: 'Choose news',
-    allNews: 'All news',
-    ourExternalTeams: 'Our external teams',
-    internationalTeamAndUniversities: 'International team and universities',
-    sixPeopleTalkAroundA: 'Six people talk around a long table with laptops, by a large window',
-    softwareDevelopment: 'Software development',
-    yourSoftwareGetsBetterEvery: (
-      <>
-        {'Your software gets better '}
-        <em className="hl">every month</em>
-      </>
-    ),
-    everyMonthWeDevelopOne: 'Every month we develop one new agent with you.',
-    weLookAtWhereYour: 'We look at where your team loses the most time and build for that first.',
-    smallChangesAreUsuallyDone:
-      'Small changes are usually done within 24 hours. For bigger ones you get a plan first.',
-    handsOverPapersANotebook: 'Hands over papers, a notebook and a laptop on a wooden table',
-    compliance: 'Compliance',
-    whenYourSoftwareChangesThe: (
-      <>
-        {'When your software changes, the documents '}
-        <em className="hl">change too</em>
-      </>
-    ),
-    ourTeamKeepsYourGdpr: 'Our team keeps your GDPR papers, DPA, DPIA and AI Act documents up to date.',
-    soYouHaveTheRight: 'So you have the right version at hand when your board or a client asks for it.',
-    handOnTheKeyboardOf: 'Hand on the keyboard of a laptop, next to a white mug',
-    deployment: 'Deployment',
-    newVersionsRunInA: (
-      <>
-        {'New versions run '}
-        <em className="hl">in a lab</em>
-        {' first'}
-      </>
-    ),
-    weBuildAndTestApart: 'We build and test apart from your critical systems.',
-    anAgentGoesLiveWhen: 'An agent goes live when it is safe. Until then your daily work simply carries on.',
-    twoColleaguesLookAtA: 'Two colleagues look at a laptop together, sharing earphones',
-    upkeep: 'Upkeep',
-    someoneLooksAfterYourSoftware: (
-      <>
-        {'Someone looks after your software '}
-        <em className="hl">all the time</em>
-      </>
-    ),
-    hostingSecurityUpdatesAndSupport: 'Hosting, security updates and support, for one fixed price per month.',
-    whatYouCanCountOn: 'What you can count on is written down in an SLA.',
-    doYouHaveAQuestion: 'Do you have a question? A person answers within 4 working hours.',
     fourStudentsAtUniversitasMuhammadiyah:
       'Four students at Universitas Muhammadiyah Malang lean over a puzzle on the table',
     n23November2026Malang: '23 November 2026, Malang',

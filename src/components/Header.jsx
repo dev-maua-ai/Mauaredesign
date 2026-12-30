@@ -56,12 +56,12 @@ export default function Header() {
             </div>
             <div>
               <a className="mh" aria-current={current('clientSide')} href={href('clientSide')}>
-                <b>{t.clientSide}</b>
+                <b>{t.supportAndDevelopment}</b>
                 <span>{t.ourDevelopersWorkAsYour}</span>
               </a>
               <ul>
                 <li>{t.hostingAndSecurityUpdates}</li>
-                <li>{t.supportUnderAnSla}</li>
+                <li>{t.supportWithClearResponseTimes}</li>
                 <li>{t.oneNewAgentEveryMonth}</li>
               </ul>
             </div>
@@ -123,8 +123,8 @@ export default function Header() {
           </>
         ) : (
           <>
-            <a className="go" href="https://maua.ai/plan">
-              {t.planA20MinuteCall}
+            <a className="go" href="#plan">
+              {t.scheduleACall}
             </a>
             <a href="https://app.maua.ai">{t.logIn}</a>
           </>

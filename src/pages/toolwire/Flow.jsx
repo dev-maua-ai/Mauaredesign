@@ -11,7 +11,7 @@ export default function Flow() {
     <section id="flow" className="sec dark">
       <div className="in">
         <h2>{t.buildAProcessOnceAnd}</h2>
-        <p className="ld">{t.describeItInPlainText}</p>
+        <p className="ld">{t.toolwireWorksWithSkills}</p>
         <div className="chain">
           <svg className="cab" aria-hidden="true" />
           <ol>

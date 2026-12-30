@@ -26,7 +26,7 @@ export default function Hero() {
         <div id="room" role="img" aria-label={t.drawingOfAMeetingRoom}>
           <div id="rm" className="now" aria-hidden="true">
             <div className="halo" />
-            <img src="/img/training-room.webp" alt="" width="1536" height="500" />
+            <img src="/img/sk-room.webp" alt="" width="1536" height="500" />
             <div className="tk" style={{ left: '129px', top: '114px' }}>
               <div className="bx" id="t0" />
             </div>

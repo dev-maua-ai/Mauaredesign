@@ -9,7 +9,7 @@ export default function toolwireDemo(copy) {
     q = tw.querySelector('.q1'),
     r = tw.querySelector('.a1'),
     hb = tw.querySelector('.hb1'),
-    ap = [...tw.querySelectorAll('.ta')];
+    cd = tw.querySelector('.cd');
   let main,
     wr = [];
   const cable = (d) => {
@@ -28,7 +28,7 @@ export default function toolwireDemo(copy) {
   };
   const lay = () => {
     const up = tv.clientWidth < 470,
-      [w, h] = up ? [520, 524] : [820, 560],
+      [w, h] = up ? [520, 668] : [760, 520],
       k = Math.min(tv.clientWidth / w, tv.clientHeight / h, 1.1),
       was = [main, ...wr].map((g) => g && g.classList.contains('on'));
     tw.style.width = w + 'px';
@@ -37,25 +37,17 @@ export default function toolwireDemo(copy) {
     sv.setAttribute('viewBox', `0 0 ${w} ${h}`);
     sv.innerHTML = '';
     if (up) {
-      put(tk, 40, 300, 440, 222);
-      put(hb, 206, 150, 108, 108);
-      const X = [6, 110, 214, 318, 422];
-      ap.forEach((a, i) => put(a, X[i], 4));
-      main = cable('M260 306C240 290 280 274 260 254');
-      wr = X.map((x) => cable(`M260 160C260 118 ${x + 46} 150 ${x + 46} 88`));
+      put(tk, 30, 0, 460, 226);
+      put(hb, 208, 260, 104, 104);
+      put(cd, 30, 398, 460, 270);
+      main = cable('M260 220C244 236 276 246 260 264');
+      wr = [cable('M260 360C276 374 244 386 260 404')];
     } else {
-      put(tk, 0, 146, 322, 268);
-      put(hb, 410, 208, 144, 144);
-      const P = [
-        [640, 6],
-        [708, 118],
-        [722, 234],
-        [708, 350],
-        [640, 462],
-      ];
-      ap.forEach((a, i) => put(a, ...P[i]));
-      main = cable('M306 300C356 400 352 190 414 280');
-      wr = P.map(([x, y]) => cable(`M550 280C620 280 ${x - 70} ${y + 46} ${x + 6} ${y + 46}`));
+      put(tk, 0, 140, 292, 240);
+      put(hb, 334, 200, 120, 120);
+      put(cd, 498, 60, 262, 400);
+      main = cable('M280 284C318 330 306 214 340 260');
+      wr = [cable('M450 260C482 300 470 216 504 260')];
     }
     [main, ...wr].forEach((g, i) => was[i] && g.classList.add('on'));
   };
@@ -98,48 +90,37 @@ export default function toolwireDemo(copy) {
         { duration: 620, easing: 'cubic-bezier(.45,0,.4,1)' },
       ).finished;
     };
-  const ASK = [
-    [copy.postThisWeeksNewDeals, [0, 1], copy.doneFourNewDealsFrom],
-    [copy.turnMyMeetingNotesInto, [2, 3], copy.doneSixTasksFromNotion],
-    [copy.whenIsMyNextMeeting, [4], copy.tomorrowAt1000Fifteen],
-  ];
+  const ASK = copy.planACallWithSam;
+  r.textContent = copy.doneTheCallWithSam;
   if (mq.matches) {
-    q.textContent = ASK[0][0];
-    r.textContent = ASK[0][2];
+    q.textContent = ASK;
     r.classList.remove('off');
-    hb.classList.add('on');
-    [main, wr[0], wr[1]].forEach((g) => g.classList.add('on'));
-    ap.slice(0, 2).forEach((e) => e.classList.add('on'));
+    [hb, cd, main, wr[0]].forEach((e) => e.classList.add('on'));
   } else
     (async () => {
-      for (let n = 0; ; n = (n + 1) % 3) {
-        const [t, a, o] = ASK[n];
+      for (;;) {
         q.style.opacity = 1;
         q.textContent = '';
         await w(500);
-        for (let i = 1; i <= t.length; i++) {
-          q.textContent = t.slice(0, i);
-          await w(34);
+        for (let i = 1; i <= ASK.length; i++) {
+          q.textContent = ASK.slice(0, i);
+          await w(38);
         }
-        await w(350);
+        await w(400);
         await pulse(-1);
         hb.classList.add('on');
-        for (const i of a) {
-          await pulse(i);
-          ap[i].classList.add('on');
-          await w(700);
-          await pulse(i, 1);
-        }
+        await w(250);
+        await pulse(0);
+        cd.classList.add('on');
+        await w(1300);
+        await pulse(0, 1);
         await pulse(-1, 1);
-        r.textContent = o;
         r.classList.remove('off');
-        await w(3400);
+        await w(4600);
         r.classList.add('off');
         q.style.opacity = 0;
-        hb.classList.remove('on');
-        ap.forEach((e) => e.classList.remove('on'));
-        [main, ...wr].forEach((g) => g.classList.remove('on'));
-        await w(600);
+        [hb, cd, main, wr[0]].forEach((e) => e.classList.remove('on'));
+        await w(900);
       }
     })();
 }

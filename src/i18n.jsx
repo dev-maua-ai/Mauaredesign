@@ -1,18 +1,7 @@
 import { createContext, useContext } from 'react';
+import { pageHref } from './routes.js';
 
-const SUFFIX = { en: '', id: '-id', nl: '-nl' };
-const FILES = {
-  home: 'index',
-  clientSide: 'client-side',
-  contact: 'contact',
-  news: 'news',
-  software: 'software',
-  toolwire: 'toolwire',
-  training: 'training',
-};
-
-/** File name of a page in a language, e.g. pageHref('news', 'id', '#faculty') -> news-id.html#faculty */
-export const pageHref = (page, lang, hash = '') => `${FILES[page]}${SUFFIX[lang]}.html${hash}`;
+export { pageHref };
 
 const I18nContext = createContext(null);
 

@@ -1,4 +1,6 @@
 import Hero from './Hero.jsx';
+import Why from './Why.jsx';
+import Safe from './Safe.jsx';
 import Ask from './Ask.jsx';
 import Apps from './Apps.jsx';
 import Flow from './Flow.jsx';
@@ -19,6 +21,8 @@ export default function ToolwirePage() {
   return (
     <>
       <Hero />
+      <Why />
+      <Safe />
       <Ask />
       <Apps />
       <Flow />
