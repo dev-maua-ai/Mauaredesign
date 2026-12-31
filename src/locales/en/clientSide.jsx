@@ -18,20 +18,20 @@ export default {
     ),
     theyKeepBuildingReleaseNew: 'They keep building, release new versions and fix what breaks.',
     scheduleACall: 'Schedule a call',
-    exampleAClientReportsA:
-      'Example: a client reports a problem in a chat, a person answers and the fix goes live',
+    exampleAClientAsksAbout:
+      'Example: a client asks about a PHP attack in a chat and a person confirms the website is patched',
     mauaTeam: 'Maua team',
     yourExternalTeam: 'Your external team',
-    theExportButtonHasntWorked: 'The export button hasn’t worked since this morning.',
-    thanksISeeItToo: 'Thanks, I see it too. I am on it.',
-    findingTheCause: 'Finding the cause…',
-    causeFound: 'Cause found',
-    testingInTheLab: 'Testing in the lab…',
-    testedInTheLab: 'Tested in the lab',
-    releasing: 'Releasing…',
-    newVersionIsLive: 'New version is live',
-    fixedCanYouCheckIt: 'Fixed. Can you check it?',
-    worksAgainThankYou: 'Works again, thank you!',
+    newsSaysPhp2shellIsAttacking: 'News says PHP2Shell is attacking websites. Is mine affected?',
+    noWeUpdatedYourPhp: 'No. We updated your PHP 2 weeks ago.',
+    checkingYourVersion: 'Checking your version…',
+    phpIsUpToDate: 'PHP is up to date',
+    checkingTheFix: 'Checking the fix…',
+    php2shellFixInstalled: 'PHP2Shell fix installed',
+    checkingForAttacks: 'Checking for attacks…',
+    noSignOfAttack: 'No sign of attack',
+    youreSafeFromPhp2shell: 'You’re safe from PHP2Shell.',
+    ohWhatAReliefThank: 'Oh, what a relief. Thank you so much! 😄',
     message: 'Message',
     within4WorkingHours: 'Within 4 working hours',
     yourQuestion: 'Your question',
@@ -47,7 +47,8 @@ export default {
     safeAndUpToDate: 'Safe and up to date',
   },
   whatYouGet: {
-    aColleagueChecksSomethingOn: 'A colleague checks something on a laptop on a sofa',
+    aColleagueChecksSomethingOn:
+      'A developer checks an error in code next to a dashboard with browser developer tools',
     oneMonthlyPrice: (
       <>
         <em className="hl">One</em>

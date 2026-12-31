@@ -12,6 +12,16 @@ export default {
       'Tempat tim internasional kami bekerja dan melakukan riset bersama universitas.',
   },
   articles: {
+    handsPapersAndALaptop: 'Tangan, kertas, dan laptop di meja kerja',
+    upcoming: 'Segera hadir',
+    upcomingHackathonWithNobiLearning: (
+      <>
+        {'Hackathon bersama '}
+        <em className="hl">NOBI Learning</em>
+        {' dan De Heus'}
+      </>
+    ),
+    readMore: 'Baca selengkapnya',
     fourStudentsAtUniversitasMuhammadiyah:
       'Empat mahasiswa Universitas Muhammadiyah Malang mengerjakan puzzle di meja',
     n23November2026Malang: '23 November 2026, Malang',
@@ -48,16 +58,5 @@ export default {
       'Kami bertemu pihak fakultas Universitas Muhammadiyah Malang dalam rangka uji coba game.',
     weDoOurResearchWith:
       'Kami melakukan riset bersama universitas. Dari situ kami tahu apakah sebuah rencana bisa dibuat dan aman, sebelum kami membangunnya.',
-    twoColleaguesTalkOnThe: 'Dua rekan mengobrol di tangga rumah dengan pohon palem',
-    n3June2026: '3 Juni 2026',
-    twoCountriesOneTeam: (
-      <>
-        {'Dua negara, '}
-        <em className="hl">satu tim</em>
-      </>
-    ),
-    colleaguesFromTheNetherlandsAnd: 'Rekan dari Belanda dan Indonesia merencanakan pekerjaan bersama.',
-    betweenUsWeSpeakEnglish:
-      'Kami berbicara bahasa Inggris, Belanda, Indonesia, dan Prancis, jadi Anda dibantu dalam bahasa Anda sendiri.',
   },
 };

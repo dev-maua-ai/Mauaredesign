@@ -2,12 +2,14 @@ import Header from '../../components/Header.jsx';
 import { useEffect } from 'react';
 import { useI18n } from '../../i18n.jsx';
 import softwareScene from '../../effects/softwareScene.js';
+import mosaic from '../../effects/mosaic.js';
 
 export default function Hero() {
   const {
     t: { hero: t },
   } = useI18n();
   useEffect(() => softwareScene(), []);
+  useEffect(() => mosaic(), []);
   return (
     <section id="top" className="dark">
       <i id="mos" className="png" />
@@ -30,7 +32,7 @@ export default function Hero() {
           </div>
         </div>
         <div id="cell" className="sw3wrap">
-          <div className="sc sw3" role="img" aria-label={t.threeExamplesTasksLostIn}>
+          <div className="sc sw3" role="group" aria-label={t.threeExamplesTasksLostIn}>
             <div aria-hidden="true">
               <div className="cs c0">
                 <div className="cap">
@@ -153,11 +155,11 @@ export default function Hero() {
                 <div className="cap">
                   <p className="pr">
                     <b>{t.theProblem}</b>
-                    <span>{t.aRequestForHelpAt}</span>
+                    <span>{t.aBrokenStreetLightIs}</span>
                   </p>
                   <p className="so">
                     <b>{t.theWebApp}</b>
-                    <span>{t.everyoneSeesWhoIsWaiting}</span>
+                    <span>{t.theCitySeesWhoFixes}</span>
                   </p>
                 </div>
                 <div className="wn">
@@ -173,20 +175,20 @@ export default function Hero() {
                   className="nt3 xl"
                   style={{ left: '330px', top: '212px', width: '620px', '--r': '-2deg' }}
                 >
-                  <small>{t.clientsFinalV7}</small>
+                  <small>{t.streetReportsV7}</small>
                   <em>{t.thisFileIsDamaged}</em>
                 </div>
                 <div
                   className="nt3 ma"
                   style={{ left: '690px', top: '520px', width: '530px', '--r': '3deg' }}
                 >
-                  {t.newMailAnyNewsAbout}
+                  {t.newMailTheStreetLight}
                 </div>
                 <div
                   className="nt3 pa"
                   style={{ left: '350px', top: '620px', width: '330px', '--r': '-5deg' }}
                 >
-                  {t.page2IsMissing}
+                  {t.whoIsFixingThis}
                 </div>
                 <div className="lap">
                   <div className="nbs">
@@ -194,12 +196,12 @@ export default function Hero() {
                       <u />
                       <u />
                       <u />
-                      <b>{t.helpAtHome}</b>
+                      <b>{t.streetReports}</b>
                     </div>
                     <div className="apw a2">
                       <h4>{t.new}</h4>
-                      <h4>{t.checked}</h4>
-                      <h4>{t.helpPlanned}</h4>
+                      <h4>{t.assigned}</h4>
+                      <h4>{t.fixed}</h4>
                       <div className="col">
                         <u />
                         <u />
@@ -212,14 +214,14 @@ export default function Hero() {
                         <u />
                       </div>
                       <div className="mv">
-                        <b>{t.mrsJansen}</b>
+                        <b>{t.streetLight}</b>
                         <span />
                       </div>
                       <div className="go2" data-s="0">
                         <div className="sw">
-                          <span>{t.approve}</span>
+                          <span>{t.markAsFixed}</span>
                           <span />
-                          <span>{t.approved}</span>
+                          <span>{t.fixed}</span>
                         </div>
                       </div>
                     </div>
@@ -373,11 +375,11 @@ export default function Hero() {
                   <div className="nbb" />
                 </div>
               </div>
-              <div className="tps">
-                <span>{t.teamTasks}</span>
-                <span>{t.helpAtHome}</span>
-                <span>{t.informationRequests}</span>
-              </div>
+            </div>
+            <div className="tps" role="group" aria-label={t.threeExamplesChooseOne}>
+              <button type="button">{t.teamTasks}</button>
+              <button type="button">{t.streetReports2}</button>
+              <button type="button">{t.informationRequests}</button>
             </div>
           </div>
         </div>

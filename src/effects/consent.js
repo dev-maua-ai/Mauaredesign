@@ -31,9 +31,22 @@ export default function consent() {
       ],
     },
     t = T[document.documentElement.lang.slice(0, 2)] || T.en;
+  const S = {
+    en: [
+      'We count visits with Google Analytics and Snitcher, which shows which organisations visit.',
+      'Details',
+    ],
+    nl: [
+      'We tellen bezoeken met Google Analytics en Snitcher, dat laat zien welke organisaties langskomen.',
+      'Details',
+    ],
+    id: [
+      'Kami menghitung kunjungan dengan Google Analytics dan Snitcher, yang menunjukkan organisasi mana yang berkunjung.',
+      'Detail',
+    ],
+  };
   let mem = null,
     bar = null,
-    ro = null,
     ga = false,
     back = null;
   const read = () => {
@@ -86,10 +99,8 @@ export default function consent() {
     } catch (e) {}
   };
   const hide = () => {
-    if (ro) ro.disconnect();
     if (bar) bar.remove();
-    bar = ro = null;
-    document.body.style.paddingBottom = '';
+    bar = null;
     if (back) back.focus({ preventScroll: true });
     back = null;
   };
@@ -114,17 +125,12 @@ export default function consent() {
     bar = document.createElement('section');
     bar.id = 'ck';
     bar.setAttribute('aria-label', t[4]);
-    bar.innerHTML = `<style>#ck{position:fixed;left:0;right:0;bottom:0;z-index:90;box-sizing:border-box;background:#fffdf9;color:#181814;border-top:4px solid #cc0000;font:400 15px/1.45 Archivo,sans-serif;box-shadow:0 -18px 40px -18px rgba(0,0,0,.55);animation:ckin .55s cubic-bezier(.16,1,.3,1) both}@keyframes ckin{from{transform:translateY(105%)}}@media(prefers-reduced-motion:reduce){#ck{animation:none}}#ck>div{max-width:1240px;margin:0 auto;padding:18px clamp(16px,4vw,56px) calc(18px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:32px}#ck p{flex:1;margin:0;max-width:86ch}#ck a{color:inherit;text-underline-offset:3px;white-space:nowrap}#ck span{display:flex;gap:10px;flex:none}#ck button{min-width:128px;min-height:46px;border:2px solid #181814;background:none;color:#181814;font:700 16px 'Archivo Narrow',Archivo,sans-serif;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s}#ck button:hover{background:#181814;color:#fffdf9}#ck :focus-visible{outline:3px solid #cc0000;outline-offset:2px}@media(max-width:760px){#ck{font-size:14px;line-height:1.4}#ck>div{flex-direction:column;align-items:stretch;gap:12px;padding-top:14px}#ck button{flex:1;min-width:0}}</style><div><p>${t[0]} <a href="https://maua.ai/privacy">${t[3]}</a></p><span><button type="button">${t[1]}</button><button type="button">${t[2]}</button></span></div>`;
+    const [short, more] = S[document.documentElement.lang.slice(0, 2)] || S.en;
+    bar.innerHTML = `<style>#ck{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;box-sizing:border-box;width:min(360px,calc(100vw - 24px));max-height:calc(100svh - 24px);overflow:auto;padding:12px 14px;border-radius:14px;background:rgba(255,253,249,.72);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid rgba(255,255,255,.65);color:#181814;font:400 13px/1.4 Archivo,sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);animation:ckin .55s cubic-bezier(.16,1,.3,1) both}@keyframes ckin{from{transform:translateY(130%)}}@media(prefers-reduced-motion:reduce){#ck{animation:none}}#ck p{margin:0}#ck a{color:inherit;text-underline-offset:3px;white-space:nowrap}#ck summary{width:max-content;margin-top:4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}#ck details p{margin-top:6px}#ck span{display:flex;gap:8px;margin-top:10px}#ck button{flex:1;min-height:36px;border:1.5px solid #181814;border-radius:8px;background:none;color:#181814;font:700 13px 'Archivo Narrow',Archivo,sans-serif;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s}#ck button:hover{background:#181814;color:#fffdf9}#ck :focus-visible{outline:3px solid #cc0000;outline-offset:2px}</style><p>${short} <a href="https://maua.ai/privacy">${t[3]}</a></p><details><summary>${more}</summary><p>${t[0]}</p></details><span><button type="button">${t[1]}</button><button type="button">${t[2]}</button></span>`;
     document.body.append(bar);
     const [a, d] = bar.querySelectorAll('button');
     a.onclick = () => choose('granted');
     d.onclick = () => choose('denied');
-    const pad = () => {
-      if (bar) document.body.style.paddingBottom = bar.offsetHeight + 'px';
-    };
-    pad();
-    ro = new ResizeObserver(pad);
-    ro.observe(bar);
     if (from) a.focus();
   };
   window.mauaConsent = { open: () => show(document.activeElement), status: () => read() || 'unset' };

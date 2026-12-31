@@ -3,12 +3,14 @@ import Ring from '../../components/Ring.jsx';
 import { useEffect } from 'react';
 import { useI18n } from '../../i18n.jsx';
 import clientSideScene from '../../effects/clientSideScene.js';
+import mosaic from '../../effects/mosaic.js';
 
 export default function Hero() {
   const {
     t: { hero: t },
   } = useI18n();
   useEffect(() => clientSideScene(), []);
+  useEffect(() => mosaic(), []);
   return (
     <section id="top" className="dark">
       <i id="mos" className="png" />
@@ -31,7 +33,7 @@ export default function Hero() {
           </div>
         </div>
         <div id="cell" className="cs2wrap">
-          <div className="sc cs2" role="img" aria-label={t.exampleAClientReportsA}>
+          <div className="sc cs2" role="img" aria-label={t.exampleAClientAsksAbout}>
             <div className="dev phn" aria-hidden="true">
               <div className="phs">
                 <i />
@@ -46,7 +48,7 @@ export default function Hero() {
                 <div className="phc">
                   <div className="it">
                     <div>
-                      <div className="b">{t.theExportButtonHasntWorked}</div>
+                      <div className="b">{t.newsSaysPhp2shellIsAttacking}</div>
                     </div>
                   </div>
                   <div className="it">
@@ -57,7 +59,7 @@ export default function Hero() {
                           <u />
                           <u />
                         </span>
-                        <span>{t.thanksISeeItToo}</span>
+                        <span>{t.noWeUpdatedYourPhp}</span>
                       </div>
                     </div>
                   </div>
@@ -67,24 +69,24 @@ export default function Hero() {
                         <div className="row" data-s="0">
                           <span className="sw">
                             <span />
-                            <span>{t.findingTheCause}</span>
-                            <span>{t.causeFound}</span>
+                            <span>{t.checkingYourVersion}</span>
+                            <span>{t.phpIsUpToDate}</span>
                           </span>
                           <Ring size={26} />
                         </div>
                         <div className="row" data-s="0">
                           <span className="sw">
                             <span />
-                            <span>{t.testingInTheLab}</span>
-                            <span>{t.testedInTheLab}</span>
+                            <span>{t.checkingTheFix}</span>
+                            <span>{t.php2shellFixInstalled}</span>
                           </span>
                           <Ring size={26} />
                         </div>
                         <div className="row" data-s="0">
                           <span className="sw">
                             <span />
-                            <span>{t.releasing}</span>
-                            <span>{t.newVersionIsLive}</span>
+                            <span>{t.checkingForAttacks}</span>
+                            <span>{t.noSignOfAttack}</span>
                           </span>
                           <Ring size={26} />
                         </div>
@@ -94,13 +96,13 @@ export default function Hero() {
                   <div className="it">
                     <div>
                       <div className="in2">
-                        <span>{t.fixedCanYouCheckIt}</span>
+                        <span>{t.youreSafeFromPhp2shell}</span>
                       </div>
                     </div>
                   </div>
                   <div className="it">
                     <div>
-                      <div className="b">{t.worksAgainThankYou}</div>
+                      <div className="b">{t.ohWhatAReliefThank}</div>
                     </div>
                   </div>
                 </div>

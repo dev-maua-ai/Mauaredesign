@@ -12,6 +12,16 @@ export default {
       'Where our international team works and does its research with universities.',
   },
   articles: {
+    handsPapersAndALaptop: 'Hands, papers and a laptop on a work table',
+    upcoming: 'Upcoming',
+    upcomingHackathonWithNobiLearning: (
+      <>
+        {'Upcoming hackathon with '}
+        <em className="hl">NOBI Learning</em>
+        {' and De Heus'}
+      </>
+    ),
+    readMore: 'Read more',
     fourStudentsAtUniversitasMuhammadiyah:
       'Four students at Universitas Muhammadiyah Malang lean over a puzzle on the table',
     n23November2026Malang: '23 November 2026, Malang',
@@ -49,17 +59,5 @@ export default {
     weMeetTheFacultyOf: 'We meet the faculty of Universitas Muhammadiyah Malang around a game trial.',
     weDoOurResearchWith:
       'We do our research with universities. It tells us whether a plan can be done and is safe, before we build it.',
-    twoColleaguesTalkOnThe: 'Two colleagues talk on the steps of a house with palms',
-    n3June2026: '3 June 2026',
-    twoCountriesOneTeam: (
-      <>
-        {'Two countries, '}
-        <em className="hl">one team</em>
-      </>
-    ),
-    colleaguesFromTheNetherlandsAnd:
-      'Colleagues from the Netherlands and Indonesia plan the work side by side.',
-    betweenUsWeSpeakEnglish:
-      'Between us we speak English, Dutch, Indonesian and French, so you get help in your own language.',
   },
 };

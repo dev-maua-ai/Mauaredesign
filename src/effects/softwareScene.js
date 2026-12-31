@@ -2,6 +2,40 @@ export default function softwareScene() {
   const $ = (s) => document.querySelector(s),
     $$ = (s) => [...document.querySelectorAll(s)],
     still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hd = $('.top'),
+    mb = $('#mb'),
+    menu = (o) => {
+      hd.classList.toggle('open', o);
+      mb.setAttribute('aria-expanded', o);
+    };
+  mb.onclick = () => menu(!hd.classList.contains('open'));
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') menu(false);
+  });
+  let gone = 0;
+  const bar = (v) => {
+    const c = hd.classList;
+    if (v) {
+      clearTimeout(gone);
+      gone = 0;
+      c.remove('leaving', 'back');
+      c.add('stuck');
+    } else if (c.contains('stuck') && !gone) {
+      c.remove('open');
+      c.add('leaving');
+      gone = setTimeout(
+        () => {
+          gone = 0;
+          c.remove('stuck', 'leaving');
+          c.add('back');
+        },
+        still ? 0 : 420,
+      );
+    }
+  };
+  const stick = () => bar($('#top').getBoundingClientRect().bottom < 70);
+  addEventListener('scroll', stick, { passive: true });
+  stick();
   // Fit the scene in its half of the screen
   const cell = $('#cell'),
     sc = $('.sc'),
@@ -35,10 +69,17 @@ export default function softwareScene() {
     { threshold: 0.2 },
   ).observe(cell);
   document.addEventListener('visibilitychange', go);
+  let gen = 0;
   const wait = async (m) => {
+      const g = gen,
+        live = () => {
+          if (g !== gen) throw 0;
+        };
       await seen();
+      live();
       await new Promise((r) => setTimeout(r, m));
       await seen();
+      live();
     },
     st = (e, n) => (e.dataset.s = n),
     run = (e, ms) => {
@@ -48,7 +89,7 @@ export default function softwareScene() {
   const C = $$('.sc .card'),
     cls = (e, c, v) => e.classList.toggle(c, v);
   const S = $$('.cs'),
-    TP = $$('.tps span'),
+    TP = $$('.tps button'),
     AL = '.nt3,.src,.tk,.mv,.srch,.dl li,.dc mark,.fld';
   let c = 0;
   const at = (i) => {
@@ -86,6 +127,7 @@ export default function softwareScene() {
         await wait(330);
       }
     })();
+    slow.catch(() => {});
     const R = q('.src');
     for (const [i, e] of N.entries()) {
       if (R[i]) cls(R[i], 'in', 1);
@@ -146,40 +188,72 @@ export default function softwareScene() {
       cls(s, 'lit', 1);
     }
   };
+  const clear = (s) => {
+    s.classList.remove('ok', 'lit');
+    s.querySelectorAll(AL).forEach((e) => e.classList.remove('in', 'go', 'on', 'ok', 'rd', 'ht', 'm1', 'm2'));
+    s.querySelectorAll('.row,.go2').forEach((e) => {
+      st(e, 0);
+      cls(e, 'rd', 0);
+    });
+    const k = s.querySelector('.cal strong');
+    if (k) k.textContent = 1;
+  };
+  const later = [],
+    drop = (s) => later.push(setTimeout(() => clear(s), 600));
   const reset = () => {
-      const s = S[c];
-      cls(s, 'now', 0);
-      setTimeout(() => {
-        s.classList.remove('ok', 'lit');
-        s.querySelectorAll(AL).forEach((e) => e.classList.remove('in', 'go', 'on', 'ok', 'rd', 'm1', 'm2'));
-        s.querySelectorAll('.row,.go2').forEach((e) => {
-          st(e, 0);
-          cls(e, 'rd', 0);
-        });
-        const k = s.querySelector('.cal strong');
-        if (k) k.textContent = 1;
-      }, 600);
-      c = (c + 1) % 3;
-    },
-    end = () => {
-      at(0);
-      cls(S[0], 'ok', 1);
-      cls(S[0], 'lit', 1);
-      S[0].querySelectorAll('.src,.tk').forEach((e) => e.classList.add('in', 'ok'));
-    };
-  if (still) {
-    sc.classList.add('in');
-    end();
-  } else {
-    requestAnimationFrame(() => requestAnimationFrame(() => sc.classList.add('in')));
-    (async () => {
-      await wait(1300);
+    const s = S[c];
+    cls(s, 'now', 0);
+    drop(s);
+    c = (c + 1) % 3;
+  };
+  const end = (i) => {
+    const s = S[i];
+    at(i);
+    s.querySelectorAll(AL).forEach((e) => e.classList.add('in', 'ok', 'on'));
+    s.querySelectorAll('.mv').forEach((e) => e.classList.add('m2'));
+    s.querySelectorAll('.go2').forEach((e) => st(e, 2));
+    cls(s, 'ok', 1);
+    cls(s, 'lit', 1);
+  };
+  const loop = async (first) => {
+    try {
+      await wait(first);
       for (;;) {
         await play();
         await wait(4200);
         reset();
         await wait(1100);
       }
-    })();
+    } catch (e) {
+      if (e) throw e;
+    }
+  };
+  TP.forEach(
+    (b, i) =>
+      (b.onclick = () => {
+        gen++;
+        later.splice(0).forEach(clearTimeout);
+        S.forEach((s, j) => {
+          if (j === i) clear(s);
+          else if (j === c) {
+            cls(s, 'now', 0);
+            drop(s);
+          } else clear(s);
+        });
+        c = i;
+        if (still) {
+          end(i);
+        } else {
+          at(i);
+          loop(150);
+        }
+      }),
+  );
+  if (still) {
+    sc.classList.add('in');
+    end(0);
+  } else {
+    requestAnimationFrame(() => requestAnimationFrame(() => sc.classList.add('in')));
+    loop(1300);
   }
 }

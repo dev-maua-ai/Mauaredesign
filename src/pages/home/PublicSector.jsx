@@ -82,7 +82,7 @@ export default function PublicSector() {
                 <div className="cv" aria-hidden="true">
                   <div className="old">
                     <div
-                      className="bn ma"
+                      className="bn ma i-ask"
                       style={{ left: '14px', top: '52px', width: '330px', '--r': '-3deg' }}
                     >
                       {t.questionFromACareTeam}
@@ -110,7 +110,7 @@ export default function PublicSector() {
                       {t.whoKnowsThis}
                     </div>
                     <div
-                      className="bn ma"
+                      className="bn ma i-reply"
                       style={{ left: '40px', top: '414px', width: '310px', '--r': '2deg' }}
                     >
                       {t.replyWeWillLookIt}
@@ -656,7 +656,7 @@ export default function PublicSector() {
                       {t.whatWasMyExerciseAgain}
                     </div>
                     <div
-                      className="bn ma"
+                      className="bn ma i-later"
                       style={{ left: '236px', top: '312px', width: '274px', '--r': '3deg' }}
                     >
                       {t.twoWeeksLaterWhereDid}

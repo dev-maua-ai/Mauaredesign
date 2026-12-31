@@ -344,6 +344,9 @@ export default {
     atUniversitasMuhammadiyahMalangInformatics:
       'At Universitas Muhammadiyah Malang, informatics students test a game before a client does.',
     thisTimeFourOfThem: 'This time four of them worked on a puzzle with paper cards and a phone.',
+    handsPapersAndALaptop: 'Hands, papers and a laptop on a work table',
+    upcoming: 'Upcoming',
+    upcomingHackathonWithNobiLearning: 'Upcoming hackathon with NOBI Learning and De Heus',
     threePeopleInConversationAround:
       'Three people in conversation around a laptop at Universitas Sugeng Hartono',
     n18June2026Solo: '18 June 2026, Solo',
@@ -354,11 +357,6 @@ export default {
     n17June2026Malang: '17 June 2026, Malang',
     withTheFacultyOfEngineering: 'With the Faculty of Engineering',
     weMeetTheFacultyOf: 'We meet the faculty of Universitas Muhammadiyah Malang around a game trial.',
-    twoColleaguesTalkOnThe: 'Two colleagues talk on the steps of a house with palms',
-    n3June2026: '3 June 2026',
-    twoCountriesOneTeam: 'Two countries, one team',
-    colleaguesFromTheNetherlandsAnd:
-      'Colleagues from the Netherlands and Indonesia plan the work side by side.',
   },
   faq: {
     askTheHardOnes: (

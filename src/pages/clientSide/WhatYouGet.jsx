@@ -9,7 +9,7 @@ export default function WhatYouGet() {
     <section className="s1">
       <div className="yr">
         <img
-          src="/img/news-sofa.webp"
+          src="/img/monthly-debugging.webp"
           alt={t.aColleagueChecksSomethingOn}
           width="1200"
           height="1000"

@@ -112,7 +112,7 @@ export default {
     studentOrFromAUniversity: (
       <>
         {'Student, or from a university? '}
-        <a href="https://maua.ai/maua72">See Maua 72</a>
+        <a href="hackathon.html">See the Maua Hackathon</a>
       </>
     ),
   },

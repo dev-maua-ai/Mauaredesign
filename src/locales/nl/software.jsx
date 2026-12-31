@@ -18,7 +18,7 @@ export default {
     appsDashboardsAndAiAgents: 'Apps, dashboards en AI-agents, veilig vanaf dag één.',
     scheduleACall: 'Plan een gesprek',
     threeExamplesTasksLostIn:
-      'Drie voorbeelden. Taken die kwijtraken in mail, vergaderingen en chats, een aanvraag voor hulp thuis en een informatieverzoek beginnen als probleem en eindigen in een webapp die het oplost.',
+      'Drie voorbeelden. Taken die kwijtraken in mail, vergaderingen en chats, een melding van een kapotte lantaarnpaal en een informatieverzoek beginnen als probleem en eindigen in een webapp die het oplost.',
     theProblem: 'Het probleem',
     tasksGetLostInEmail: 'Taken raken kwijt in mail, vergaderingen en groepschats.',
     theWebApp: 'De webapp',
@@ -50,24 +50,23 @@ export default {
     fixTheExportButton: 'Exportknop maken',
     bookTheWorkshopRoom: 'Workshopzaal boeken',
     office: 'Kantoor',
-    aRequestForHelpAt: 'Een aanvraag voor hulp thuis zit vast in een spreadsheet.',
-    everyoneSeesWhoIsWaiting: 'Iedereen ziet wie er wacht en wat de volgende stap is.',
+    aBrokenStreetLightIs: 'Een kapotte lantaarnpaal is gemeld en blijft hangen in een spreadsheet.',
+    theCitySeesWhoFixes: 'De gemeente ziet wie het oplost. De inwoner krijgt bericht.',
     week: 'Week',
-    clientsFinalV7: 'clienten_DEFINITIEF_v7',
+    streetReportsV7: 'meldingen_DEFINITIEF_v7',
     thisFileIsDamaged: 'Dit bestand is beschadigd',
-    newMailAnyNewsAbout: (
+    newMailTheStreetLight: (
       <>
-        <small>Nieuwe mail</small>Is er al nieuws over mijn vraag?
+        <small>Nieuwe mail</small>De lantaarnpaal is nog steeds kapot.
       </>
     ),
-    page2IsMissing: 'Pagina 2 ontbreekt',
-    helpAtHome: 'Hulp thuis',
+    whoIsFixingThis: 'Wie pakt dit op?',
+    streetReports: 'Meldingen',
     new: 'Nieuw',
-    checked: 'Bekeken',
-    helpPlanned: 'Hulp gepland',
-    mrsJansen: 'Mevrouw Jansen',
-    approve: 'Akkoord',
-    approved: 'Goedgekeurd',
+    assigned: 'Toegewezen',
+    fixed: 'Opgelost',
+    streetLight: 'Lantaarnpaal',
+    markAsFixed: 'Meld als opgelost',
     aCitizenAsksForInformation: 'Een inwoner vraagt om informatie. Die zit verspreid over vier mailboxen.',
     itFindsTheDocumentsAnd: 'De app vindt de documenten en lakt de namen weg.',
     searchInMailboxes: 'Zoeken in mailboxen',
@@ -85,7 +84,11 @@ export default {
     letterFrom: 'Brief van',
     phone: 'Telefoon',
     theBridgeOpensInMay: 'De brug gaat in mei open.',
+    approve: 'Akkoord',
+    approved: 'Goedgekeurd',
+    threeExamplesChooseOne: 'Drie voorbeelden. Kies er een.',
     teamTasks: 'Taken van het team',
+    streetReports2: 'Meldingen op straat',
   },
   whatWeBuild: {
     whatWeBuild: (

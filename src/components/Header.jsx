@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { pageHref, useI18n } from '../i18n.jsx';
+import { viewOf } from '../routes.js';
 import header from '../effects/header.js';
 
 const LANGUAGES = [
@@ -17,6 +18,8 @@ export default function Header() {
   } = useI18n();
   const home = page === 'home';
   const current = (target) => (page === target ? 'page' : undefined);
+  // On a news story, News is where you are but still a link to all news
+  const inNews = viewOf(page) === 'article' ? 'true' : current('news');
   useEffect(() => header(home), [home]);
 
   return (
@@ -68,7 +71,7 @@ export default function Header() {
           </div>
         </details>
         <a href={home ? '#research' : href('home', '#research')}>{t.aboutUs}</a>
-        <a href={href('news')} aria-current={current('news')} data-sec="news">
+        <a href={href('news')} aria-current={inNews} data-sec="news">
           {t.news}
         </a>
         <a href={href('contact')} aria-current={current('contact')}>

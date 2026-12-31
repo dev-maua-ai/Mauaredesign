@@ -5,11 +5,8 @@ const LOCALE = { en: 'en_GB', id: 'id_ID', nl: 'nl_NL' };
 
 /** Title, description and share preview of a page; the texts are under `meta` in the locale files. */
 export default function Head() {
-  const {
-    t: { meta },
-    lang,
-    page,
-  } = useI18n();
+  const { t, lang, page } = useI18n();
+  const { meta } = t.articles?.[page] ?? t;
   return (
     <>
       <title>{meta.title}</title>

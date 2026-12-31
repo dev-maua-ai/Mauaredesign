@@ -12,7 +12,9 @@ setTimeout(() => document.documentElement.classList.remove('boot'), 4000);
         const x = new URL(u);
         return (
           x.origin === location.origin &&
-          /(index|toolwire|training|news|software|client-side|contact)(-nl|-id)?\.html$/.test(x.pathname)
+          /(index|toolwire|training|hackathon|news|news-(faculty|hackathon|solo|student-test)|software|client-side|contact)(-nl|-id)?\.html$/.test(
+            x.pathname,
+          )
         );
       } catch (e) {
         return false;
@@ -49,7 +51,12 @@ setTimeout(() => document.documentElement.classList.remove('boot'), 4000);
     const a = e.target.closest && e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const h = a.getAttribute('href');
-    if (!/^(index|toolwire|training|news|software|client-side|contact)(-nl|-id)?\.html/.test(h)) return;
+    if (
+      !/^(index|toolwire|training|hackathon|news|news-(faculty|hackathon|solo|student-test)|software|client-side|contact)(-nl|-id)?\.html/.test(
+        h,
+      )
+    )
+      return;
     if (a.getAttribute('aria-current') === 'page') {
       e.preventDefault();
       scrollTo({ top: 0 });

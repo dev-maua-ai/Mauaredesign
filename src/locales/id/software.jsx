@@ -19,7 +19,7 @@ export default {
     appsDashboardsAndAiAgents: 'Aplikasi, dashboard, dan agent AI, aman sejak hari pertama.',
     scheduleACall: 'Jadwalkan call',
     threeExamplesTasksLostIn:
-      'Tiga contoh. Tugas yang tercecer di email, rapat, dan chat, permintaan bantuan di rumah, dan permintaan informasi dimulai sebagai masalah dan berakhir di web app yang menyelesaikannya.',
+      'Tiga contoh. Tugas yang tercecer di email, rapat, dan chat, laporan lampu jalan mati, dan permintaan informasi dimulai sebagai masalah dan berakhir di web app yang menyelesaikannya.',
     theProblem: 'Masalahnya',
     tasksGetLostInEmail: 'Tugas tercecer di email, rapat, dan chat grup.',
     theWebApp: 'Web app-nya',
@@ -51,24 +51,23 @@ export default {
     fixTheExportButton: 'Perbaiki tombol ekspor',
     bookTheWorkshopRoom: 'Pesan ruang workshop',
     office: 'Administrasi',
-    aRequestForHelpAt: 'Permintaan bantuan di rumah macet di spreadsheet.',
-    everyoneSeesWhoIsWaiting: 'Semua orang melihat siapa yang menunggu dan apa langkah berikutnya.',
+    aBrokenStreetLightIs: 'Lampu jalan mati sudah dilaporkan, lalu terlupakan di spreadsheet.',
+    theCitySeesWhoFixes: 'Pemerintah kota melihat siapa yang memperbaiki. Warga dapat kabar.',
     week: 'Minggu ke-',
-    clientsFinalV7: 'klien_FINAL_v7',
+    streetReportsV7: 'laporan_FINAL_v7',
     thisFileIsDamaged: 'File ini rusak',
-    newMailAnyNewsAbout: (
+    newMailTheStreetLight: (
       <>
-        <small>Email baru</small>Permintaan saya sudah diproses?
+        <small>Email baru</small>Lampu jalannya masih mati.
       </>
     ),
-    page2IsMissing: 'Halaman 2 hilang',
-    helpAtHome: 'Bantuan di rumah',
+    whoIsFixingThis: 'Siapa yang menangani?',
+    streetReports: 'Laporan warga',
     new: 'Baru',
-    checked: 'Sudah dicek',
-    helpPlanned: 'Bantuan terjadwal',
-    mrsJansen: 'Bu Jansen',
-    approve: 'Setujui',
-    approved: 'Disetujui',
+    assigned: 'Ditugaskan',
+    fixed: 'Selesai',
+    streetLight: 'Lampu jalan',
+    markAsFixed: 'Tandai selesai',
     aCitizenAsksForInformation: 'Seorang warga meminta informasi. Datanya tersebar di empat kotak email.',
     itFindsTheDocumentsAnd: 'Aplikasinya menemukan dokumen dan menutup nama orang.',
     searchInMailboxes: 'Mencari di kotak email',
@@ -86,7 +85,11 @@ export default {
     letterFrom: 'Surat dari',
     phone: 'Telepon',
     theBridgeOpensInMay: 'Jembatan dibuka bulan Mei.',
+    approve: 'Setujui',
+    approved: 'Disetujui',
+    threeExamplesChooseOne: 'Tiga contoh. Pilih salah satu.',
     teamTasks: 'Tugas tim',
+    streetReports2: 'Laporan warga',
   },
   whatWeBuild: {
     whatWeBuild: (

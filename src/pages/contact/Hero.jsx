@@ -2,6 +2,7 @@ import Header from '../../components/Header.jsx';
 import Ring from '../../components/Ring.jsx';
 import { useEffect } from 'react';
 import { useI18n } from '../../i18n.jsx';
+import mosaic from '../../effects/mosaic.js';
 import contactScene from '../../effects/contactScene.js';
 
 export default function Hero() {
@@ -9,6 +10,8 @@ export default function Hero() {
     t: { hero: t },
   } = useI18n();
   useEffect(() => contactScene(), []);
+  useEffect(() => mosaic(), []);
+
   return (
     <section id="top" className="dark">
       <i id="mos" className="png" />

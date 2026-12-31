@@ -12,6 +12,16 @@ export default {
       'Waar ons internationale team werkt en onderzoek doet met universiteiten.',
   },
   articles: {
+    handsPapersAndALaptop: 'Handen, papieren en een laptop op een werktafel',
+    upcoming: 'Binnenkort',
+    upcomingHackathonWithNobiLearning: (
+      <>
+        {'Hackathon met '}
+        <em className="hl">NOBI Learning</em>
+        {' en De Heus'}
+      </>
+    ),
+    readMore: 'Lees meer',
     fourStudentsAtUniversitasMuhammadiyah:
       'Vier studenten van Universitas Muhammadiyah Malang buigen zich over een puzzel op tafel',
     n23November2026Malang: '23 november 2026, Malang',
@@ -49,16 +59,5 @@ export default {
       'We ontmoeten de faculteit van Universitas Muhammadiyah Malang rond een proef met een game.',
     weDoOurResearchWith:
       'Ons onderzoek doen we met universiteiten. Zo weten we of een plan kan en veilig is, voordat we bouwen.',
-    twoColleaguesTalkOnThe: 'Twee collega’s praten op de trap van een huis met palmen',
-    n3June2026: '3 juni 2026',
-    twoCountriesOneTeam: (
-      <>
-        {'Twee landen, '}
-        <em className="hl">één team</em>
-      </>
-    ),
-    colleaguesFromTheNetherlandsAnd: 'Collega’s uit Nederland en Indonesië plannen het werk zij aan zij.',
-    betweenUsWeSpeakEnglish:
-      'Samen spreken we Engels, Nederlands, Indonesisch en Frans, dus je krijgt hulp in je eigen taal.',
   },
 };

@@ -1,10 +1,13 @@
+import { useEffect } from 'react';
 import Header from '../../components/Header.jsx';
 import { useI18n } from '../../i18n.jsx';
+import mosaic from '../../effects/mosaic.js';
 
 export default function Hero() {
   const {
     t: { hero: t },
   } = useI18n();
+  useEffect(() => mosaic(), []);
 
   return (
     <section id="top" className="dark">

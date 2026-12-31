@@ -18,20 +18,20 @@ export default {
     ),
     theyKeepBuildingReleaseNew: 'Mereka terus membangun, merilis versi baru, dan memperbaiki yang rusak.',
     scheduleACall: 'Jadwalkan call',
-    exampleAClientReportsA:
-      'Contoh: klien melaporkan masalah lewat chat, dijawab manusia, dan perbaikannya dirilis',
+    exampleAClientAsksAbout:
+      'Contoh: klien bertanya soal serangan PHP lewat chat dan manusia memastikan website sudah diperbarui',
     mauaTeam: 'Tim Maua',
     yourExternalTeam: 'Tim eksternal Anda',
-    theExportButtonHasntWorked: 'Tombol ekspor tidak berfungsi sejak tadi pagi.',
-    thanksISeeItToo: 'Terima kasih, saya juga melihatnya. Saya kerjakan.',
-    findingTheCause: 'Mencari penyebab…',
-    causeFound: 'Penyebab ditemukan',
-    testingInTheLab: 'Menguji di lab…',
-    testedInTheLab: 'Lolos uji di lab',
-    releasing: 'Merilis…',
-    newVersionIsLive: 'Versi baru sudah rilis',
-    fixedCanYouCheckIt: 'Sudah beres. Bisa dicek?',
-    worksAgainThankYou: 'Sudah berfungsi, terima kasih!',
+    newsSaysPhp2shellIsAttacking: 'Di berita ada serangan PHP2Shell. Website saya kena juga?',
+    noWeUpdatedYourPhp: 'Tidak. PHP Anda sudah kami update 2 minggu lalu.',
+    checkingYourVersion: 'Mengecek versi…',
+    phpIsUpToDate: 'PHP sudah terbaru',
+    checkingTheFix: 'Mengecek perbaikan…',
+    php2shellFixInstalled: 'Perbaikan PHP2Shell terpasang',
+    checkingForAttacks: 'Mengecek serangan…',
+    noSignOfAttack: 'Tidak ada tanda serangan',
+    youreSafeFromPhp2shell: 'Anda aman dari PHP2Shell.',
+    ohWhatAReliefThank: 'Wah, lega banget. Makasih banyak ya! 😄',
     message: 'Pesan',
     within4WorkingHours: 'Dalam 4 jam kerja',
     yourQuestion: 'Pertanyaan Anda',
@@ -47,7 +47,8 @@ export default {
     safeAndUpToDate: 'Aman dan terbaru',
   },
   whatYouGet: {
-    aColleagueChecksSomethingOn: 'Seorang rekan memeriksa sesuatu di laptop di sofa',
+    aColleagueChecksSomethingOn:
+      'Developer memeriksa error di kode di samping dashboard dengan developer tools',
     oneMonthlyPrice: (
       <>
         <em className="hl">Satu harga</em>

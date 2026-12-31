@@ -19,7 +19,7 @@ export default {
     appsDashboardsAndAiAgents: 'Apps, dashboards and AI agents, safe from the first day.',
     scheduleACall: 'Schedule a call',
     threeExamplesTasksLostIn:
-      'Three examples. Tasks lost in email, meetings and chats, a request for help at home and a request for information each start as a problem and end in a web app that solves it.',
+      'Three examples. Tasks lost in email, meetings and chats, a broken street light reported to the city and a request for information each start as a problem and end in a web app that solves it.',
     theProblem: 'The problem',
     tasksGetLostInEmail: 'Tasks get lost in email, meetings and group chats.',
     theWebApp: 'The web app',
@@ -51,24 +51,23 @@ export default {
     fixTheExportButton: 'Fix the export button',
     bookTheWorkshopRoom: 'Book the workshop room',
     office: 'Office',
-    aRequestForHelpAt: 'A request for help at home is stuck in a spreadsheet.',
-    everyoneSeesWhoIsWaiting: 'Everyone sees who is waiting and what comes next.',
+    aBrokenStreetLightIs: 'A broken street light is reported, then forgotten in a spreadsheet.',
+    theCitySeesWhoFixes: 'The city sees who fixes it. The resident gets an update.',
     week: 'Week',
-    clientsFinalV7: 'clients_FINAL_v7',
+    streetReportsV7: 'street_reports_v7',
     thisFileIsDamaged: 'This file is damaged',
-    newMailAnyNewsAbout: (
+    newMailTheStreetLight: (
       <>
-        <small>New mail</small>Any news about my request?
+        <small>New mail</small>The street light is still broken.
       </>
     ),
-    page2IsMissing: 'Page 2 is missing',
-    helpAtHome: 'Help at home',
+    whoIsFixingThis: 'Who is fixing this?',
+    streetReports: 'Street reports',
     new: 'New',
-    checked: 'Checked',
-    helpPlanned: 'Help planned',
-    mrsJansen: 'Mrs Jansen',
-    approve: 'Approve',
-    approved: 'Approved',
+    assigned: 'Assigned',
+    fixed: 'Fixed',
+    streetLight: 'Street light',
+    markAsFixed: 'Mark as fixed',
     aCitizenAsksForInformation: 'A citizen asks for information. It is spread over four mailboxes.',
     itFindsTheDocumentsAnd: 'It finds the documents and hides the names.',
     searchInMailboxes: 'Search in mailboxes',
@@ -86,7 +85,11 @@ export default {
     letterFrom: 'Letter from',
     phone: 'Phone',
     theBridgeOpensInMay: 'The bridge opens in May.',
+    approve: 'Approve',
+    approved: 'Approved',
+    threeExamplesChooseOne: 'Three examples. Choose one.',
     teamTasks: 'Team tasks',
+    streetReports2: 'Street reports',
   },
   whatWeBuild: {
     whatWeBuild: (

@@ -17,17 +17,17 @@ function pages() {
   let own = false;
 
   const html = async (file) => {
-    const { page, lang, name } = routes[file];
+    const { page, view, lang, name } = routes[file];
     const { render } = await server.ssrLoadModule('/src/prerender.jsx');
     const { head, app } = await render(page, lang);
     const entry = `<script type="module">
       import { mount } from '/src/main.jsx';
-      import Page from '/src/pages/${page}/index.jsx';
-      import t from '/src/locales/${lang}/${page}.jsx';
+      import Page from '/src/pages/${view}/index.jsx';
+      import t from '/src/locales/${lang}/${view}.jsx';
       mount({ Page, t, lang: '${lang}', page: '${page}' });
     </script>`;
     return read('index.html')
-      .replace(/<html><!--.*?-->/, `<html lang="${lang}" data-page="${page}">`)
+      .replace(/<html><!--.*?-->/, `<html lang="${lang}" data-page="${view}">`)
       .replace('<!--language-->', () => `<script data-page="${name}">\n${read('src/language.js')}</script>`)
       .replace('<!--navigation-->', () => `<script>\n${read('src/navigation.js')}</script>`)
       .replace('<!--head-->', () => head)
@@ -92,7 +92,10 @@ const blockFirstPaint = {
   transformIndexHtml: {
     order: 'post',
     handler: (html) =>
-      html.replace(/<script type="module" crossorigin/g, '<script type="module" blocking="render" crossorigin'),
+      html.replace(
+        /<script type="module" crossorigin/g,
+        '<script type="module" blocking="render" crossorigin',
+      ),
   },
 };
 

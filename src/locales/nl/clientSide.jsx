@@ -18,20 +18,20 @@ export default {
     ),
     theyKeepBuildingReleaseNew: 'Ze bouwen door, zetten nieuwe versies live en lossen op wat stukgaat.',
     scheduleACall: 'Plan een gesprek',
-    exampleAClientReportsA:
-      'Voorbeeld: een klant meldt een probleem in een chat, een mens antwoordt en de oplossing gaat live',
+    exampleAClientAsksAbout:
+      'Voorbeeld: een klant vraagt in een chat naar een PHP-aanval en een mens bevestigt dat de website is bijgewerkt',
     mauaTeam: 'Maua-team',
     yourExternalTeam: 'Jouw externe team',
-    theExportButtonHasntWorked: 'De exportknop doet het sinds vanochtend niet meer.',
-    thanksISeeItToo: 'Dank je, ik zie het ook. Ik ga ermee aan de slag.',
-    findingTheCause: 'Oorzaak zoeken…',
-    causeFound: 'Oorzaak gevonden',
-    testingInTheLab: 'Test in het lab…',
-    testedInTheLab: 'Getest in het lab',
-    releasing: 'Zet live…',
-    newVersionIsLive: 'Nieuwe versie is live',
-    fixedCanYouCheckIt: 'Opgelost. Kun je even kijken?',
-    worksAgainThankYou: 'Werkt weer, dank je wel!',
+    newsSaysPhp2shellIsAttacking: 'In het nieuws: PHP2Shell valt websites aan. Loopt de mijne gevaar?',
+    noWeUpdatedYourPhp: 'Nee. We hebben je PHP 2 weken geleden bijgewerkt.',
+    checkingYourVersion: 'Versie controleren…',
+    phpIsUpToDate: 'PHP is up-to-date',
+    checkingTheFix: 'Fix controleren…',
+    php2shellFixInstalled: 'PHP2Shell-fix geïnstalleerd',
+    checkingForAttacks: 'Aanvallen controleren…',
+    noSignOfAttack: 'Geen spoor van een aanval',
+    youreSafeFromPhp2shell: 'Je bent veilig voor PHP2Shell.',
+    ohWhatAReliefThank: 'Wat een opluchting. Heel erg bedankt! 😄',
     message: 'Bericht',
     within4WorkingHours: 'Binnen 4 werkuren',
     yourQuestion: 'Jouw vraag',
@@ -47,7 +47,8 @@ export default {
     safeAndUpToDate: 'Veilig en actueel',
   },
   whatYouGet: {
-    aColleagueChecksSomethingOn: 'Een collega bekijkt iets op een laptop op de bank',
+    aColleagueChecksSomethingOn:
+      'Een developer controleert een fout in code naast een dashboard met ontwikkelaarstools',
     oneMonthlyPrice: (
       <>
         <em className="hl">Eén prijs</em>
